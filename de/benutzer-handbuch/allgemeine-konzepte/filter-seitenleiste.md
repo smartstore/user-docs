@@ -34,7 +34,11 @@ Nach der Auswahl werden die aktiven Filter oberhalb der Produktliste angezeigt. 
 
 {% columns %}
 {% column width="50%" %}
-Auf kleineren Bildschirmen öffnen Kunden die Seitenleiste über **Filtern und sortieren**. Die Filter erscheinen dann in einem ausklappbaren Bereich.
+Auf mobilen Geräten bleibt neben der Produktliste wenig Platz für eine dauerhaft sichtbare Seitenleiste. Smartstore bündelt deshalb Filter und Sortierung in einem Bereich, den Kunden bei Bedarf öffnen. So bleibt die Produktliste im Vordergrund, bis sie ihre Auswahl eingrenzen oder die Reihenfolge ändern möchten.
+
+Über die Schaltfläche **Filtern und sortieren** können Kunden die Seitenleiste öffnen. Der scrollbare Bereich überlagert die Produktliste. Auf schmalen Displays öffnet sie sich von unten, auf etwas breiteren Displays von der Seite.
+
+Daraufhin werden die Filter in einem ausklappbaren Bereich angezeigt. Die Sortieroptionen findet man oberhalb der Filtergruppen.
 {% endcolumn %}
 
 {% column %}

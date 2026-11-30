@@ -34,7 +34,11 @@ Selected filters appear above the product list. Customers can remove individual 
 
 {% columns %}
 {% column width="50%" %}
-On smaller screens, customers open the sidebar using **Filter &amp; Sort**. The filters then appear in an expandable panel.
+On mobile devices, there is little room beside the product list for a permanently visible sidebar. Smartstore therefore brings filters and sorting together in a panel that customers can open when needed. This keeps the product list in view until they want to narrow down their selection or change the order of the products.
+
+Customers open the sidebar using **Filter &amp; Sort**. The scrollable panel overlays the product list. On narrow screens, it opens from the bottom; on slightly wider screens, it opens from the side.
+
+The filter groups can be expanded within the panel. Sorting options appear above them.
 {% endcolumn %}
 
 {% column %}
