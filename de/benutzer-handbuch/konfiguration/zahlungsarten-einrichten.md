@@ -57,4 +57,4 @@ Weitere Kriterien können durch Zahlungsfilter-Plugins hinzukommen. Wie Sie Rege
 
 ## Wie Sie weitere Zahlungsarten-Plugins bekommen
 
-Weitere Zahlungsarten-Plugins und Informationen zum Bezug finden Sie unter [Wie erhalte ich eine Erweiterung?](../../loslegen/community-marketplace/wie-erhalte-ich-eine-erweiterung.md). Die Einrichtung beschreibt [Wie installiere ich eine Erweiterung?](../../loslegen/community-marketplace/wie-installiere-ich-eine-erweiterung.md).
+Weitere Zahlungsarten-Plugins und Informationen zum Bezug finden Sie unter [Wie erhalte ich eine Erweiterung?](../../loslegen/smartstore-erweitern/wie-erhalte-ich-eine-erweiterung.md). Die Einrichtung beschreibt [Wie installiere ich eine Erweiterung?](../../loslegen/smartstore-erweitern/wie-installiere-ich-eine-erweiterung.md).

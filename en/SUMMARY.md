@@ -15,9 +15,9 @@
     * [Running Smartstore and Database as Docker Containers](get-started/installing-smartstore/running-docker-images/running-smartstore-and-database-together-as-docker-containers.md)
     * [Create Modified Docker Image](get-started/installing-smartstore/running-docker-images/create-modified-docker-image.md)
   * [Updating from Previous Versions](get-started/installing-smartstore/updating-from-previous-versions.md)
-* [Community & Marketplace](get-started/community-marketplace/README.md)
-  * [How Do I Get an Extension?](get-started/community-marketplace/how-to-get-an-extension.md)
-  * [How to install an Extension?](get-started/community-marketplace/how-to-install-an-extension.md)
+* [Extend Smartstore](get-started/extend-smartstore/README.md)
+  * [How Do I Get an Extension?](get-started/extend-smartstore/how-to-get-an-extension.md)
+  * [How to install an Extension?](get-started/extend-smartstore/how-to-install-an-extension.md)
 * [Getting Support](get-started/getting-support.md)
 
 ## Discover

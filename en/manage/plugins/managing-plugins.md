@@ -24,7 +24,7 @@ You can also install plugins manually by uploading it into the directory _/Plugi
 
 ## How to Obtain More Plugins
 
-For more plugins and information on how to obtain them, see [How Do I Get an Extension?](../../get-started/community-marketplace/how-to-get-an-extension.md). For setup instructions, see [How to Install an Extension](../../get-started/community-marketplace/how-to-install-an-extension.md).
+For more plugins and information on how to obtain them, see [How Do I Get an Extension?](../../get-started/extend-smartstore/how-to-get-an-extension.md). For setup instructions, see [How to Install an Extension](../../get-started/extend-smartstore/how-to-install-an-extension.md).
 
 ## How to License a Plugin
 

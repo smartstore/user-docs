@@ -46,4 +46,4 @@ Payment methods may be restricted in many ways to prevent them from being offere
 
 ## How to Obtain More Payment Plugins
 
-For more payment plugins and information on how to obtain them, see [How Do I Get an Extension?](../../get-started/community-marketplace/how-to-get-an-extension.md). For setup instructions, see [How to Install an Extension](../../get-started/community-marketplace/how-to-install-an-extension.md).
+For more payment plugins and information on how to obtain them, see [How Do I Get an Extension?](../../get-started/extend-smartstore/how-to-get-an-extension.md). For setup instructions, see [How to Install an Extension](../../get-started/extend-smartstore/how-to-install-an-extension.md).

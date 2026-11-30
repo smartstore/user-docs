@@ -20,7 +20,7 @@ Find an overview of available solutions on the [Smartstore website](https://smar
 
 Found a suitable plugin, or unsure which one meets your requirements? [Contact us](https://smartstore.com/en/personal-consultation/) and briefly describe your store, the feature you need, and how you plan to use it. Our **Sales team** will get in touch with you to discuss the available options, any licensing or project questions, and the next steps.
 
-The [Marketplace](README.md) is another source of extensions.
+The [Marketplace](https://community.smartstore.com/marketplace) is another source of extensions.
 
 ## Tailored Solution
 

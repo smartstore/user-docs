@@ -8,7 +8,7 @@ Plugins erweitern Smartstore um zusätzliche Funktionen, Integrationen und Zahlu
 
 ## Plugins nutzen, installieren und verwalten
 
-Neue Plugins erhalten Sie je nach Angebot über den [Smartstore Community & Marketplace](../../loslegen/community-marketplace.md), direkt von Smartstore oder von einem Drittanbieter. Eine Schritt-für-Schritt-Anleitung finden Sie unter [Plugins installieren](plugins-installieren.md).
+Hinweise zur Suche nach Plugins und zu individuellen Lösungen finden Sie unter [Smartstore erweitern](../../loslegen/smartstore-erweitern.md). Je nach Angebot erhalten Sie Plugins direkt von Smartstore oder von einem Drittanbieter. Eine Schritt-für-Schritt-Anleitung finden Sie unter [Plugins installieren](plugins-installieren.md).
 
 Installierte Plugins aktivieren, konfigurieren, aktualisieren oder entfernen Sie in der Administration. Weitere Hinweise dazu finden Sie unter [Plugins verwalten](plugins-verwalten.md).
 

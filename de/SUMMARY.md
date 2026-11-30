@@ -15,9 +15,9 @@
     * [Smartstore und Datenbank zusammen als Docker-Container betreiben](loslegen/die-installation-von-smartstore/smartstore-docker-images-ausfuhren/smartstore-und-datenbank-zusammen-als-docker-container-betreiben.md)
     * [Modifiziertes Docker-Image erstellen](loslegen/die-installation-von-smartstore/smartstore-docker-images-ausfuhren/modifiziertes-docker-image-erstellen.md)
   * [Update von vorherigen Versionen](loslegen/update-von-vorherigen-versionen.md)
-* [Community & Marketplace](loslegen/community-marketplace.md)
-  * [Wie erhalte ich eine Erweiterung?](loslegen/community-marketplace/wie-erhalte-ich-eine-erweiterung.md)
-  * [Wie installiere ich eine Erweiterung?](loslegen/community-marketplace/wie-installiere-ich-eine-erweiterung.md)
+* [Smartstore erweitern](loslegen/smartstore-erweitern.md)
+  * [Wie erhalte ich eine Erweiterung?](loslegen/smartstore-erweitern/wie-erhalte-ich-eine-erweiterung.md)
+  * [Wie installiere ich eine Erweiterung?](loslegen/smartstore-erweitern/wie-installiere-ich-eine-erweiterung.md)
 * [Support erhalten](loslegen/support-erhalten.md)
 
 ## Entdecken

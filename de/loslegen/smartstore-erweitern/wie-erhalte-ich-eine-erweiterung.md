@@ -20,7 +20,7 @@ Einen Überblick über verfügbare Lösungen finden Sie auf der [Smartstore-Webs
 
 Haben Sie ein passendes Plugin gefunden oder sind Sie unsicher, welches Ihre Anforderungen erfüllt? [Kontaktieren Sie uns](https://smartstore.com/de/persoenliche-beratung/) und beschreiben Sie kurz Ihren Shop, die gewünschte Funktion und den geplanten Einsatz. Unsere **Sales-Abteilung** setzt sich dann mit Ihnen in Verbindung, klärt die verfügbaren Möglichkeiten sowie gegebenenfalls Lizenz- und Projektfragen und begleitet die nächsten Schritte.
 
-Der [Marketplace](../community-marketplace.md) ist eine weitere Quelle für Erweiterungen.
+Der [Marketplace](https://community.smartstore.com/marketplace) ist eine weitere Quelle für Erweiterungen.
 
 ## Maßgeschneiderte Lösung
 

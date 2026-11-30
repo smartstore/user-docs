@@ -16,4 +16,4 @@ At the time you create an export profile, a task will be created for the generat
 
 ## How to Obtain More Feed Plugins
 
-For more feed plugins and information on how to obtain them, see [How Do I Get an Extension?](../../../get-started/community-marketplace/how-to-get-an-extension.md). For setup instructions, see [How to Install an Extension](../../../get-started/community-marketplace/how-to-install-an-extension.md).
+For more feed plugins and information on how to obtain them, see [How Do I Get an Extension?](../../../get-started/extend-smartstore/how-to-get-an-extension.md). For setup instructions, see [How to Install an Extension](../../../get-started/extend-smartstore/how-to-install-an-extension.md).

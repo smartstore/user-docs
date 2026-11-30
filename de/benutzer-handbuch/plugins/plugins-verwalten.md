@@ -24,7 +24,7 @@ Sie können Plugins auch manuell installieren, indem Sie sie in das Verzeichnis 
 
 ## Wie man weitere Plugins erhält
 
-Weitere Plugins und Informationen zu ihrem Bezug finden Sie unter [Wie erhalte ich eine Erweiterung?](../../loslegen/community-marketplace/wie-erhalte-ich-eine-erweiterung.md). Hinweise zur Einrichtung finden Sie unter [Wie installiere ich eine Erweiterung?](../../loslegen/community-marketplace/wie-installiere-ich-eine-erweiterung.md).
+Weitere Plugins und Informationen zu ihrem Bezug finden Sie unter [Wie erhalte ich eine Erweiterung?](../../loslegen/smartstore-erweitern/wie-erhalte-ich-eine-erweiterung.md). Hinweise zur Einrichtung finden Sie unter [Wie installiere ich eine Erweiterung?](../../loslegen/smartstore-erweitern/wie-installiere-ich-eine-erweiterung.md).
 
 ## Wie man ein Plugin lizenziert
 
