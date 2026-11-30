@@ -1,71 +1,92 @@
-# FAQ
+﻿# FAQ
 
-Mit dem Plugin **FAQ** zeigen Sie häufig gestellte Fragen und Antworten auf Produktdetailseiten oder auf Seiten, die Sie mit dem **Page Builder** gestaltet haben. Fragen und Antworten pflegen Sie zentral. Wenn Sie eine Antwort ändern, wird sie überall aktualisiert, wo diese Frage verwendet wird.
+Mit dem Plugin **FAQ** zeigen Sie häufig gestellte Fragen und Antworten auf Produktdetailseiten oder auf Seiten, die Sie mit dem [Page Builder](pagebuilder.md) gestaltet haben. Fragen und Antworten pflegen Sie in der [Plugin-Konfiguration](#fragen-anlegen) oder ordnen sie direkt im [Produkt- oder Warengruppen-Editor](#zuordnungen-bearbeiten) zu. Fragen aus Warengruppen können von den zugehörigen Produkten übernommen werden.
 
-Allgemeine Fragen, etwa zur Auswahl von Golfausrüstung, können Sie einer Warengruppe zuordnen. Deren Produkte können diese Fragen übernehmen. Auch Fragen aus übergeordneten Warengruppen lassen sich übernehmen. Für ein bestimmtes Modell können Sie zusätzlich eigene Fragen am Produkt hinterlegen.
-
-![FAQ-Tab auf der Produktdetailseite der Tour Distance Golfbälle mit aufgeklappter Antwort.](../../.gitbook/assets/module_faq_frontend_product_overview.png)
+![FAQ-Block im Shop](../../.gitbook/assets/module_faq_pagebuilder_overview.png)
 
 ## Fragen anlegen
 
-Damit Sie Fragen anlegen können, benötigen Sie eine Lizenz für das Plugin **FAQ**. [Installieren](plugins-installieren.md) Sie das Plugin und schalten Sie es frei. Öffnen Sie anschließend **CMS > FAQ**. Alternativ erreichen Sie dieselbe Seite über **Plugins > Plugins verwalten** in der Konfiguration des FAQ-Plugins.
+Öffnen Sie **CMS > FAQ** oder die Konfiguration des FAQ-Plugins unter **Plugins > Plugins verwalten**.
 
-Legen Sie zuerst eine **FAQ-Kategorie** an. In einer FAQ-Kategorie wie „Golfbälle“ sammeln Sie Fragen zu einem Thema. Unter **Katalog > Warengruppen** organisieren Sie Ihre Produkte. Dort legen Sie fest, welche Fragen die Produkte einer Warengruppe übernehmen können.
+![Tab „Kategorien“ in der FAQ-Konfiguration](../../.gitbook/assets/module_faq_categories.png)
 
-1. Wechseln Sie unter **CMS > FAQ** zum Tab **Kategorien** und klicken Sie auf **Neu**. Geben Sie der FAQ-Kategorie einen Namen, schalten Sie **Ist aktiv** ein und klicken Sie auf **Speichern**.
+Legen Sie zuerst eine **FAQ-Kategorie** an. In einer FAQ-Kategorie sammeln Sie Fragen zu einem Thema.
 
-   ![FAQ-Kategorien in der zentralen FAQ-Verwaltung](../../.gitbook/assets/module_faq_categories.png)
-
-2. Wechseln Sie zum Tab **Faqs** und klicken Sie auf **Neu…**. Wählen Sie im Feld **Kategorie** die angelegte FAQ-Kategorie aus, geben Sie **Frage** und **Antwort** ein und schalten Sie **Ist aktiv** ein. Speichern Sie die Frage.
+1. Öffnen Sie den Tab **Kategorien** und klicken Sie auf **Neu**. Geben Sie der FAQ-Kategorie einen Namen, schalten Sie **Ist aktiv** ein und speichern Sie.
+2. Wechseln Sie zum Tab **Faqs** und klicken Sie auf **Neu**. Wählen Sie die **Kategorie** aus, geben Sie **Frage** und **Antwort** ein und schalten Sie **Ist aktiv** ein. Speichern Sie die Frage.
 
 Über die **Anzeigereihenfolge** legen Sie fest, in welcher Reihenfolge die FAQ-Kategorien und die Fragen innerhalb einer Kategorie im Shop erscheinen. Kleinere Zahlen stehen zuerst. Namen, Fragen und Antworten können Sie auch in [mehreren Sprachen](../allgemeine-konzepte/mit-mehreren-sprachen-arbeiten.md) pflegen.
 
 ## Anzeige
 
-### Für Produkte
+Öffnen Sie unter **Katalog > Produkte** das gewünschte [Produkt](../../verwalten/katalog/produkte-verwalten/produkte-erstellen-und-bearbeiten.md) und wechseln Sie zum Tab **Faq**.
 
-Öffnen Sie unter **Katalog > Produkte** das gewünschte [Produkt](../../verwalten/katalog/produkte-verwalten/produkte-erstellen-und-bearbeiten.md) und wechseln Sie zum Tab **Faq**. Dort können Sie [Fragen direkt zuordnen](#bearbeiten) und festlegen, ob das Produkt zusätzlich Fragen aus seinen Warengruppen übernimmt.
-
-![FAQ-Einstellungen und direkt zugeordnete Fragen im Produkt-Editor](../../.gitbook/assets/module_faq_product_tab_faq.png)
+![FAQ-Tab im Produkt-Editor](../../.gitbook/assets/module_faq_product_tab_faq.png)
 
 - Schalten Sie **FAQs auf der Produktseite anzeigen** ein. Der Tab erscheint im Shop, sobald für das Produkt mindestens eine aktive Frage aus einer aktiven FAQ-Kategorie verfügbar ist.
-- Schalten Sie **Zusätzlich FAQs aus Warengruppen übernehmen** ein, wenn auch Fragen aus den Warengruppen des Produkts erscheinen sollen. Ist dieselbe Frage mehrmals zugeordnet, wird sie nur einmal angezeigt.
+- Schalten Sie **Zusätzlich FAQs aus Warengruppen übernehmen** ein, wenn das Produkt auch Fragen aus seinen Warengruppen anzeigen soll.
 
-Klicken Sie auf **Speichern**, damit die Schalter für die Produktdetailseite gelten. Öffnen Sie dann **Vorschau**. Dort können Sie im Tab **Faq** eine Frage anklicken, um die Antwort einzublenden.
+{% hint style="info" %}
+Ist dieselbe Frage dem Produkt auf mehreren Wegen zugeordnet, erscheint sie auf der Produktdetailseite nur einmal.
+{% endhint %}
 
-![FAQ-Tab auf der Produktdetailseite mit aufgeklappter Antwort](../../.gitbook/assets/module_faq_frontend_product.png)
+Öffnen Sie die **Vorschau**, um den Tab **Faq** auf der Produktdetailseite zu prüfen.
+
+![FAQ-Tab auf der Produktdetailseite](../../.gitbook/assets/module_faq_frontend_product_overview.png)
 
 ### Für Warengruppen
 
-Fragen, die Sie einer Warengruppe zuordnen, erscheinen auf den Produktdetailseiten der zugehörigen Produkte, sofern diese Fragen aus Warengruppen übernehmen. Auf der Warengruppenseite im Shop wird kein FAQ-Bereich eingeblendet.
+Fragen aus einer Warengruppe erscheinen auf den Produktdetailseiten der zugehörigen Produkte, wenn diese Fragen aus Warengruppen übernehmen.
 
-Öffnen Sie unter **Katalog > Warengruppen** die gewünschte [Warengruppe](../../verwalten/katalog/warengruppen-organisieren.md) und wechseln Sie zum Tab **Faq**. Die Liste zeigt die Fragen, die Sie dieser Warengruppe direkt zugeordnet haben.
+{% hint style="info" %}
+Für einen FAQ-Bereich auf der Warengruppenseite können Sie den [FAQ-Block im Page Builder](#page-builder-einbindung) verwenden.
+{% endhint %}
 
-Mit **FAQs übergeordneter Warengruppen übernehmen** ergänzen Sie diese Fragen um Fragen aus den darüberliegenden Warengruppen. Der Schalter erscheint nur, wenn die Warengruppe eine übergeordnete Warengruppe hat. Klicken Sie nach einer Änderung auf **Speichern**.
+Öffnen Sie unter **Katalog > Warengruppen** die gewünschte [Warengruppe](../../verwalten/katalog/warengruppen-organisieren.md) und wechseln Sie zum Tab **Faq**. Die Liste zeigt die Fragen, die dieser Warengruppe direkt zugeordnet sind. Mit **FAQs übergeordneter Warengruppen übernehmen** geben Sie zusätzlich Fragen aus den darüberliegenden Warengruppen an die Produkte weiter. Der Schalter steht bei Warengruppen mit einer übergeordneten Warengruppe zur Verfügung.
 
-**Beispiel:** Die Warengruppe „Golfbälle“ liegt unter „Golf & Sport“. Wenn „Golfbälle“ Fragen aus der übergeordneten Warengruppe übernimmt, können die Tour Distance Golfbälle auch Fragen aus „Golf & Sport“ anzeigen. Schalten Sie die Übernahme bei der Warengruppe „Golfbälle“ aus, entfallen die Fragen aus „Golf & Sport“. Fragen, die Sie der Warengruppe „Golfbälle“ direkt zugeordnet haben, können die Produkte weiterhin übernehmen.
+Das Beispiel zeigt, welche Fragen für die **Tour Distance Golfbälle** erscheinen. Jede Warengruppe und das Produkt haben je eine direkt zugeordnete FAQ. Die Einstellung **FAQs auf der Produktseite anzeigen** ist in allen drei Fällen eingeschaltet.
 
-## Bearbeiten
+```mermaid
+flowchart TD
+    A1["Golf & Sport<br/>FAQ Golf"] -->|Vererbung an| B1["Golfbälle<br/>FAQ Golf<br/>FAQ Golfbälle"]
+    B1 -->|Übernahme an| C1[["Tour Distance Golfbälle<br/>Am Produkt sichtbar<br/>FAQ Golf<br/>FAQ Golfbälle<br/>FAQ Tour"]]
 
-Im Tab **Faq** eines Produkts oder einer Warengruppe können Sie Fragen anlegen, zuordnen und Zuordnungen entfernen. Diese Änderungen werden sofort gespeichert. Geerbte Fragen sehen Sie in der Produktvorschau. In der Zuordnungsliste stehen nur die direkt zugeordneten Fragen.
+    A2["Golf & Sport<br/>FAQ Golf"] --x|Vererbung aus| B2["Golfbälle<br/>FAQ Golfbälle"]
+    B2 -->|Übernahme an| C2[["Tour Distance Golfbälle<br/>Am Produkt sichtbar<br/>FAQ Golfbälle<br/>FAQ Tour"]]
 
-- **Neue Frage anlegen:** Klicken Sie auf **Neu…**, füllen Sie das Formular aus und speichern Sie. Die Frage erscheint in der zentralen FAQ-Verwaltung und ist dem Produkt oder der Warengruppe direkt zugeordnet.
-- **Vorhandene Fragen zuordnen:** Klicken Sie auf **Vorhandene FAQs zuordnen…**. Über den Trichter können Sie nach **Frage** und **Kategorie** filtern. Setzen Sie ein Häkchen bei den gewünschten Fragen und klicken Sie auf **Vorhandene FAQs zuordnen**.
-- **Zuordnungen entfernen:** Öffnen Sie bei einer Frage das Menü mit den drei Punkten und wählen Sie **Zuordnung entfernen**. Für mehrere Fragen setzen Sie die Häkchen und klicken auf **Ausgewählte Zuordnungen entfernen**. Die Fragen bleiben unter **CMS > FAQ** erhalten.
+    A3["Golf & Sport<br/>FAQ Golf"] --x|Vererbung aus| B3["Golfbälle<br/>FAQ Golfbälle"]
+    B3 --x|Übernahme aus| C3[["Tour Distance Golfbälle<br/>Am Produkt sichtbar<br/>FAQ Tour"]]
+```
 
-## Page-Builder-Einbindung
+### Page-Builder-Einbindung
 
-Mit dem FAQ-Block können Sie häufig gestellte Fragen auch auf einer Serviceseite zeigen. Dazu fügen Sie den Block in eine **Story** ein. Eine Story ist ein Inhalt, den Sie im Page Builder gestalten und im Shop anzeigen. Der Block verwendet Fragen aus der zentralen FAQ-Verwaltung. Die Fragen müssen keinem Produkt zugeordnet sein.
+Mit dem FAQ-Block zeigen Sie häufig gestellte Fragen auf Shopseiten an, etwa auf einer Serviceseite oder einer Warengruppenseite. Der Block verwendet die Fragen aus [**CMS > FAQ**](#fragen-anlegen). Eine Zuordnung zu einem Produkt ist dafür nicht erforderlich.
 
 1. Öffnen Sie unter **CMS > Page Builder** eine Story und fügen Sie den [Block **FAQ**](pagebuilder/blocks.md) ein.
-2. Wählen Sie im Feld **Kategorie** ein Thema oder **Alle**. Im Feld **Überschrift** können Sie einen eigenen Titel eingeben. Mit **Kategorienamen ausblenden** blenden Sie die Namen der FAQ-Kategorien aus. Ihr eigener Titel bleibt sichtbar.
-3. Speichern Sie die Story und prüfen Sie den Block in der Vorschau. Damit er im Shop erscheint, [platzieren und veröffentlichen Sie die Story](pagebuilder.md#story-im-shop-platzieren).
+2. Wählen Sie im Feld **Kategorie** eine FAQ-Kategorie oder **Alle**. Im Feld **Überschrift** können Sie einen eigenen Titel eingeben. Mit **Kategorienamen ausblenden** blenden Sie die Namen der FAQ-Kategorien aus. Ihre eigene Überschrift bleibt sichtbar.
+3. Prüfen Sie den Block in der Vorschau und [platzieren und veröffentlichen Sie die Story](pagebuilder.md#story-im-shop-platzieren).
 
-![Einstellungen des FAQ-Blocks im Page Builder](../../.gitbook/assets/module_faq_pagebuilder_block.png)
+![FAQ-Block im Page-Builder-Editor](../../.gitbook/assets/module_faq_pagebuilder_block.png)
 
 ![FAQ-Block auf einer Shopseite mit aufgeklappter Antwort](../../.gitbook/assets/module_faq_pagebuilder_frontend.png)
 
-Unter **CMS > FAQ > Einstellungen** können Sie mit **Seiten-Navigation darstellen** im FAQ-Bereich eine seitliche Navigation zu den FAQ-Kategorien einblenden. Für den FAQ-Tab am Produkt gilt diese Einstellung nicht. Sie lässt sich [pro Shop festlegen](../konfiguration/einstellungen/den-einstellungsbereich-festlegen.md).
+Unter **CMS > FAQ > Einstellungen** können Sie mit **Seiten-Navigation darstellen** im FAQ-Block eine seitliche Navigation zu den FAQ-Kategorien einblenden.
+
+{% hint style="info" %}
+Sie können diese Einstellung [pro Shop festlegen](../konfiguration/einstellungen/den-einstellungsbereich-festlegen.md). Der FAQ-Tab auf der Produktdetailseite verwendet diese Einstellung nicht.
+{% endhint %}
+
+## Zuordnungen bearbeiten
+
+Im Tab **Faq** eines Produkts oder einer Warengruppe können Sie neue Fragen direkt anlegen oder vorhandene Fragen aus **CMS > FAQ** zuordnen.
+
+- **Neue Frage zuordnen.** Klicken Sie auf **Neu**, füllen Sie das Formular aus und speichern Sie. Die neue Frage erscheint in der FAQ-Konfiguration und wird dem Produkt oder der Warengruppe direkt zugeordnet.
+- **Vorhandene Fragen zuordnen.** Klicken Sie auf **Vorhandene FAQs zuordnen…**. Mit dem Filter können Sie nach **Frage** und **Kategorie** suchen. Markieren Sie die gewünschten Fragen und klicken Sie auf **Vorhandene FAQs zuordnen**.
+- **Zuordnung entfernen.** Öffnen Sie in der Zeile der Frage das Menü mit den drei Punkten und wählen Sie **Zuordnung entfernen**. Für mehrere Fragen markieren Sie die Zeilen und klicken auf **Ausgewählte Zuordnungen entfernen**. Die Fragen bleiben unter **CMS > FAQ** erhalten.
+
+{% hint style="info" %}
+Im Tab **Faq** des Produkt- oder Warengruppen-Editors sehen Sie die direkt zugeordneten Fragen. Welche Fragen auf der Produktdetailseite insgesamt erscheinen, sehen Sie in der Produktvorschau.
+{% endhint %}
 
 ## Wenn eine FAQ am Produkt fehlt
 
