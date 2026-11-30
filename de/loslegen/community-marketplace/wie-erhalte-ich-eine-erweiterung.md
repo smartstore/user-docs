@@ -28,8 +28,8 @@ Wir übernehmen auch individuelle Erweiterungen und ganze Shopprojekte. Wie unte
 
 * **Daten und Systeme verbinden:** Produkt-, Kunden- oder Bestelldaten können aus anderen Shops und Systemen übernommen und für wiederkehrende Abläufe ausgetauscht werden.
 * **Produkte gezielt präsentieren:** Eine geführte Produktberatung kann Kunden zur passenden Auswahl führen. Spezielle Produktdaten, technische Merkmale oder Bestandsinformationen können im Shop passend dargestellt werden.
-* **Administration und Gestaltung anpassen:** Individuelle Übersichten, zusätzliche Inhaltsbausteine oder ein eigens gestaltetes Theme können die Arbeit im Backend und den Auftritt des Shops auf Ihre Anforderungen abstimmen.
+* **Administration und Gestaltung anpassen:** Individuellen Übersichten oder eigene Themes können den Auftritt Ihres Shops an Ihr CI anpassen.
 
-Diese Beispiele zeigen verschiedene mögliche Richtungen auf. Darüber hinaus sind viele weitere Funktionen, Integrationen und Projektarbeiten realisierbar. Der Vorstellungskraft sind dabei keine Grenzen gesetzt.
+Diese Beispiele zeigen verschiedene mögliche Richtungen auf. Darüber hinaus sind viele weitere Funktionen, Integrationen und Projektarbeiten realisierbar.
 
 [Schildern Sie uns Ihr Vorhaben](https://smartstore.com/de/persoenliche-beratung/). Unserer Sales-Abteilung meldet sich bei Ihnen, um Anforderungen, Umfang und den passenden Weg zur Umsetzung zu besprechen.

@@ -28,8 +28,8 @@ We also develop custom extensions and undertake complete store projects. These e
 
 * **Connect data and systems:** Import product, customer, or order data from other stores and systems, and exchange it as part of recurring processes.
 * **Present products effectively:** Guided product advice can help customers make the right choice. You can also display specialized product data, technical specifications, or stock information in your store.
-* **Adapt administration and design:** Custom dashboards, additional content blocks, or a bespoke theme can tailor the administration area and the look of your store to your needs.
+* **Adapt administration and design:** Individualized overviews or custom themes can incorporate your brand into the look of your store.
 
-These are only a few possible directions. Many other features, integrations, and project services are possible. The possibilities are limited only by your imagination.
+These are only a few possible directions. Many other features, integrations, and project services are possible.
 
 [Tell us about your project](https://smartstore.com/en/personal-consultation/). Our Sales team will get in touch to discuss your requirements, the scope of the work, and the right approach to implementation.
