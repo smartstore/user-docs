@@ -62,7 +62,7 @@ Nicht jedes Zahlungsplugin bindet einen externen Zahlungsdienstleister ein. `Sma
 - **Billie** bietet einen B2B-Rechnungskauf. Banküberweisung und Lastschrift dienen dabei als Abwicklungsarten.
 - Bei **MolliePay** hängt die Verfügbarkeit vom Mollie-Profil ab.
 
-## Obsolete Zahlungsplugins
+## Veraltete Zahlungsplugins
 
 ### Santander
 
@@ -73,7 +73,7 @@ Das frühere eigenständige Santander-Plugin ist nicht mehr Bestandteil der aktu
 Sofortüberweisung wird nicht mehr als eigenständige Zahlungsart angeboten. Sie wurde in das Klarna-Angebot integriert. Für neue Installationen sollte deshalb `Smartstore.KlarnaPay` oder eine andere aktuelle Klarna-Integration verwendet werden.
 
 {% hint style="warning" %}
-Ein vorhandenes obsoletes Plugin sollte nicht ohne vorherige Prüfung entfernt werden. Klären Sie zunächst, ob noch offene oder ältere Bestellungen auf dessen Systemnamen und Transaktionsdaten verweisen.
+Ein vorhandenes veraltetes Plugin sollte nicht ohne vorherige Prüfung entfernt werden. Klären Sie zunächst, ob noch offene oder ältere Bestellungen auf dessen Systemnamen und Transaktionsdaten verweisen.
 {% endhint %}
 
 ## Weiterführende Informationen

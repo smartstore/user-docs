@@ -62,7 +62,7 @@ Not every payment plugin connects to an external payment service provider. `Smar
 - **Billie** offers B2B invoice purchases. Bank transfer and direct debit are used as settlement methods.
 - With **MolliePay**, availability depends on the Mollie profile.
 
-## Obsolete payment plugins
+## Outdated payment plugins
 
 ### Santander
 
@@ -73,7 +73,7 @@ The former standalone Santander plugin is no longer included in the current Full
 Sofort bank transfer is no longer offered as a standalone payment method. It has been integrated into Klarna's offering. New installations should therefore use `Smartstore.KlarnaPay` or another current Klarna integration.
 
 {% hint style="warning" %}
-Do not remove an existing obsolete plugin without checking it first. Verify whether any open or older orders still reference its system name and transaction data.
+Do not remove an existing outdated plugin without checking it first. Verify whether any open or older orders still reference its system name and transaction data.
 {% endhint %}
 
 ## Further information
