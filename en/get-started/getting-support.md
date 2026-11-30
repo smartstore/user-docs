@@ -4,14 +4,31 @@ icon: comment-question
 
 # Getting Support
 
-## Service Program
+We support you as you get started with Smartstore and throughout the ongoing operation of your shop. Depending on your needs, you can use our services or choose a maintenance contract for technical support.
 
-To ensure that your online shop is up and running in good time, we offer you qualified support. We take care of the initial installation for you or adjust the design according to your wishes - and all this with the competence of the manufacturer. For more information about this topic, please visit [our website](https://smartstore.com/en/services/).
+## Services
 
-## Support Program
+To help you launch and develop your shop, we offer services tailored to your project. We can handle the setup, help with the technical foundations, and implement customizations. Our services include:
 
-Through a variety of support programs, we offer you the possibility to utilize the full potential of Smartstore. You have the choice to **book only the support you need**. For developers, agencies and end users alike, the Smartstore support programs offer the optimal solution for everyone. Additionally, you receive all exclusive premium plugins with the set-up of a support contract. For more information about this topic, please visit [our website](https://smartstore.com/en/maintenance-contracts/).
+* Initial installation and basic setup
+* Server and hosting setup
+* Setup of automated backups
+* Individual training sessions and webinars
+* Design customizations and development of additional features
+* Integration with existing business processes
 
-## Community Support
+Learn more on our [Services page](https://smartstore.com/en/services/).
 
-If you don’t have a support contract with us, please feel free to use [our forum](http://community.smartstore.com/index.php?%2Fforum%2F85-smartstorenet-english%2F=\&k=4bece6ba3e2c18927fe32d654cb5d9ba\&setlanguage=1\&cal_id=\&langid=1) to get answers to your questions.
+## Technical Support
+
+If you need reliable assistance from our team with questions or technical issues, choose a maintenance contract that fits your support needs. The contracts differ in their contact channels, included services, and guaranteed response times:
+
+* **Gold Support:** Online helpdesk with ticketing and a guaranteed response time of eight hours.
+* **Platinum Support:** Additional phone and emergency support, as well as assistance with in-house developments. The guaranteed response time is four hours.
+* **Enterprise Support:** A dedicated contact and 24/7 support with a guaranteed response time of 30 minutes.
+
+For full details and terms, see our [Maintenance Contracts](https://smartstore.com/en/maintenance-contracts/) page. If you need help choosing a contract, you can [contact us for advice](https://smartstore.com/en/contact-us/).
+
+{% hint style="info" %}
+You can also use our [forum](https://community.smartstore.com/) to ask questions and exchange ideas with other users.
+{% endhint %}
