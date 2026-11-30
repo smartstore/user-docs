@@ -1,23 +1,44 @@
-# How to install an Extension?
+# How do I install an extension?
 
-After you have completed the purchase, you can download the extension in its details view for an unlimited amount of time within the [Smartstore Community Marketplace](http://community.smartstore.com/index.php?/files/). The download will be carried out as a file with the extension **.zip** if it is a theme or a plugin. In case of a language pack, you download a file with the extension **.xml**.\
-&#x20;\
-When you've downloaded the extension on your computer, you install it by visiting the admin area within your Smartstore Shop.
+{% hint style="info" %}
+You can download purchased extensions again from their detail pages in the [Smartstore Community Marketplace](http://community.smartstore.com/marketplace).
+{% endhint %}
+
+Extensions let you customize your Smartstore:
+
+- Plugins add functionality
+- Themes change its appearance
+- Language resources provide translated text.
+
+You install extensions in the administration area. Plugins and themes require a **.zip** package. You can download language resources directly in the administration area or import them from an **.xml** file.
 
 ### Plugins
 
-Choose the menu item **Plugins->Manage plugins** and click on the button **Upload Plugin**. Choose the zip file you've downloaded in the [Smartstore Community Marketplace](http://community.smartstore.com/index.php?/files/) and click on **Upload & Install**. The plugin has now been installed and can be configured in the plugin management area.
+First, upload the plugin package. Then install the plugin in the plugin management area.
 
-![how\_to\_install\_an\_extension\_plugins.png](../../.gitbook/assets/how_to_install_an_extension_plugins.png)
+1. Go to **Plugins > Manage plugins** and click **Upload plugin**.
+2. Select the **.zip** file you received and click **Upload & Install package file**. Smartstore extracts the package.
+3. Under **Edit**, click **Reload list of plugins**. Find the new plugin and click **Install**.
+4. Click **Execute tasks** to complete the installation. You can then configure the plugin if needed.
+
+![Upload a plugin](../../.gitbook/assets/extend-smartstore_how-to-install_plugin.png)
 
 ### Themes
 
-Choose the menu item **Configuration>Themes** and click on the button **Upload Theme**. Choose the zip file you've downloaded in the [Smartstore Community Marketplace](http://community.smartstore.com/index.php?/files/) and click on **Upload & Install**. The theme  has now been installed and can be configured in the theme management area.
+Smartstore installs a theme when you upload its package. You can then activate and customize it for the shop you want.
 
-![how\_to\_install\_an\_extension\_themes.png](../../.gitbook/assets/how_to_install_an_extension_themes.png)
+1. Go to **Configuration > Themes** and click **Upload theme**.
+2. Select the **.zip** file you received and click **Upload & Install package file**.
+3. Click **Reload themes**. If necessary, select the shop, then activate or configure the installed theme.
 
-### Language packs
+![Upload a theme](../../.gitbook/assets/extend-smartstore_how-to-install_theme.png)
 
-Choose the menu item **Configuration->Regional Settings->Languages**. If you haven't yet created the language you want to import, create it by clicking on the button **New** and visiting the details view of this language. Here, you need to click on the button **Import Resources**. Choose the xml file you've downloaded in the [Smartstore Translation Portal](https://translate.smartstore.com/) or generated yourself and click on **Import Resources**. The language can now be chosen within your shop by your customers as long as it has already been activated.
+### Language resources
 
-![how\_to\_install\_an\_extension\_2025\_languages.png](../../.gitbook/assets/how_to_install_an_extension_2025_languages.png)
+You can download available languages directly in Smartstore. If you have received your own or previously exported language resources as an **.xml** file, import them into an existing language.
+
+1. Go to **Configuration > Regional Settings > Languages**. Under **Available Languages**, click **Download** to install a listed language. If the language you want is not listed, click **Add new**, create the language, and save it.
+2. To import an **.xml** file, open the language under **Installed Languages**. Select **Resources > Import resources**, leave the **Xml file** tab selected, choose the file, and click **Import resources**.
+3. To make the language available for customers to select in your shop, select **Published** in the language settings and save your changes.
+
+![Language management showing installed and available languages](../../.gitbook/assets/extend-smartstore_how-to-install_language.png)
