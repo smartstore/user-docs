@@ -30,5 +30,5 @@ Smartstore ist ein **Open-Source-Projekt**. Beiträge zum Quellcode und Fehlerbe
 
 Sichern Sie Ihren Shop und testen Sie eine Erweiterung vor dem Produktiveinsatz. Weitere Informationen:
 
+* [Wie erhalte ich eine Erweiterung?](community-marketplace/wie-erhalte-ich-eine-erweiterung.md)
 * [Wie installiere ich eine Erweiterung?](community-marketplace/wie-installiere-ich-eine-erweiterung.md)
-* [Wie kaufe ich eine Erweiterung?](community-marketplace/wie-kaufe-ich-eine-erweiterung.md)

@@ -57,4 +57,4 @@ Weitere Kriterien können durch Zahlungsfilter-Plugins hinzukommen. Wie Sie Rege
 
 ## Wie Sie weitere Zahlungsarten-Plugins bekommen
 
-Weitere Zahlart-Plugins können Sie im [Smartstore Community Marketplace](http://community.smartstore.com/index.php?/files/) herunterladen. Der **Smartstore Community Marketplace** ist der Ort, wo alle Ressourcen, die für Smartstore geschaffen wurden, angeboten werden. Diese können entweder kostenlos heruntergeladen oder gekauft werden. Für weitere Informationen, wie Sie Plugins kaufen und installieren können, lesen Sie bitte [Wie kaufe ich eine Erweiterung?](../../loslegen/community-marketplace/wie-kaufe-ich-eine-erweiterung.md) und [Wie installiere ich eine Erweiterung?](../../loslegen/community-marketplace/wie-installiere-ich-eine-erweiterung.md).
+Weitere Zahlungsarten-Plugins und Informationen zum Bezug finden Sie unter [Wie erhalte ich eine Erweiterung?](../../loslegen/community-marketplace/wie-erhalte-ich-eine-erweiterung.md). Die Einrichtung beschreibt [Wie installiere ich eine Erweiterung?](../../loslegen/community-marketplace/wie-installiere-ich-eine-erweiterung.md).

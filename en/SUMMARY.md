@@ -16,8 +16,8 @@
     * [Create Modified Docker Image](get-started/installing-smartstore/running-docker-images/create-modified-docker-image.md)
   * [Updating from Previous Versions](get-started/installing-smartstore/updating-from-previous-versions.md)
 * [Community & Marketplace](get-started/community-marketplace/README.md)
+  * [How Do I Get an Extension?](get-started/community-marketplace/how-to-get-an-extension.md)
   * [How to install an Extension?](get-started/community-marketplace/how-to-install-an-extension.md)
-  * [How to buy an Extension?](get-started/community-marketplace/how-to-buy-an-extension.md)
 * [Getting Support](get-started/getting-support.md)
 
 ## Discover

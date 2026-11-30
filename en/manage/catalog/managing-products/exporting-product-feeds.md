@@ -16,4 +16,4 @@ At the time you create an export profile, a task will be created for the generat
 
 ## How to Obtain More Feed Plugins
 
-More feed plugins can be obtained in the [SmartStore Community Marketplace](http://community.smartstore.com/marketplace/). The **SmartStore Community Marketplace** is where all the resources created for Smartstore are offered and can either be downloaded for free or purchased. For more information on how to buy and install plugins, please read the topics [How to Buy an Extension](../../../get-started/community-marketplace/how-to-buy-an-extension.md) and [How to Install an Extension](../../../get-started/community-marketplace/how-to-install-an-extension.md).
+For more feed plugins and information on how to obtain them, see [How Do I Get an Extension?](../../../get-started/community-marketplace/how-to-get-an-extension.md). For setup instructions, see [How to Install an Extension](../../../get-started/community-marketplace/how-to-install-an-extension.md).

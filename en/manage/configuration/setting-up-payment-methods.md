@@ -46,4 +46,4 @@ Payment methods may be restricted in many ways to prevent them from being offere
 
 ## How to Obtain More Payment Plugins
 
-More payment plugins can be obtained in the [Smartstore Community Marketplace](http://community.smartstore.com/index.php?/files/). The **Smartstore Community Marketplace** is the location where all the resources created for Smartstore are offered. These can either be downloaded for free or purchased. For more information on how to buy and install plugins, please read the topics [How to Buy an Extension](../../get-started/community-marketplace/how-to-buy-an-extension.md) and [How to Install an Extension](../../get-started/community-marketplace/how-to-install-an-extension.md).
+For more payment plugins and information on how to obtain them, see [How Do I Get an Extension?](../../get-started/community-marketplace/how-to-get-an-extension.md). For setup instructions, see [How to Install an Extension](../../get-started/community-marketplace/how-to-install-an-extension.md).

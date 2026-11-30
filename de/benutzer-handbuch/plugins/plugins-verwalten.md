@@ -24,7 +24,7 @@ Sie können Plugins auch manuell installieren, indem Sie sie in das Verzeichnis 
 
 ## Wie man weitere Plugins erhält
 
-Weitere Plugins können Sie über den [SmartStore Community Marketplace](http://community.smartstore.com/index.php?/files/) beziehen. Der **SmartStore Community Marketplace** ist der Ort, wo Sie alle für Smartstore erstellte Ressourcen angeboten finden und kostenlos oder gegen Bezahlung herunterladen können. Für weitere Informationen, wie Sie Plugins kaufen und installieren können, lesen Sie bitte [Wie kaufe ich eine Erweiterung?](plugins-verwalten.md) und [Wie installiere ich eine Erweiterung?](plugins-verwalten.md).
+Weitere Plugins und Informationen zu ihrem Bezug finden Sie unter [Wie erhalte ich eine Erweiterung?](../../loslegen/community-marketplace/wie-erhalte-ich-eine-erweiterung.md). Hinweise zur Einrichtung finden Sie unter [Wie installiere ich eine Erweiterung?](../../loslegen/community-marketplace/wie-installiere-ich-eine-erweiterung.md).
 
 ## Wie man ein Plugin lizenziert
 

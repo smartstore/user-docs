@@ -16,8 +16,8 @@
     * [Modifiziertes Docker-Image erstellen](loslegen/die-installation-von-smartstore/smartstore-docker-images-ausfuhren/modifiziertes-docker-image-erstellen.md)
   * [Update von vorherigen Versionen](loslegen/update-von-vorherigen-versionen.md)
 * [Community & Marketplace](loslegen/community-marketplace.md)
+  * [Wie erhalte ich eine Erweiterung?](loslegen/community-marketplace/wie-erhalte-ich-eine-erweiterung.md)
   * [Wie installiere ich eine Erweiterung?](loslegen/community-marketplace/wie-installiere-ich-eine-erweiterung.md)
-  * [Wie kaufe ich eine Erweiterung?](loslegen/community-marketplace/wie-kaufe-ich-eine-erweiterung.md)
 * [Support erhalten](loslegen/support-erhalten.md)
 
 ## Entdecken
