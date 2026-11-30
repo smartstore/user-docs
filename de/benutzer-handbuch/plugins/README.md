@@ -185,6 +185,7 @@ Zahlungsarten und Zahlungsdienstleister f체r unterschiedliche M채rkte und Gesch�
 * [MolliePay](#molliepay)
 * [OfflinePayment (Offline Zahlungsarten)](#offlinepayment-offline-zahlungsarten)
 * [Payever](#payever)
+* [Payone](#payone)
 * [PayPal](#paypal)
 * [PostFinance](#postfinance)
 * [Skrill](#skrill)
@@ -1314,6 +1315,23 @@ Bindet mehrere 체ber payever bereitgestellte Zahlungsprodukte ein. Der konkrete 
 * zentrale Zugangskonfiguration
 * Status- und Callback-Verarbeitung.
 {% endhint %}
+
+### Payone
+
+**Kostenpflichtig:** Ja
+
+Bindet PAYONE als Zahlungsdienstleister in den Smartstore-Checkout ein. Das Plugin stellt vier eigenst채ndige Zahlungsarten bereit und verarbeitet Zahlungsstatus 체ber Webhooks.
+
+{% hint style="info" %}
+**Wichtigste Features**
+
+* Kreditkarte, SEPA-Lastschrift, PayPal und Wero
+* sofortiger oder sp채terer Einzug bei geeigneten Zahlungsarten
+* vollst채ndige und teilweise Erstattungen sowie Stornierung noch nicht gebuchter Zahlungen
+* Webhook-Verarbeitung mit optionaler Wiederherstellung fehlender Bestellungen.
+{% endhint %}
+
+Weitere Informationen zur Einrichtung und Verwendung finden Sie in der Dokumentation zum Plugin [PAYONE](payone.md).
 
 ### PayPal
 

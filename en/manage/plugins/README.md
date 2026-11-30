@@ -185,6 +185,7 @@ Payment methods and service providers for different markets and business models.
 * [MolliePay](#molliepay)
 * [OfflinePayment](#offlinepayment)
 * [Payever](#payever)
+* [Payone](#payone)
 * [PayPal](#paypal)
 * [PostFinance](#postfinance)
 * [Skrill](#skrill)
@@ -1209,6 +1210,23 @@ Integrates payment products offered through payever, including instant payment a
 * Central credential configuration
 * Status and callback handling
 {% endhint %}
+
+### Payone
+
+**Paid:** Yes
+
+Integrates PAYONE into the Smartstore checkout. The plugin provides four separate payment methods and processes payment status updates through webhooks.
+
+{% hint style="info" %}
+**Key Features**
+
+* Credit card, SEPA Direct Debit, PayPal, and Wero
+* Immediate or later capture for eligible payment methods
+* Full and partial refunds, plus cancellation of payments not yet captured
+* Webhook processing with optional recovery of missing orders
+{% endhint %}
+
+For setup and usage details, see the [PAYONE](payone.md) plugin documentation.
 
 ### PayPal
 

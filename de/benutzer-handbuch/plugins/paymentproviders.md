@@ -5,7 +5,7 @@
 Smartstore bindet Zahlungsanbieter über eigenständige Plugins ein. Ein Teil dieser stellt eine fest definierte Auswahl an Zahlungsarten bereit. Andere Plugins überlassen die konkrete Auswahl dem angebundenen Zahlungsdienstleister. In diesen Fällen bestimmen unter anderem Händlervertrag, Land, Währung und Kontokonfiguration, welche Zahlungsarten Kunden im Checkout tatsächlich sehen.
 
 {% hint style="info" %}
-Die folgende Übersicht beschreibt den Stand vom **Juli 2026**. Zahlungsdienstleister können ihr Angebot unabhängig von Smartstore ändern.
+Die folgende Übersicht beschreibt den Stand vom **November 2026**. Zahlungsdienstleister können ihr Angebot unabhängig von Smartstore ändern.
 {% endhint %}
 
 ## Verfügbare Zahlungsplugins
@@ -25,6 +25,7 @@ Die folgende Übersicht beschreibt den Stand vom **Juli 2026**. Zahlungsdienstle
 | `Smartstore.KlarnaPay`<br>![Kostenpflichtig](https://img.shields.io/badge/Plugin-kostenpflichtig-f59e0b) | Klarna | Lastschrift, Direktüberweisung, Sofortzahlung, Rechnungskauf, Ratenzahlung |
 | `Smartstore.MolliePay`<br>![Kostenpflichtig](https://img.shields.io/badge/Plugin-kostenpflichtig-f59e0b) | Mollie | Bancontact, Belfius, BLIK, EPS, KBC, Klarna, Apple Pay, Banküberweisung, Kreditkarte, Giftcard, iDEAL, PayPal, Przelewy24, Paysafecard |
 | `Smartstore.Payever`<br>![Kostenpflichtig](https://img.shields.io/badge/Plugin-kostenpflichtig-f59e0b) | payever / Openbank / Santander | Santander Direktüberweisung, Openbank später zahlen, Openbank Ratenkauf, Openbank Finanzierung |
+| [`Smartstore.Payone`](payone.md)<br>![Kostenpflichtig](https://img.shields.io/badge/Plugin-kostenpflichtig-f59e0b) | PAYONE | Kreditkarte, SEPA-Lastschrift, PayPal, Wero |
 | `Smartstore.PostFinance`<br>![Kostenpflichtig](https://img.shields.io/badge/Plugin-kostenpflichtig-f59e0b) | PostFinance / Wallee | PostFinance Pay, TWINT, Visa, Mastercard, Apple Pay, Google Pay, Click to Pay, Rechnung, QR-Rechnung, eBill |
 | `Smartstore.Skrill`<br>![Kostenpflichtig](https://img.shields.io/badge/Plugin-kostenpflichtig-f59e0b) | Skrill Quick Checkout | Kreditkarte, Alipay, BLIK, Lastschrift, Dankort, ePay, Carte Bleue, Trustly, iDEAL, MB WAY, Multibanco, MyBank, Maestro, Mastercard, EPS, Neteller, Rapid Transfer, Paysafecard, Paysafecash, POLi, PostePay, Przelewy24, Rapyd, Visa, Visa Electron, Skrill Wallet |
 | `Smartstore.Wallet`<br>![Kostenpflichtig](https://img.shields.io/badge/Plugin-kostenpflichtig-f59e0b) | Smartstore | Guthabenzahlung |

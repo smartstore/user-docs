@@ -5,7 +5,7 @@
 Smartstore integrates payment providers through standalone plugins. Some of these provide a predefined set of payment methods. Other plugins leave the specific selection to the connected payment service provider. In these cases, factors such as the merchant agreement, country, currency, and account configuration determine which payment methods customers actually see during checkout.
 
 {% hint style="info" %}
-The following overview reflects the status as of **July 2026**. Payment service providers may change their offerings independently of Smartstore.
+The following overview reflects the status as of **November 2026**. Payment service providers may change their offerings independently of Smartstore.
 {% endhint %}
 
 ## Available payment plugins
@@ -25,6 +25,7 @@ The following overview reflects the status as of **July 2026**. Payment service 
 | `Smartstore.KlarnaPay`<br>![Paid](https://img.shields.io/badge/Plugin-paid-f59e0b) | Klarna | Direct debit, bank transfer, immediate payment, invoice purchase, installment payment |
 | `Smartstore.MolliePay`<br>![Paid](https://img.shields.io/badge/Plugin-paid-f59e0b) | Mollie | Bancontact, Belfius, BLIK, EPS, KBC, Klarna, Apple Pay, bank transfer, credit card, gift card, iDEAL, PayPal, Przelewy24, Paysafecard |
 | `Smartstore.Payever`<br>![Paid](https://img.shields.io/badge/Plugin-paid-f59e0b) | payever / Openbank / Santander | Santander instant bank transfer, Openbank pay later, Openbank installment purchase, Openbank financing |
+| [`Smartstore.Payone`](payone.md)<br>![Paid](https://img.shields.io/badge/Plugin-paid-f59e0b) | PAYONE | Credit card, SEPA Direct Debit, PayPal, Wero |
 | `Smartstore.PostFinance`<br>![Paid](https://img.shields.io/badge/Plugin-paid-f59e0b) | PostFinance / Wallee | PostFinance Pay, TWINT, Visa, Mastercard, Apple Pay, Google Pay, Click to Pay, invoice, QR-bill, eBill |
 | `Smartstore.Skrill`<br>![Paid](https://img.shields.io/badge/Plugin-paid-f59e0b) | Skrill Quick Checkout | Credit card, Alipay, BLIK, direct debit, Dankort, ePay, Carte Bleue, Trustly, iDEAL, MB WAY, Multibanco, MyBank, Maestro, Mastercard, EPS, Neteller, Rapid Transfer, Paysafecard, Paysafecash, POLi, PostePay, Przelewy24, Rapyd, Visa, Visa Electron, Skrill Wallet |
 | `Smartstore.Wallet`<br>![Paid](https://img.shields.io/badge/Plugin-paid-f59e0b) | Smartstore | Store credit payment |
