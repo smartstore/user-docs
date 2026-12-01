@@ -26,6 +26,8 @@ Richten Sie anschließend ein [E-Mail-Konto](konfiguration/e-mail-konten-einrich
 
 Erstellen Sie zunächst eine einfache Struktur mit wenigen [Warengruppen](../verwalten/katalog/warengruppen-organisieren.md). Legen Sie dann unter **Katalog > Produktverwaltung** ein [Produkt](../verwalten/katalog/produkte-verwalten/produkte-erstellen-und-bearbeiten.md) an. Erfassen Sie mindestens einen verständlichen Namen, eine Beschreibung, einen Preis und ein Produktbild. Ordnen Sie das Produkt einer Warengruppe zu und prüfen Sie seine Veröffentlichung und Verfügbarkeit.
 
+Wenn Sie bereits einen Produktkatalog haben, können Sie die Daten importieren, statt jedes Produkt einzeln anzulegen. Wie Sie dafür ein Importprofil einrichten und die importierten Produkte prüfen, erfahren Sie unter [Produkte importieren & exportieren](../verwalten/katalog/produkte-verwalten/produkte-importieren-exportieren.md).
+
 Öffnen Sie danach die Produktseite im Shop. Sind Text, Bild und Preis richtig dargestellt? Erscheint das Produkt in der vorgesehenen Warengruppe? Korrigieren Sie diese Grundlagen, bevor Sie einen größeren Katalog erfassen.
 {% endstep %}
 
@@ -40,7 +42,9 @@ Prüfen Sie die Kombinationen aus Lieferland, Versandart und Zahlungsart aus Kun
 {% step %}
 ### Shop-Inhalte vervollständigen
 
-Ergänzen Sie die Informationen, die Kunden vor einer Bestellung benötigen. Eigene Seiten bearbeiten Sie unter **CMS > Seiten und Inhalte**. Prüfen Sie insbesondere Kontaktinformationen, Versand- und Zahlungsinformationen sowie die für Ihren Shop erforderlichen rechtlichen Texte. Die Anleitung [Seiten und Inhalte verwalten](content-management/seiten-inhalte-verwalten.md) zeigt, wie Sie Seiten anlegen und bearbeiten.
+Ergänzen Sie die Informationen, die Kunden vor einer Bestellung benötigen. Eigene Seiten bearbeiten Sie unter **CMS > Seiten und Inhalte**. Prüfen Sie Ihre Kontaktinformationen sowie die Angaben zu Versand und Zahlung. Die Anleitung [Seiten und Inhalte verwalten](content-management/seiten-inhalte-verwalten.md) zeigt, wie Sie Seiten anlegen und bearbeiten.
+
+Prüfen und ergänzen Sie die rechtlichen Inhalte Ihres Shops, etwa Impressum, AGB, Datenschutzerklärung und Widerrufsbelehrung. Berücksichtigen Sie auch besondere rechtliche Hinweise oder Haftungsausschlüsse, wenn Ihr Angebot sie erfordert. Kontrollieren Sie, ob Kunden diese Seiten leicht finden können.
 
 Sehen Sie sich den Shop anschließend auf einem Smartphone und auf einem größeren Bildschirm an. Prüfen Sie Navigation, Lesbarkeit und die Darstellung Ihrer Produktbilder.
 {% endstep %}

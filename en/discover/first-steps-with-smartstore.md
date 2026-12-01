@@ -26,6 +26,8 @@ Next, set up an [email account](../manage/configuration/setting-up-email-account
 
 Start with a simple structure containing a few [categories](../manage/catalog/organizing-product-categories.md). Then create a [product](../manage/catalog/managing-products/creating-and-editing-products.md) under **Catalog > Manage Products**. Add at least a clear name, a description, a price, and a product image. Assign the product to a category and check its publication status and availability.
 
+If you already have a product catalog, you can import the data instead of creating each product individually. To learn how to set up an import profile and check the imported products, see [Importing & Exporting Products](../manage/catalog/managing-products/importing-exporting-products.md).
+
 Open the product page in your storefront. Are the text, image, and price displayed correctly? Does the product appear in the intended category? Fix these basics before adding a larger catalog.
 {% endstep %}
 
@@ -40,7 +42,9 @@ Check combinations of destination country, shipping method, and payment method f
 {% step %}
 ### Complete your store content
 
-Add the information customers need before placing an order. You can edit your own pages under **CMS > Topics**. Check your contact information, shipping and payment information, and the legal texts required for your store. The guide [Managing Pages & Topics](../manage/content-management/managing-pages-topics.md) explains how to create and edit pages.
+Add the information customers need before placing an order. You can edit your own pages under **CMS > Topics**. Check your contact information and the details you provide about shipping and payment. The guide [Managing Pages & Topics](../manage/content-management/managing-pages-topics.md) explains how to create and edit pages.
+
+Review and complete your store's legal content, such as terms and conditions, privacy policy and information on the right of withdrawal. Include any specific legal notices or disclaimers your offering requires. Make sure customers can find these pages easily.
 
 Then view your storefront on a phone and on a larger screen. Check the navigation, readability, and appearance of your product images.
 {% endstep %}
