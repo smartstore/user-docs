@@ -8,7 +8,7 @@ Größe, Form und Beschriftung der Muster lassen sich anpassen. Zusätzlich kön
 
 Bei den Größen XS bis M besteht das Muster nur aus der Farbe oder dem Bild. Ab Größe L können zusätzlich der Name des Attributwerts und Preise innerhalb des Musters angezeigt werden.
 
-<figure><img src="../../../../.gitbook/assets/attribute_swatches_layouts.png" alt="Farb- und Bildmuster auf einer Produktseite."><figcaption><p>Farb- und Bildmuster auf einer Produktseite</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/swatches-product-details.png" alt=""><figcaption></figcaption></figure>
 
 ## Farben oder Bilder hinterlegen <a href="#bilder-und-farben" id="bilder-und-farben"></a>
 
@@ -46,8 +46,6 @@ Mit **Optionsnamen anzeigen** zeigen Sie den Namen des Attributwerts im Muster. 
 | Keine                                | Kein Preis am Muster.                                                                                           |
 | Preisanpassung                       | Der Mehr- oder Minderpreis des Attributwerts, beispielsweise +20 €.                                             |
 | Produkt-, Vergleichs- und Grundpreis | Der berechnete Produktpreis für die jeweilige Auswahl sowie vorhandene Vergleichs- und Grundpreisinformationen. |
-
-<figure><img src="../../../../.gitbook/assets/attribute_swatches_price_preview.png" alt="Bildmuster mit angezeigten Preisen."><figcaption><p>Bildmuster mit angezeigten Preisen</p></figcaption></figure>
 
 Weitere Informationen zur Preisberechnung finden Sie unter [Preisregeln verstehen](../preisregeln-verstehen.md). Die allgemeine Anzeige von Mehr- und Minderpreisen wird in den [Katalogeinstellungen](../../../../benutzer-handbuch/konfiguration/einstellungen/katalogeinstellungen.md) festgelegt.
 
