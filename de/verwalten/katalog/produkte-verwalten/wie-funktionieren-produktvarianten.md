@@ -46,7 +46,7 @@ Wenn Sie ein Attribut wie Farbe oder Größe für mehrere Produkte verwenden, le
 
 Farb- und Bildmuster präsentieren Attributwerte auf der Produktseite als anklickbare Farbfelder oder Bilder. Ein Farbmuster kann aus einer oder mehreren Farben bestehen. Für ein Bildmuster wird ein Bild am Attributwert hinterlegt.
 
-<figure><img src="../../../.gitbook/assets/attribute_swatches_layouts.png" alt="Farb- und Bildmuster auf einer Produktseite."><figcaption><p>Farb- und Bildmuster auf einer Produktseite</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/swatches-product-details.png" alt=""><figcaption></figcaption></figure>
 
 Größe, Form und Beschriftung der Muster lassen sich anpassen. Wie Sie Farben oder Bilder hinterlegen und die Darstellung konfigurieren, erfahren Sie unter [Farb- und Bildmuster verwenden](wie-funktionieren-produktvarianten/farb-und-bildmuster-verwenden.md).
 
