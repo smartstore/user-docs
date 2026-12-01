@@ -1,119 +1,50 @@
 # PAYONE
 
-Das Plugin **PAYONE** bindet den Zahlungsdienstleister PAYONE in Smartstore ein. Es stellt Kreditkarte, SEPA-Lastschrift, PayPal und Wero als eigenständige Zahlungsarten bereit. Unterstützt werden Autorisierung und späterer Einzug bei geeigneten Zahlungsarten, vollständige und teilweise Erstattungen sowie die Aktualisierung des Zahlungsstatus über Webhooks.
+Mit dem kostenpflichtigen Enterprise-Plugin **PAYONE** bieten Sie Kreditkarte, SEPA-Lastschrift, PayPal und Wero als Zahlungsarten in Ihrem Shop an. Kunden wählen die gewünschte Zahlungsart im Checkout aus und schließen die Zahlung auf einer von PAYONE bereitgestellten Zahlungsseite ab. Anschließend kehren sie in den Shop zurück, wo Smartstore den Bestellvorgang abschließt und den Zahlungsstatus am Auftrag festhält.
 
-{% hint style="info" %}
-Die Zahlungsarten müssen sowohl im PAYONE-Konto freigeschaltet als auch in Smartstore aktiviert sein. Einen Vergleich mit anderen Zahlungsplugins finden Sie unter [Zahlungsanbieter und Zahlungsarten](paymentproviders.md).
-{% endhint %}
+Die vier PAYONE-Zahlungsarten lassen sich in Smartstore unabhängig voneinander aktivieren und anordnen. Zugangsdaten und grundlegende Einstellungen gelten dagegen gemeinsam für alle PAYONE-Zahlungsarten.
 
-## Unterstützte Zahlungsarten
+## So bezahlen Kunden mit PAYONE
 
-Das Plugin stellt vier Zahlungsarten bereit:
+Nach der Auswahl von **PAYONE Kreditkarte**, **PAYONE SEPA-Lastschrift**, **PAYONE PayPal** oder **PAYONE Wero** bleibt der Kunde zunächst im Smartstore-Checkout. Erst wenn er auf **Jetzt bezahlen** klickt, leitet Smartstore ihn zur von PAYONE bereitgestellten Zahlungsseite weiter. Dort gibt der Kunde die für die gewählte Zahlungsart erforderlichen Daten ein und bestätigt die Zahlung. Nach erfolgreichem Abschluss kehrt er in den Shop zurück.
 
-- PAYONE Kreditkarte
-- PAYONE SEPA-Lastschrift
-- PAYONE PayPal
-- PAYONE Wero.
+Bei Kreditkarte, PayPal und Wero können Sie festlegen, ob PAYONE den Betrag sofort einzieht oder zunächst nur autorisiert. Eine autorisierte Zahlung ziehen Sie später über die Auftragsverwaltung ein. Der Auftrag zeigt entsprechend den Zahlungsstatus **Autorisiert** oder **Bezahlt** an.
 
-Jede Zahlungsart kann unter **Konfiguration > Zahlungsarten** separat aktiviert, sortiert und eingeschränkt werden. Die Zugangsdaten und grundlegenden PAYONE-Einstellungen werden gemeinsam verwendet. Weitere Informationen finden Sie unter [Zahlungsarten einrichten](../konfiguration/zahlungsarten-einrichten.md).
+## So richten Sie Ihr PAYONE-Konto ein
 
-## Voraussetzungen
+Für die Einrichtung benötigen Sie ein PAYONE-Konto und Zugang zum PAYONE Merchant Portal. Sollte eine gewünschte Zahlungsart dort fehlen, wenden Sie sich an PAYONE.
 
-Für den Betrieb benötigen Sie ein PAYONE-Konto, die Freischaltung der gewünschten Zahlungsarten und Zugang zum PAYONE Merchant Portal. Dort erstellen Sie einen API-Schlüssel und einen Webhook-Schlüssel. Der Shop muss für die Webhook-Verarbeitung über eine öffentlich erreichbare HTTPS-Adresse verfügen.
-
-{% hint style="info" %}
-Für Tests kann die PAYONE-Preproduction-Umgebung verwendet werden. Verwenden Sie Zugangsdaten und Webhook-Schlüssel der jeweils ausgewählten Test- oder Live-Umgebung.
-{% endhint %}
+1. Öffnen Sie in Smartstore unter **Konfiguration > Zahlungsarten** eine der PAYONE-Zahlungsarten. Aktivieren Sie **Testumgebung nutzen**, wenn Sie das PAYONE-Testportal verwenden.
+2. Öffnen Sie im PAYONE Merchant Portal **Technische Einstellungen > Zahlungs-API** und wählen Sie **API-Schlüssel hinzufügen**. Das frei wählbare Label kann beispielsweise dem Namen Ihres Shops entsprechen.
+3. Übertragen Sie **API-Key Label**, **API-Key** und **API-Secret** in die bereits geöffnete Smartstore-Konfiguration.
+4. Erstellen Sie im PAYONE Merchant Portal unter **Webhooks** einen Webhook-Schlüssel. Tragen Sie **Webhook-ID** und **Webhook-Schlüssel** in Smartstore ein.
+5. Kopieren Sie die in Smartstore angezeigte **Webhook-URL** und fügen Sie im PAYONE Merchant Portal einen Webhook-Endpunkt mit dieser Adresse hinzu.
+6. Speichern Sie die Smartstore-Konfiguration. Mit **Verbindung testen** prüfen Sie abschließend, ob Smartstore PAYONE mit den eingetragenen API-Zugangsdaten in der ausgewählten Umgebung erreicht.
 
 ## Konfiguration
 
-Die Konfiguration verbindet Smartstore mit PAYONE und legt unter anderem Webhook-Verarbeitung und optionale Zahlungsgebühren fest. Die folgende Tabelle enthält die Einstellungen, die bei allen vier Zahlungsarten angezeigt werden.
+Mit **Testumgebung nutzen** verbindet sich Smartstore mit der PAYONE-Preproduction-Umgebung. Verwenden Sie dort die zugehörigen Testzugangsdaten. Für den Livebetrieb deaktivieren Sie die Einstellung und tragen die Zugangsdaten Ihres produktiven PAYONE-Kontos ein.
 
-![Konfiguration der Zahlungsart PAYONE-Wero](../../.gitbook/assets/module_payone_configuration.png)
+Über den eingerichteten Webhook-Endpunkt erhält Smartstore Statusänderungen zu PAYONE-Zahlungen und aktualisiert damit den Zahlungsstatus des zugehörigen Auftrags.
 
-| Einstellung | Beschreibung |
-|---|---|
-| **Testumgebung nutzen** | Verwendet die PAYONE-Preproduction-Umgebung. Die Option ist nach der Installation aktiviert. Für den Livebetrieb deaktivieren und die passenden Live-Zugangsdaten eintragen. |
-| **API-Key Label** | Die beim Anlegen des API-Schlüssels vergebene Bezeichnung. PAYONE verwendet sie in API-Anfragen als Händlerkennung. |
-| **API-Key** | Schlüssel zur Authentifizierung der API-Anfragen. |
-| **API-Secret** | Geheimer Schlüssel zum Signieren der API-Anfragen. |
-| **Verbindung testen** | Prüft das API-Key Label und die API-Zugangsdaten gegen die ausgewählte Umgebung, ohne eine Zahlung anzulegen. |
-| **Webhook-URL** | Die von Smartstore angezeigte Adresse für PAYONE-Benachrichtigungen. Kopieren Sie sie in die Webhook-Konfiguration des PAYONE-Portals. |
-| **Webhook-ID** | Kennung des im PAYONE-Portal erstellten Webhook-Schlüssels. Sie ist nicht der API-Key. |
-| **Webhook-Schlüssel** | Geheimer Schlüssel zur Prüfung der Signatur eingehender Webhooks. Er ist nicht das API-Secret. |
-| **Fehlende Aufträge wiederherstellen** | Ermöglicht die Wiederherstellung einer Bestellung anhand eines erfolgreichen Zahlungs-Webhooks, wenn sie beim regulären Rückweg nicht angelegt wurde. |
-| **Fehlenden Auftrag x Sekunden nach Zahlung wiederherstellen** | Mindestwartezeit vor einem Wiederherstellungsversuch. Standardmäßig **10 Sekunden**. |
-| **Fehlenden Auftrag nur bis x Stunden nach Zahlung wiederherstellen** | Höchstalter für eine Wiederherstellung. Standardmäßig **24 Stunden**; `0` hebt die Altersgrenze auf. |
-| **Auftragsnotizen anlegen** | Dokumentiert verarbeitete Zahlungsereignisse als interne Auftragsnotizen. |
-| **Zusätzliche Gebühr** | Zahlungsaufschlag als Festbetrag in der primären Shopwährung oder als Prozentsatz. |
+Da die Zahlung auf einer externen PAYONE-Seite abgeschlossen wird, kann der Rückweg zum Shop in seltenen Fällen unterbrochen werden, etwa wenn der Kunde das Browserfenster unmittelbar nach der Zahlung schließt. Mit **Fehlende Aufträge wiederherstellen** kann Smartstore den Bestellvorgang in diesem Fall anhand der bestätigten PAYONE-Zahlung und der noch vorhandenen Warenkorbdaten abschließen. Die Mindestwartezeit ermöglicht, dass die reguläre Auftragserstellung im Smartstore-Checkout zunächst abgeschlossen werden kann. Die Höchstdauer begrenzt, wie lange nach der Zahlung noch ein Wiederherstellungsversuch erfolgen darf.
 
-### Einstellungen je Zahlungsart
+Die **Transaktionsart** gilt gemeinsam für Kreditkarte, PayPal und Wero. Die Option **Sofort abbuchen** fordert den Einzug direkt beim Auftragseingang an. Bei **Autorisierung sofort, Abbuchung später** reserviert PAYONE den Betrag zunächst; den Einzug lösen Sie später in der Smartstore-Auftragsverwaltung aus.
 
-#### Kreditkarte und PayPal
+Bei Wero muss die gewählte Transaktionsart dem Betriebsmodus des PAYONE-Kontos entsprechen: **SingleImmediate** steht für den sofortigen Einzug, **EventDependent** für den späteren Einzug. Der zusätzlich auswählbare **Zeitpunkt des Wero-Einzugs** teilt dem Kunden mit, zu welchem Anlass der Einzug vorgesehen ist. Diese Angabe löst selbst keine automatische oder zeitgesteuerte Abbuchung aus.
 
-Bei beiden Zahlungsarten bietet die Einstellung **Transaktionsart** die Optionen **Autorisierung sofort, Abbuchung später** und **Sofort abbuchen**.
+Mit **Auftragsnotizen anlegen** dokumentiert Smartstore relevante PAYONE-Statusänderungen und eine gegebenenfalls ausgeführte Wiederherstellung am Auftrag. Unter **Zusätzliche Gebühr** können Sie außerdem einen festen oder prozentualen Aufschlag für die Zahlungsart hinterlegen.
 
-#### Wero
+## Zahlungen verwalten
 
-Zusätzlich zur **Transaktionsart** erscheint **Zeitpunkt des Wero-Einzugs**. Zur Auswahl stehen Versand, Zustellung, Verfügbarkeit, Erbringung der Dienstleistung und ein anderer Zeitpunkt. Diese Angabe informiert den Käufer lediglich über den vorgesehenen Einzug, sie löst jedoch weder eine automatische noch eine zeitgesteuerte Buchung aus. Die Transaktionsart muss zum bei PAYONE konfigurierten Wero-Betriebsmodus passen: **SingleImmediate** entspricht **Sofort abbuchen**, **EventDependent** entspricht **Autorisierung sofort, Abbuchung später**. Die Auswahl in Smartstore ändert den PAYONE-Betriebsmodus nicht.
+Eine zunächst autorisierte Zahlung können Sie in der Auftragsverwaltung einziehen oder vor dem Einzug stornieren. Für bereits eingezogene Zahlungen unterstützt das Plugin vollständige und teilweise Erstattungen.
 
-{% hint style="info" %}
-Die angezeigte **Transaktionsart** ist ein gemeinsamer PAYONE-Einstellungswert für Kreditkarte, PayPal und Wero. Eine Änderung in einer dieser Konfigurationsansichten gilt auch für die beiden anderen Zahlungsarten.
-{% endhint %}
+PAYONE informiert Smartstore auch über spätere Statusänderungen. Dadurch werden beispielsweise Erstattungen berücksichtigt, die direkt im PAYONE-Portal ausgelöst wurden. Lehnt PAYONE eine zuvor in Smartstore angeforderte Erstattung nachträglich ab, korrigiert das Plugin den am Auftrag gespeicherten Erstattungsbetrag.
 
-### PAYONE Merchant Portal vorbereiten
-
-1. Melden Sie sich im Test- oder Live-Portal von PAYONE an.
-2. Erstellen Sie einen API-Schlüssel und übertragen **API-Key Label**, **API-Key** und **API-Secret** nach Smartstore und speichern Sie die Konfiguration.
-3. Prüfen Sie die Zugangsdaten mit **Verbindung testen**.
-4. Erzeugen Sie unter **Webhooks** einen Webhook-Schlüssel. Tragen Sie dessen **Webhook-ID** und **geheimen Webhook-Schlüssel** in Smartstore ein.
-5. Fügen Sie im PAYONE-Portal einen Webhook-Endpunkt hinzu und übernehmen Sie die in Smartstore angezeigte **Webhook-URL**.
-6. Aktivieren Sie im PAYONE-Portal die gewünschten Zahlungsarten.
-
-{% hint style="info" %}
-Bei mehreren Shops wählen Sie vor der Konfiguration den passenden Shop-Geltungsbereich. Weitere Informationen finden Sie unter [Den Einstellungsbereich festlegen](../konfiguration/einstellungen/den-einstellungsbereich-festlegen.md).
-{% endhint %}
-
-### Autorisierung und Abbuchung
-
-Bei Kreditkarte, PayPal und Wero fordert das Plugin mit **Sofort abbuchen** den Einzug im Zahlungsablauf an. Bei **Autorisierung sofort, Abbuchung später** wird die Zahlung zunächst autorisiert und kann anschließend in der Smartstore-Auftragsverwaltung gebucht werden. Die verfügbaren Aktionen hängen vom tatsächlichen Zahlungsstatus ab. Weitere allgemeine Einstellungen zum automatischen Einzug finden Sie unter [Zahlung](../konfiguration/einstellungen/zahlung.md).
-
-{% hint style="warning" %}
-Zahlungsaufschläge können abhängig von Land, Kundengruppe und Zahlungsmittel rechtlich eingeschränkt oder unzulässig sein. Prüfen Sie die für Ihren Shop geltenden Anforderungen, bevor Sie eine zusätzliche Gebühr aktivieren.
-{% endhint %}
-
-## Checkout und Zahlungsstatus
-
-Nach Auswahl einer PAYONE-Zahlungsart führt Smartstore den Kunden zum gehosteten PAYONE-Checkout. Die Bestellung erhält danach zunächst den Zahlungsstatus **Ausstehend**, **Autorisiert** oder **Bezahlt**. Abgebrochene oder abgelehnte Zahlungen führen nicht zu einem erfolgreichen Zahlungsabschluss.
-
-PAYONE meldet spätere Änderungen per Webhook (Autorisierungen, Abbuchungen, abgelehnte oder stornierte Zahlungen sowie Erstattungen). Damit diese Meldungen verarbeitet werden können, müssen **Webhook-ID** und **Webhook-Schlüssel** hinterlegt und der Endpunkt im PAYONE-Portal eingerichtet sein.
-
-Ist **Fehlende Aufträge wiederherstellen** aktiviert, kann ein passender Zahlungs-Webhook eine beim regulären Rückweg fehlende Bestellung aus den vorhandenen Warenkorbdaten wiederherstellen. Die eingestellte Mindestwartezeit gibt dem normalen Bestellablauf Vorrang; nach Ablauf der Höchstdauer wird kein Wiederherstellungsversuch mehr unternommen. Aktivierte Auftragsnotizen dokumentieren relevante Webhook-Ereignisse und eine erfolgreiche Wiederherstellung.
-
-## Zahlungen bearbeiten
-
-Das Plugin unterstützt abhängig vom aktuellen Zahlungsstatus folgende Aktionen in der Smartstore-Auftragsverwaltung:
-
-- Einzug einer zuvor autorisierten Zahlung
-- vollständige Erstattung
-- teilweise Erstattung
-- Stornierung einer noch nicht gebuchten Zahlung.
-
-PAYONE-Webhooks gleichen bestätigte Erstattungen mit dem Auftrag ab, auch wenn sie im PAYONE-Portal ausgelöst wurden. Wird eine über Smartstore angeforderte Erstattung später abgelehnt, korrigiert das Plugin den lokal verbuchten Erstattungsbetrag.
-
-Weitere Informationen zu den Zahlungsaktionen finden Sie unter [Aufträge verwalten](../../verwalten/verkauf/auftrage-verwalten.md) und [Funktionen von Zahlart-Plugins](../konfiguration/zahlungsarten-einrichten.md#funktionen-von-zahlart-plugins).
-
-## Cookies und Datenschutz
-
-Die Zahlung wird auf der gehosteten Zahlungsseite von PAYONE durchgeführt. Nach der Weiterleitung gelten die Cookie- und Datenschutzhinweise von PAYONE und gegebenenfalls der gewählten Zahlungsart.
-
-Bei der Einleitung der Zahlung übermittelt Smartstore insbesondere Betrag, Währung und Referenzen zur Zuordnung von Kunde und Bestellung an PAYONE. Berücksichtigen Sie die Zahlungsabwicklung und die Datenübermittlung in den Datenschutzhinweisen Ihres Shops. Allgemeine Informationen zur Verwaltung von Cookie-Hinweisen finden Sie unter [Cookie-Manager](../konfiguration/cookie-manager.md).
+Weitere Informationen zu den verfügbaren Aktionen finden Sie unter [Aufträge verwalten](../../verwalten/verkauf/auftrage-verwalten.md) und [Funktionen von Zahlart-Plugins](../konfiguration/zahlungsarten-einrichten.md#funktionen-von-zahlart-plugins).
 
 ## Weiterführende Informationen
 
-- [Zahlungsanbieter und Zahlungsarten](paymentproviders.md)
-- [Zahlungsarten einrichten](../konfiguration/zahlungsarten-einrichten.md)
-- [Zahlungseinstellungen](../konfiguration/einstellungen/zahlung.md)
-- [Aufträge verwalten](../../verwalten/verkauf/auftrage-verwalten.md)
-- [Den Einstellungsbereich festlegen](../konfiguration/einstellungen/den-einstellungsbereich-festlegen.md)
-- [Cookie-Manager](../konfiguration/cookie-manager.md)
+* [Zahlungsanbieter und Zahlungsarten](paymentproviders.md)
+* [Zahlungsarten einrichten](../konfiguration/zahlungsarten-einrichten.md)
+* [Aufträge verwalten](../../verwalten/verkauf/auftrage-verwalten.md)
