@@ -32,13 +32,13 @@ Im Feld **Icon** wählen Sie links die Quelle aus. Öffnen Sie anschließend rec
 | **Kit**        | Ein Kit ist eine für den Shop zusammengestellte Auswahl. Beginnen Sie hier, wenn Sie ein gängiges Motiv wie einen Warenkorb oder einen Briefumschlag suchen.                                                              |
 | **Bibliothek** | Hier durchsuchen Sie den Bestand eines bestimmten Anbieters wie HugeIcons, Bootstrap Icons oder Font Awesome. Diese Auswahl eignet sich, wenn ein Motiv im Kit fehlt oder Sie eine bestimmte Zeichnung verwenden möchten. |
 
-![Quellenauswahl im Icon-Browser: Unter „Kits“ und „Libraries“ wählen Sie die Sammlung für die anschließende Motivsuche.](../../.gitbook/assets/icon-browser-bibliotheksauswahl.png)
+![Quellenauswahl im Icon-Browser: Unter „Kits“ und „Libraries“ wählen Sie die Sammlung für die anschließende Motivsuche.](../../.gitbook/assets/icon-browser-bibliotheksauswahl-v3.jpg)
 
 {% hint style="info" %}
 **Was macht die Auswahl für Ihren Shop aus?** Smartstore bündelt die Icons eines Kits in einer gemeinsamen Bilddatei, einem sogenannten _Sprite_. Der Browser Ihrer Kunden kann diese Datei für mehrere Symbole wiederverwenden. Wählen Sie ein Icon direkt aus einer Bibliothek, speichern Sie für den Menüeintrag genau dieses Bibliotheksmotiv. Dadurch wird es dem Kit nicht automatisch hinzugefügt. Wenn Sie später die Standardbibliothek Ihres Shops wechseln, bleibt an diesem Eintrag das ausdrücklich gewählte Motiv erhalten.
 {% endhint %}
 
-![Icon-Browser mit ausgewähltem T-Shirt, geöffnetem Symbolraster und den drei Vorschaugrößen.](../../.gitbook/assets/icon-browser-t-shirt.jpg)
+![Icon-Browser mit ausgewähltem T-Shirt, geöffnetem Symbolraster und den drei Vorschaugrößen.](../../.gitbook/assets/icon-browser-t-shirt-v3.png)
 
 ### Das ausgewählte Icon gestalten
 
@@ -66,6 +66,6 @@ Nach der Auswahl können Sie das Motiv über die **Werkzeugleiste** anpassen. We
 
 Unter **Icon-Größe für Mein Konto** wählen Sie ebenfalls zwischen 16, 20 und 24 Pixeln. Für diesen Bereich gibt es ausschließlich die Größeneinstellung.
 
-![Einstellungen „Icons“ mit aktiviertem Offcanvas-Menü, den drei Größen und dem Feld „Ersatzicon“.](../../.gitbook/assets/screenshot.png)
+![Icon-Einstellungen für Hauptmenü-Dropdowns und Offcanvas-Menü mit jeweils einem Schalter für die Anzeige, der Icon-Größe und dem Ersatzicon.](../../.gitbook/assets/icon-einstellungen-hauptmenue-dropdowns-offcanvas.png)
 
 **Welches Ersatzicon passt?** Ein schlichter Rechtspfeil oder eine nach rechts zeigende Winkelspitze (Chevron) eignet sich für eine Liste von Links. Beide vermitteln „Hier geht es weiter“, ohne dem Eintrag eine bestimmte Bedeutung zuzuschreiben. Hat zum Beispiel „Bekleidung“ bereits ein T-Shirt als Icon, können die übrigen Links derselben Gruppe einen dezenten Pfeil erhalten. Möchten Sie mit dem T-Shirt gezielt nur „Bekleidung“ hervorheben, lassen Sie das Feld **Ersatzicon** leer.
