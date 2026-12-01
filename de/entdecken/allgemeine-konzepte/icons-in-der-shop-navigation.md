@@ -32,11 +32,13 @@ Im Feld **Icon** wählen Sie links die Quelle aus. Öffnen Sie anschließend rec
 | **Kit**        | Ein Kit ist eine für den Shop zusammengestellte Auswahl. Beginnen Sie hier, wenn Sie ein gängiges Motiv wie einen Warenkorb oder einen Briefumschlag suchen.                                                              |
 | **Bibliothek** | Hier durchsuchen Sie den Bestand eines bestimmten Anbieters wie HugeIcons, Bootstrap Icons oder Font Awesome. Diese Auswahl eignet sich, wenn ein Motiv im Kit fehlt oder Sie eine bestimmte Zeichnung verwenden möchten. |
 
+![Quellenauswahl im Icon-Browser: Unter „Kits“ und „Libraries“ wählen Sie die Sammlung für die anschließende Motivsuche.](../../.gitbook/assets/icon-browser-bibliotheksauswahl.png)
+
 {% hint style="info" %}
 **Was macht die Auswahl für Ihren Shop aus?** Smartstore bündelt die Icons eines Kits in einer gemeinsamen Bilddatei, einem sogenannten _Sprite_. Der Browser Ihrer Kunden kann diese Datei für mehrere Symbole wiederverwenden. Wählen Sie ein Icon direkt aus einer Bibliothek, speichern Sie für den Menüeintrag genau dieses Bibliotheksmotiv. Dadurch wird es dem Kit nicht automatisch hinzugefügt. Wenn Sie später die Standardbibliothek Ihres Shops wechseln, bleibt an diesem Eintrag das ausdrücklich gewählte Motiv erhalten.
 {% endhint %}
 
-![Icon-Browser mit Quellenauswahl, Suchfeld, Motivvorschau und Einstellung der Vorschaugröße.](../../.gitbook/assets/screenshot.png)
+![Icon-Browser mit ausgewähltem T-Shirt, geöffnetem Symbolraster und den drei Vorschaugrößen.](../../.gitbook/assets/icon-browser-t-shirt.jpg)
 
 ### Das ausgewählte Icon gestalten
 
