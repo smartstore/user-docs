@@ -32,6 +32,7 @@
   * [Mit mehreren Shops arbeiten](benutzer-handbuch/allgemeine-konzepte/mit-mehreren-shops-arbeiten.md)
   * [SEO](benutzer-handbuch/allgemeine-konzepte/seo.md)
   * [Bilder hochladen](benutzer-handbuch/allgemeine-konzepte/bilder-hochladen.md)
+  * [Icons in der Shop-Navigation](entdecken/allgemeine-konzepte/icons-in-der-shop-navigation.md)
   * [Vorschau für Designs & Shops](benutzer-handbuch/allgemeine-konzepte/vorschau-fur-designs-shops.md)
   * [Als PDF herunterladen](benutzer-handbuch/allgemeine-konzepte/als-pdf-herunterladen.md)
   * [Tabellenansichten](benutzer-handbuch/allgemeine-konzepte/tabellenansichten.md)
