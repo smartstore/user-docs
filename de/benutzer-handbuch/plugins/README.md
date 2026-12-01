@@ -14,184 +14,184 @@ Installierte Plugins aktivieren, konfigurieren, aktualisieren oder entfernen Sie
 
 ## Plugin-Gruppen
 
-Die Plugins sind nach Funktionsbereichen gegliedert, ähnlich der Struktur im Smartstore-Backend. Hier gelangen Sie direkt zur [alphabetisch sortierten Liste](#plugins-von-a-bis-z).
+Die Plugins sind nach Funktionsbereichen gegliedert, ähnlich der Struktur im Smartstore-Backend. Hier gelangen Sie direkt zur [alphabetisch sortierten Liste](./#plugins-von-a-bis-z).
 
 ### Administration
 
 Plugins für administrative Abläufe, Nummernformate und die Auswertung von Suchvorgängen.
 
-* [OrderNumberFormatter (Nummernkreis-Formatierer)](#ordernumberformatter-nummernkreis-formatierer)
-* [SearchLog (Suchprotokollierung)](#searchlog-suchprotokollierung)
+* [OrderNumberFormatter (Nummernkreis-Formatierer)](./#ordernumberformatter-nummernkreis-formatierer)
+* [SearchLog (Suchprotokollierung)](./#searchlog-suchprotokollierung)
 
 ### Analysen
 
 Plugins zur Erfassung, Auswertung und Visualisierung von Besucher- und Shopdaten.
 
-* [ETracker](#etracker)
-* [Google.Analytics](#googleanalytics)
+* [ETracker](./#etracker)
+* [Google.Analytics](./#googleanalytics)
 
 ### B2B
 
 Funktionen für Freigabeprozesse und besondere Anforderungen im Geschäftskundenbereich.
 
-* [CartApproval (Warenkorb Genehmigungen)](#cartapproval-warenkorb-genehmigungen)
+* [CartApproval (Warenkorb Genehmigungen)](./#cartapproval-warenkorb-genehmigungen)
 
 ### Content-Management
 
 Plugins zur Erstellung, Pflege und Präsentation von Inhalten und Medien.
 
-* [Blog](#blog)
-* [ContentSlider](#contentslider)
-* [Faq](#faq)
-* [FileManager](#filemanager)
-* [Forums](#forums)
-* [MediaManager](#mediamanager)
-* [MegaMenu](#megamenu)
-* [News](#news)
-* [PageBuilder](#pagebuilder)
-* [Pixlr](#pixlr)
-* [Polls (Umfragen)](#polls-umfragen)
-* [RemoveBadge](#removebadge)
-* [Timeline](#timeline)
+* [Blog](./#blog)
+* [ContentSlider](./#contentslider)
+* [Faq](./#faq)
+* [FileManager](./#filemanager)
+* [Forums](./#forums)
+* [MediaManager](./#mediamanager)
+* [MegaMenu](./#megamenu)
+* [News](./#news)
+* [PageBuilder](./#pagebuilder)
+* [Pixlr](./#pixlr)
+* [Polls (Umfragen)](./#polls-umfragen)
+* [RemoveBadge](./#removebadge)
+* [Timeline](./#timeline)
 
 ### Daten
 
 Schnittstellen und Exportfunktionen für strukturierte Produkt-, Auftrags- und Katalogdaten.
 
-* [BMEcat (Datenaustausch)](#bmecat-datenaustausch)
-* [CommonExportProviders (Datenexporte)](#commonexportproviders-datenexporte)
-* [PdfExport](#pdfexport)
+* [BMEcat (Datenaustausch)](./#bmecat-datenaustausch)
+* [CommonExportProviders (Datenexporte)](./#commonexportproviders-datenexporte)
+* [PdfExport](./#pdfexport)
 
 ### Entwicklung
 
 Werkzeuge und Schnittstellen für Entwicklung, Integration und Automatisierung.
 
-* [DevTools](#devtools)
-* [WebApi](#webapi)
+* [DevTools](./#devtools)
+* [WebApi](./#webapi)
 
 ### Künstliche Intelligenz (KI)
 
 KI-Funktionen und Anbieteranbindungen für die automatisierte Erstellung und Verarbeitung von Inhalten.
 
-* [AI (Smartstore KI Basis-Plugin)](#ai-smartstore-ki-basis-plugin)
-* [ChatGPT (OpenAI ChatGPT)](#chatgpt-openai-chatgpt)
-* [Claude (Anthropic Claude)](#claude-anthropic-claude)
-* [DeepSeek](#deepseek)
-* [Google.Gemini](#googlegemini)
-* [Ollama (KI-Provider)](#ollama-ki-provider)
+* [AI (Smartstore KI Basis-Plugin)](./#ai-smartstore-ki-basis-plugin)
+* [ChatGPT (OpenAI ChatGPT)](./#chatgpt-openai-chatgpt)
+* [Claude (Anthropic Claude)](./#claude-anthropic-claude)
+* [DeepSeek](./#deepseek)
+* [Google.Gemini](./#googlegemini)
+* [Ollama (KI-Provider)](./#ollama-ki-provider)
 
 ### Marketing
 
 Funktionen für Reichweite, Kundenansprache, Produktempfehlungen und externe Marketingdienste.
 
-* [AddToAny](#addtoany)
-* [AttributeRules (Regeln für Produktattribute)](#attributerules-regeln-für-produktattribute)
-* [BeezUp (BeezUP Feed)](#beezup-beezup-feed)
-* [Billiger](#billiger)
-* [Botsonic](#botsonic)
-* [Brevo (E-Mail-Synchronisierung)](#brevo-e-mail-synchronisierung)
-* [cXmlPunchout](#cxmlpunchout)
-* [EmailReminder (E-Mail-Erinnerung)](#emailreminder-e-mail-erinnerung)
-* [Google.MerchantCenter (Google Merchant Center Feed)](#googlemerchantcenter-google-merchant-center-feed)
-* [Google.Remarketing](#googleremarketing)
-* [Guenstiger (Guenstiger Feed)](#guenstiger-guenstiger-feed)
-* [Idealo (Idealo Feed)](#idealo-idealo-feed)
-* [MailChimp (E-Mail Synchronisierung)](#mailchimp-e-mail-synchronisierung)
-* [PersonalPromo (Personalisierte Produktempfehlungen)](#personalpromo-personalisierte-produktempfehlungen)
+* [AddToAny](./#addtoany)
+* [AttributeRules (Regeln für Produktattribute)](./#attributerules-regeln-für-produktattribute)
+* [BeezUp (BeezUP Feed)](./#beezup-beezup-feed)
+* [Billiger](./#billiger)
+* [Botsonic](./#botsonic)
+* [Brevo (E-Mail-Synchronisierung)](./#brevo-e-mail-synchronisierung)
+* [cXmlPunchout](./#cxmlpunchout)
+* [EmailReminder (E-Mail-Erinnerung)](./#emailreminder-e-mail-erinnerung)
+* [Google.MerchantCenter (Google Merchant Center Feed)](./#googlemerchantcenter-google-merchant-center-feed)
+* [Google.Remarketing](./#googleremarketing)
+* [Guenstiger (Guenstiger Feed)](./#guenstiger-guenstiger-feed)
+* [Idealo (Idealo Feed)](./#idealo-idealo-feed)
+* [MailChimp (E-Mail Synchronisierung)](./#mailchimp-e-mail-synchronisierung)
+* [PersonalPromo (Personalisierte Produktempfehlungen)](./#personalpromo-personalisierte-produktempfehlungen)
 
 ### Mobil
 
 Anbindungen für mobile Kommunikationsdienste.
 
-* [Clickatell (Clickatell SMS-Anbieter)](#clickatell-clickatell-sms-anbieter)
+* [Clickatell (Clickatell SMS-Anbieter)](./#clickatell-clickatell-sms-anbieter)
 
 ### Performance
 
 Plugins zur Beschleunigung, Skalierung und Optimierung der Storefront und ihrer Medien.
 
-* [Azure (Microsoft Azure Services)](#azure-microsoft-azure-services)
-* [MegaSearch](#megasearch)
-* [MegaSearchPlus](#megasearchplus)
-* [OutputCache (Ausgabecache)](#outputcache-ausgabecache)
-* [Redis](#redis)
-* [TinyImage](#tinyimage)
+* [Azure (Microsoft Azure Services)](./#azure-microsoft-azure-services)
+* [MegaSearch](./#megasearch)
+* [MegaSearchPlus](./#megasearchplus)
+* [OutputCache (Ausgabecache)](./#outputcache-ausgabecache)
+* [Redis](./#redis)
+* [TinyImage](./#tinyimage)
 
 ### Recht
 
 Plugins zur Unterstützung rechtlicher Informations-, Datenschutz- und Kennzeichnungspflichten.
 
-* [GDPR (DSGVO)](#gdpr-dsgvo)
-* [GPSR (Allgemeine Produktsicherheitsverordnung)](#gpsr-allgemeine-produktsicherheitsverordnung)
-* [TrustedShops (Trusted Shops Widgets)](#trustedshops-trusted-shops-widgets)
-* [Warranty (EU-Garantiekennzeichnung)](#warranty-eu-garantiekennzeichnung)
-* [Withdrawal (Vertragswiderruf von Bestellungen)](#withdrawal-vertragswiderruf-von-bestellungen)
+* [GDPR (DSGVO)](./#gdpr-dsgvo)
+* [GPSR (Allgemeine Produktsicherheitsverordnung)](./#gpsr-allgemeine-produktsicherheitsverordnung)
+* [TrustedShops (Trusted Shops Widgets)](./#trustedshops-trusted-shops-widgets)
+* [Warranty (EU-Garantiekennzeichnung)](./#warranty-eu-garantiekennzeichnung)
+* [Withdrawal (Vertragswiderruf von Bestellungen)](./#withdrawal-vertragswiderruf-von-bestellungen)
 
 ### Sicherheit
 
 Plugins zum Schutz vor Bots sowie zur geografischen oder netzwerkbasierten Zugriffskontrolle.
 
-* [Apple.Auth (Apple Login)](#appleauth-apple-login)
-* [CaptchaFox (CaptchaFox CAPTCHA)](#captchafox-captchafox-captcha)
-* [Facebook.Auth (Facebook Login)](#facebookauth-facebook-login)
-* [FriendlyCaptcha](#friendlycaptcha)
-* [GeoBlocker](#geoblocker)
-* [Google.Auth (Google Login)](#googleauth-google-login)
-* [Microsoft.Auth (Microsoft Login)](#microsoftauth-microsoft-login)
-* [Twitter.Auth (X Login)](#twitterauth-x-login)
+* [Apple.Auth (Apple Login)](./#appleauth-apple-login)
+* [CaptchaFox (CaptchaFox CAPTCHA)](./#captchafox-captchafox-captcha)
+* [Facebook.Auth (Facebook Login)](./#facebookauth-facebook-login)
+* [FriendlyCaptcha](./#friendlycaptcha)
+* [GeoBlocker](./#geoblocker)
+* [Google.Auth (Google Login)](./#googleauth-google-login)
+* [Microsoft.Auth (Microsoft Login)](./#microsoftauth-microsoft-login)
+* [Twitter.Auth (X Login)](./#twitterauth-x-login)
 
 ### Steuern
 
 Standardanbieter zur Steuerberechnung in Smartstore.
 
-* [Tax (Standard-Steuerberechnung)](#tax-standard-steuerberechnung)
+* [Tax (Standard-Steuerberechnung)](./#tax-standard-steuerberechnung)
 
 ### Suchmaschinenoptimierung (SEO)
 
 Werkzeuge für Weiterleitungen, URL-Migrationen und den Erhalt bestehender Suchmaschinenverweise.
 
-* [BizUrlMapper (SmartStore.biz URL Mapper)](#bizurlmapper-smartstorebiz-url-mapper)
-* [LegacyUrlRewriter](#legacyurlrewriter)
-* [UrlRewriter](#urlrewriter)
+* [BizUrlMapper (SmartStore.biz URL Mapper)](./#bizurlmapper-smartstorebiz-url-mapper)
+* [LegacyUrlRewriter](./#legacyurlrewriter)
+* [UrlRewriter](./#urlrewriter)
 
 ### Verkauf
 
 Funktionen für Preisgestaltung, Schnellbestellungen und die Anbindung von Beschaffungssystemen.
 
-* [DependingPrices (Preis-Abhängigkeiten)](#dependingprices-preis-abhängigkeiten)
-* [DirectOrder (Direktbestellung)](#directorder-direktbestellung)
-* [Oci](#oci)
-* [OpenTrans (OpenTrans Export)](#opentrans-opentrans-export)
+* [DependingPrices (Preis-Abhängigkeiten)](./#dependingprices-preis-abhängigkeiten)
+* [DirectOrder (Direktbestellung)](./#directorder-direktbestellung)
+* [Oci](./#oci)
+* [OpenTrans (OpenTrans Export)](./#opentrans-opentrans-export)
 
 ### Versand
 
 Versandkostenberechnung und Standardanbieter für unterschiedliche Versandmodelle.
 
-* [DimensionPricing (Versandkosten nach Maß)](#dimensionpricing-versandkosten-nach-maß)
-* [Shipping (Versandarten)](#shipping-versandarten)
-* [ShippingByWeight (Versand nach Gewicht)](#shippingbyweight-versand-nach-gewicht)
+* [DimensionPricing (Versandkosten nach Maß)](./#dimensionpricing-versandkosten-nach-maß)
+* [Shipping (Versandarten)](./#shipping-versandarten)
+* [ShippingByWeight (Versand nach Gewicht)](./#shippingbyweight-versand-nach-gewicht)
 
 ### Zahlung
 
 Zahlungsarten und Zahlungsdienstleister für unterschiedliche Märkte und Geschäftsmodelle.
 
-* [AdyenPay](#adyenpay)
-* [AmazonPay](#amazonpay)
-* [BilliePay](#billiepay)
-* [EasyCredit](#easycredit)
-* [GiroCode](#girocode)
-* [IdealPayment](#idealpayment)
-* [IonosPayment (ipayment Zahlungsarten)](#ionospayment-ipayment-zahlungsarten)
-* [KlarnaPay](#klarnapay)
-* [MolliePay](#molliepay)
-* [OfflinePayment (Offline Zahlungsarten)](#offlinepayment-offline-zahlungsarten)
-* [Payever](#payever)
-* [Payone](#payone)
-* [PayPal](#paypal)
-* [PostFinance](#postfinance)
-* [Skrill](#skrill)
-* [Sofortueberweisung](#sofortueberweisung)
-* [Stripe](#stripe)
-* [Wallet (Guthabenkonto)](#wallet-guthabenkonto)
+* [AdyenPay](./#adyenpay)
+* [AmazonPay](./#amazonpay)
+* [BilliePay](./#billiepay)
+* [EasyCredit](./#easycredit)
+* [GiroCode](./#girocode)
+* [IdealPayment](./#idealpayment)
+* [IonosPayment (ipayment Zahlungsarten)](./#ionospayment-ipayment-zahlungsarten)
+* [KlarnaPay](./#klarnapay)
+* [MolliePay](./#molliepay)
+* [OfflinePayment (Offline Zahlungsarten)](./#offlinepayment-offline-zahlungsarten)
+* [Payever](./#payever)
+* [Payone](./#payone)
+* [PayPal](./#paypal)
+* [PostFinance](./#postfinance)
+* [Skrill](./#skrill)
+* [Sofortueberweisung](./#sofortueberweisung)
+* [Stripe](./#stripe)
+* [Wallet (Guthabenkonto)](./#wallet-guthabenkonto)
 
 ## Plugins von A bis Z
 
@@ -1320,14 +1320,14 @@ Bindet mehrere über payever bereitgestellte Zahlungsprodukte ein. Der konkrete 
 
 **Kostenpflichtig:** Ja
 
-Bindet PAYONE als Zahlungsdienstleister in den Smartstore-Checkout ein. Das Plugin stellt vier eigenständige Zahlungsarten bereit und verarbeitet Zahlungsstatus über Webhooks.
+Bindet PAYONE als Zahlungsdienstleister in den Smartstore-Checkout ein. Das Plugin stellt vier eigenständige Zahlungsarten bereit und aktualisiert den Zahlungsstatus über Webhooks.
 
 {% hint style="info" %}
 **Wichtigste Features**
 
-* Kreditkarte, SEPA-Lastschrift, PayPal und Wero
-* sofortiger oder späterer Einzug bei geeigneten Zahlungsarten
-* vollständige und teilweise Erstattungen sowie Stornierung noch nicht gebuchter Zahlungen
+* Kreditkarte, SEPA-Lastschrift, PayPal und Wero.
+* Sofortige Abbuchung oder späterer Einzug über die Auftragsverwaltung.
+* Vollständige und teilweise Erstattungen sowie Stornierung noch nicht gebuchter Zahlungen.
 * Webhook-Verarbeitung mit optionaler Wiederherstellung fehlender Bestellungen.
 {% endhint %}
 
