@@ -19,13 +19,9 @@ Ein T-Shirt neben „Bekleidung“ oder ein Briefumschlag neben „Kontakt“ hi
 
 **Menüeintrag.** Öffnen Sie **CMS → Menüs** und wählen Sie das gewünschte Menü. Bearbeiten Sie den einzelnen Eintrag, etwa „Kontakt“. Im Reiter **Allgemein** finden Sie das Feld **Icon**. Wählen Sie dort das Motiv aus und speichern Sie den Menüeintrag.
 
-![Menüeintrag „Kontakt“ im Reiter „Allgemein“ mit ausgewähltem Briefumschlag.](../../.gitbook/assets/screenshot.png)
-
 **Warengruppe.** Seit Smartstore 7 lässt sich für jede Warengruppe ein eigenes Icon hinterlegen. Öffnen Sie **Katalog → Warengruppen**, bearbeiten Sie die gewünschte Warengruppe und wählen Sie unter **Allgemein → Icon** ein Motiv aus. Speichern Sie anschließend die Warengruppe.
 
 Das lohnt sich besonders, wenn Ihr Shop die Navigation aus dem Katalog aufbaut. Hinterlegen Sie etwa bei „Bekleidung“ ein T-Shirt, steht dieses Motiv auch im Hauptmenü, in der mobilen Navigation und im Kategoriemenü zur Verfügung, sobald die Warengruppe dort angezeigt wird und Icons für den Bereich eingeschaltet sind. Sie pflegen das Motiv einmal an der Warengruppe. Auch im Warengruppenbaum der Administration sehen Sie das gewählte Symbol.
-
-![Warengruppe „Bekleidung“ mit dem Feld „Icon“ und dem ausgewählten T-Shirt.](../../.gitbook/assets/screenshot.png)
 
 ## Den Icon-Browser verwenden
 
