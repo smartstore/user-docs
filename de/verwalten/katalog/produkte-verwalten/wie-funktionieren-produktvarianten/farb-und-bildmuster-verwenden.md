@@ -8,7 +8,7 @@ Größe, Form und Beschriftung der Muster lassen sich anpassen. Zusätzlich kön
 
 Bei den Größen XS bis M besteht das Muster nur aus der Farbe oder dem Bild. Ab Größe L können zusätzlich der Name des Attributwerts und Preise innerhalb des Musters angezeigt werden.
 
-<figure><img src="../../../../.gitbook/assets/swatches-product-details.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/swatches-product-details.png" alt=""><figcaption><p>Farb- und Bildmuster mit Namen und Preisen auf einer Produktseite.</p></figcaption></figure>
 
 ## Farben oder Bilder hinterlegen <a href="#bilder-und-farben" id="bilder-und-farben"></a>
 
