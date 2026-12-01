@@ -32,6 +32,7 @@
   * [Working with Multiple Stores](discover/common-concepts/working-with-multiple-stores.md)
   * [SEO](discover/common-concepts/seo.md)
   * [Uploading Pictures](discover/common-concepts/uploading-pictures.md)
+  * [Icons in the Shop Navigation](discover/common-concepts/icons-in-the-shop-navigation.md)
   * [Previewing Themes & Stores](discover/common-concepts/previewing-themes-stores.md)
   * [Downloading as PDF](discover/common-concepts/downloading-as-pdf.md)
   * [The Data Grid](discover/common-concepts/the-data-grid.md)
