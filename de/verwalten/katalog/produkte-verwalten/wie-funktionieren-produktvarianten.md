@@ -42,13 +42,13 @@ Jeder Kombination können Sie gezielt Bilder aus den Produktbildern zuweisen. W�
 Wenn Sie ein Attribut wie Farbe oder Größe für mehrere Produkte verwenden, legen Sie es einmal zentral an und weisen es den Produkten zu. Häufig benötigte Werte wie die Größen S bis XL können Sie in einem Options-Set vorbereiten und bei Bedarf in ein Produkt kopieren. Wie Sie Attribute und Options-Sets anlegen, erfahren Sie unter [Produktattribute vorbereiten](../produktattribute-verwalten.md).
 {% endhint %}
 
-## Farben und Muster <a href="#farb-und-bildmuster" id="farb-und-bildmuster"></a>
+## Farb- und Bildmuster <a href="#farb-und-bildmuster" id="farb-und-bildmuster"></a>
 
-Eine Farbbezeichnung allein vermittelt nicht immer, wie ein Produkt aussieht. Mit Farb- und Bildmustern können Kunden beispielsweise eine T-Shirt-Farbe direkt erkennen oder die Struktur verschiedener Sofastoffe vergleichen. Je nach Darstellung erscheinen kleine Farbflächen, Materialbilder oder größere Auswahlkarten mit Namen und Preisinformationen.
+Farb- und Bildmuster präsentieren Attributwerte auf der Produktseite als anklickbare Farbfelder oder Bilder. Ein Farbmuster kann aus einer oder mehreren Farben bestehen. Für ein Bildmuster wird ein Bild am Attributwert hinterlegt.
 
-<figure><img src="../../../.gitbook/assets/attribute_swatches_layouts.png" alt="Verschiedene Farben und Stoffmuster als Auswahl an einem Sofa."><figcaption><p>Diverse Farben und Muster als Auswahl</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/attribute_swatches_layouts.png" alt="Farb- und Bildmuster auf einer Produktseite."><figcaption><p>Farb- und Bildmuster auf einer Produktseite</p></figcaption></figure>
 
-Die Darstellung eines Attributs lässt sich zentral für seine Verwendung an vielen Produkten festlegen. Für ein einzelnes Produkt können Sie davon abweichen, beispielsweise größere Stoffbilder verwenden. Die Einstellungen für Bilder, mehrfarbige Muster, Auswahlkarten und die Preisvorschau finden Sie unter [Farb- und Bildmuster verwenden](wie-funktionieren-produktvarianten/farb-und-bildmuster-verwenden.md).
+Größe, Form und Beschriftung der Muster lassen sich anpassen. Wie Sie Farben oder Bilder hinterlegen und die Darstellung konfigurieren, erfahren Sie unter [Farb- und Bildmuster verwenden](wie-funktionieren-produktvarianten/farb-und-bildmuster-verwenden.md).
 
 ## Kombinationspreis festlegen <a href="#preise" id="preise"></a>
 
