@@ -185,7 +185,7 @@ Zahlungsarten und Zahlungsdienstleister für unterschiedliche Märkte und Gesch�
 * [MolliePay](./#molliepay)
 * [OfflinePayment (Offline Zahlungsarten)](./#offlinepayment-offline-zahlungsarten)
 * [Payever](./#payever)
-* [Payone](./#payone)
+* [PAYONE](./#payone)
 * [PayPal](./#paypal)
 * [PostFinance](./#postfinance)
 * [Skrill](./#skrill)
@@ -1316,7 +1316,7 @@ Bindet mehrere über payever bereitgestellte Zahlungsprodukte ein. Der konkrete 
 * Status- und Callback-Verarbeitung.
 {% endhint %}
 
-### Payone
+### PAYONE
 
 **Kostenpflichtig:** Ja
 
