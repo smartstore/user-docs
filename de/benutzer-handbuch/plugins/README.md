@@ -90,6 +90,7 @@ Funktionen für Reichweite, Kundenansprache, Produktempfehlungen und externe Mar
 * [Billiger](./#billiger)
 * [Botsonic](./#botsonic)
 * [Brevo (E-Mail-Synchronisierung)](./#brevo-e-mail-synchronisierung)
+* [Channable](./#channable)
 * [cXmlPunchout](./#cxmlpunchout)
 * [EmailReminder (E-Mail-Erinnerung)](./#emailreminder-e-mail-erinnerung)
 * [Google.MerchantCenter (Google Merchant Center Feed)](./#googlemerchantcenter-google-merchant-center-feed)
@@ -475,6 +476,21 @@ Ergänzt B2B-Beschaffungsprozesse um Rollen für Einkäufer und Genehmiger. Ware
 * Freigabe und Ablehnung
 * Benachrichtigungen
 * administrative Konfiguration der Beziehungen.
+{% endhint %}
+
+### Channable
+
+**Kostenpflichtig:** Ja
+
+Exportiert Produktdaten für kanalübergreifende Listings mit Channable. Der Katalog kann als CSV-, XML- oder JSON-Feed für den Import in Channable bereitgestellt werden.
+
+{% hint style="info" %}
+**Wichtigste Features**
+
+* CSV-, XML- und JSON-Produktfeeds
+* Channable-spezifische Feldaufbereitung
+* konfigurierbarer Export
+* wiederholbare Feed-Erzeugung.
 {% endhint %}
 
 ### ChatGPT (OpenAI ChatGPT)
