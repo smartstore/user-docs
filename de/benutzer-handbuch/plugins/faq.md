@@ -9,14 +9,19 @@ Mit dem Plugin **FAQ** zeigen Sie häufig gestellte Fragen und Antworten auf Pro
 Fragen, die Sie zentral anlegen, können Sie später auf mehreren Produktseiten und in FAQ-Blöcken im Page Builder verwenden.
 Öffnen Sie dazu **CMS > FAQ** oder die Konfiguration des FAQ-Plugins unter **Plugins > Plugins verwalten**.
 
-![Tab „Kategorien“ in der FAQ-Konfiguration](../../.gitbook/assets/module_faq_categories.png)
+Öffnen Sie den Tab **Faqs** und klicken Sie auf **Neu**. Geben Sie **Frage** und **Antwort** ein. Schalten Sie **Ist aktiv** ein, damit die Frage im Shop angezeigt werden kann, und speichern Sie.
 
-Legen Sie zuerst eine **FAQ-Kategorie** an. In einer FAQ-Kategorie sammeln Sie Fragen zu einem Thema.
+![Neue FAQ mit ausgewählter Anzeigegruppe](../../.gitbook/assets/module_faq_create.png)
 
-1. Öffnen Sie den Tab **Kategorien** und klicken Sie auf **Neu**. Geben Sie der FAQ-Kategorie einen Namen, schalten Sie **Ist aktiv** ein und speichern Sie.
-2. Wechseln Sie zum Tab **Faqs** und klicken Sie auf **Neu**. Wählen Sie die **Kategorie** aus, geben Sie **Frage** und **Antwort** ein und schalten Sie **Ist aktiv** ein. Speichern Sie die Frage.
+Mit einer Anzeigegruppe fassen Sie Fragen zu einem Thema zusammen. Im Feld **Gruppierung** können Sie eine vorhandene Gruppe auswählen oder den Namen einer neuen Gruppe eingeben und auswählen. Die neue Gruppe wird beim Speichern der Frage angelegt. Eine Frage kann auch ohne Gruppierung gespeichert werden.
 
-Über die **Anzeigereihenfolge** legen Sie fest, in welcher Reihenfolge die FAQ-Kategorien und die Fragen innerhalb einer Kategorie im Shop erscheinen. Kleinere Zahlen stehen zuerst. Namen, Fragen und Antworten können Sie auch in [mehreren Sprachen](../allgemeine-konzepte/mit-mehreren-sprachen-arbeiten.md) pflegen.
+Unter **Konfiguration > Listen > Anzeigegruppen** verwalten Sie die Gruppen für das Objekt **FAQ**. Hier können Sie eine Gruppe auch vorab anlegen. Wenn Sie eine Anzeigegruppe löschen, bleiben die Fragen und ihre Zuordnungen zu Produkten und Warengruppen erhalten.
+
+![Anzeigegruppen für FAQs](../../.gitbook/assets/module_faq_collection_groups.png)
+
+Beim Update werden bisherige FAQ-Kategorien samt ihren Fragen in Anzeigegruppen übernommen. Die Auswahl in bestehenden FAQ-Blöcken bleibt erhalten.
+
+Die **Reihenfolge** der Anzeigegruppen und die **Anzeigereihenfolge** der Fragen bestimmen die Reihenfolge im Shop. Kleinere Zahlen stehen zuerst. Gruppennamen, Fragen und Antworten können Sie auch in [mehreren Sprachen](../allgemeine-konzepte/mit-mehreren-sprachen-arbeiten.md) pflegen.
 
 ## Anzeige
 
@@ -27,7 +32,7 @@ Auf der Produktdetailseite finden Ihre Kunden Antworten auf Fragen zum jeweilige
 
 | Option | Beschreibung |
 | --- | --- |
-| **FAQs auf der Produktseite anzeigen** | Der Tab erscheint im Shop, sobald für das Produkt mindestens eine aktive Frage aus einer aktiven FAQ-Kategorie verfügbar ist. |
+| **FAQs auf der Produktseite anzeigen** | Der Tab erscheint im Shop, sobald für das Produkt mindestens eine aktive Frage verfügbar ist. Gehört eine Frage zu einer Anzeigegruppe, muss diese veröffentlicht sein. |
 | **Zusätzlich FAQs aus Warengruppen übernehmen** | Ergänzt den FAQ-Tab um Fragen aus den Warengruppen des Produkts, wenn **FAQs auf der Produktseite anzeigen** eingeschaltet ist. |
 
 {% hint style="info" %}
@@ -70,12 +75,12 @@ Mit dem FAQ-Block zeigen Sie häufig gestellte Fragen auf Shopseiten an, etwa au
 ![FAQ-Block im Page-Builder-Editor](../../.gitbook/assets/module_faq_pagebuilder_block.png)
 
 1. Öffnen Sie unter **CMS > Page Builder** eine Story und fügen Sie den [Block **FAQ**](pagebuilder/blocks.md) ein.
-2. Wählen Sie im Feld **Kategorie** eine FAQ-Kategorie oder **Alle**. Im Feld **Überschrift** können Sie einen eigenen Titel eingeben. Mit **Kategorienamen ausblenden** blenden Sie die Namen der FAQ-Kategorien aus. Ihre eigene Überschrift bleibt sichtbar.
+2. Wählen Sie im Feld **Gruppierung** eine Anzeigegruppe, um die Fragen auf dieses Thema zu beschränken. Lassen Sie das Feld bei **Alle**, wenn der Block alle aktiven Fragen anzeigen soll. Mit **Gruppierungsnamen ausblenden** blenden Sie die Gruppennamen aus. Eine eigene **Überschrift** bleibt sichtbar.
 3. Prüfen Sie den Block in der Vorschau und [platzieren und veröffentlichen Sie die Story](pagebuilder.md#story-im-shop-platzieren).
 
 ![FAQ-Block auf der Seite „Golf-Service“](../../.gitbook/assets/module_faq_pagebuilder_frontend.png)
 
-Unter **CMS > FAQ > Einstellungen** können Sie mit **Seiten-Navigation darstellen** im FAQ-Block eine seitliche Navigation zu den FAQ-Kategorien einblenden.
+Unter **CMS > FAQ > Einstellungen** können Sie mit **Seiten-Navigation darstellen** eine seitliche Navigation zu den Anzeigegruppen einblenden.
 
 {% hint style="info" %}
 Sie können diese Einstellung [pro Shop festlegen](../konfiguration/einstellungen/den-einstellungsbereich-festlegen.md). Der FAQ-Tab auf der Produktdetailseite verwendet diese Einstellung nicht.
@@ -86,13 +91,13 @@ Sie können diese Einstellung [pro Shop festlegen](../konfiguration/einstellunge
 Im Tab **Faq** eines Produkts oder einer Warengruppe können Sie neue Fragen direkt anlegen oder vorhandene Fragen aus **CMS > FAQ** zuordnen.
 
 - **Neue Frage zuordnen.** Klicken Sie auf **Neu**, füllen Sie das Formular aus und speichern Sie. Die neue Frage erscheint in der FAQ-Konfiguration und wird dem Produkt oder der Warengruppe direkt zugeordnet.
-- **Vorhandene Fragen zuordnen.** Klicken Sie auf **Vorhandene FAQs zuordnen…**. Mit dem Filter können Sie nach **Frage** und **Kategorie** suchen. Markieren Sie die gewünschten Fragen und klicken Sie auf **Vorhandene FAQs zuordnen**.
+- **Vorhandene Fragen zuordnen.** Klicken Sie auf **Vorhandene FAQs zuordnen…**. Filtern Sie bei Bedarf nach **Frage** und **Gruppierung**. Markieren Sie die gewünschten Fragen und klicken Sie auf **Vorhandene FAQs zuordnen**.
 - **Zuordnung entfernen.** Öffnen Sie in der Zeile der Frage das Menü mit den drei Punkten und wählen Sie **Zuordnung entfernen**. Für mehrere Fragen markieren Sie die Zeilen und klicken auf **Ausgewählte Zuordnungen entfernen**. Die Fragen bleiben unter **CMS > FAQ** erhalten.
 
 ## Wenn eine FAQ am Produkt fehlt
 
 - Ist **FAQs auf der Produktseite anzeigen** eingeschaltet und das Produkt gespeichert?
-- Sind die Frage und ihre FAQ-Kategorie aktiv?
+- Ist die Frage aktiv? Falls sie zu einer Anzeigegruppe gehört, prüfen Sie, ob diese veröffentlicht ist.
 - Soll die Frage aus einer Warengruppe kommen? Prüfen Sie, ob am Produkt **Zusätzlich FAQs aus Warengruppen übernehmen** eingeschaltet ist. Die Warengruppe, aus der die Frage kommt, muss für den Besucher im Shop sichtbar sein. Wenn die Frage einer übergeordneten Warengruppe zugeordnet ist, prüfen Sie auch die Übernahme in den Warengruppen darunter.
 
 {% include "../../.gitbook/includes/consultation_request_plugin.md" %}
