@@ -58,8 +58,16 @@ Plugins zur Erstellung, Pflege und Präsentation von Inhalten und Medien.
 
 Schnittstellen und Exportfunktionen für strukturierte Produkt-, Auftrags- und Katalogdaten.
 
+* [BeezUp (BeezUP Feed)](./#beezup-beezup-feed)
+* [Billiger](./#billiger)
 * [BMEcat (Datenaustausch)](./#bmecat-datenaustausch)
+* [Channable](./#channable)
 * [CommonExportProviders (Datenexporte)](./#commonexportproviders-datenexporte)
+* [Google.MerchantCenter (Google Merchant Center Feed)](./#googlemerchantcenter-google-merchant-center-feed)
+* [Guenstiger (Guenstiger Feed)](./#guenstiger-guenstiger-feed)
+* [Idealo (Idealo Feed)](./#idealo-idealo-feed)
+* [Oci](./#oci)
+* [OpenTrans (OpenTrans Export)](./#opentrans-opentrans-export)
 * [PdfExport](./#pdfexport)
 
 ### Entwicklung
@@ -86,17 +94,11 @@ Funktionen für Reichweite, Kundenansprache, Produktempfehlungen und externe Mar
 
 * [AddToAny](./#addtoany)
 * [AttributeRules (Regeln für Produktattribute)](./#attributerules-regeln-für-produktattribute)
-* [BeezUp (BeezUP Feed)](./#beezup-beezup-feed)
-* [Billiger](./#billiger)
 * [Botsonic](./#botsonic)
 * [Brevo (E-Mail-Synchronisierung)](./#brevo-e-mail-synchronisierung)
-* [Channable](./#channable)
 * [cXmlPunchout](./#cxmlpunchout)
 * [EmailReminder (E-Mail-Erinnerung)](./#emailreminder-e-mail-erinnerung)
-* [Google.MerchantCenter (Google Merchant Center Feed)](./#googlemerchantcenter-google-merchant-center-feed)
 * [Google.Remarketing](./#googleremarketing)
-* [Guenstiger (Guenstiger Feed)](./#guenstiger-guenstiger-feed)
-* [Idealo (Idealo Feed)](./#idealo-idealo-feed)
 * [MailChimp (E-Mail Synchronisierung)](./#mailchimp-e-mail-synchronisierung)
 * [PersonalPromo (Personalisierte Produktempfehlungen)](./#personalpromo-personalisierte-produktempfehlungen)
 
@@ -156,12 +158,10 @@ Werkzeuge für Weiterleitungen, URL-Migrationen und den Erhalt bestehender Suchm
 
 ### Verkauf
 
-Funktionen für Preisgestaltung, Schnellbestellungen und die Anbindung von Beschaffungssystemen.
+Funktionen für Preisgestaltung und Schnellbestellungen.
 
 * [DependingPrices (Preis-Abhängigkeiten)](./#dependingprices-preis-abhängigkeiten)
 * [DirectOrder (Direktbestellung)](./#directorder-direktbestellung)
-* [Oci](./#oci)
-* [OpenTrans (OpenTrans Export)](./#opentrans-opentrans-export)
 
 ### Versand
 
