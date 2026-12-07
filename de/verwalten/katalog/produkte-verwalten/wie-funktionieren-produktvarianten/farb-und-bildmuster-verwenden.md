@@ -2,13 +2,9 @@
 
 Farb- und Bildmuster präsentieren Attributwerte auf der Produktseite als anklickbare Farbfelder oder Bilder. Ein Farbmuster kann aus einer oder mehreren Farben bestehen. Für ein Bildmuster wird ein Bild am Attributwert hinterlegt.
 
-Größe, Form und Beschriftung der Muster lassen sich anpassen. Zusätzlich können der Name des Attributwerts und Preise angezeigt werden.
-
-## Farb- und Bildmuster im Shop <a href="#darstellung-waehlen" id="darstellung-waehlen"></a>
-
-Bei den Größen XS bis M besteht das Muster nur aus der Farbe oder dem Bild. Ab Größe L können zusätzlich der Name des Attributwerts und Preise innerhalb des Musters angezeigt werden.
-
 <figure><img src="../../../../.gitbook/assets/swatches-product-details.png" alt=""><figcaption><p>Farb- und Bildmuster mit Namen und Preisen auf einer Produktseite.</p></figcaption></figure>
+
+Größe, Form und Beschriftung der Muster lassen sich anpassen. Zusätzlich können der Name des Attributwerts und Preise angezeigt werden. Bei den Größen XS bis M besteht das Muster nur aus der Farbe oder dem Bild. Ab Größe L können zusätzlich der Name des Attributwerts und Preise innerhalb des Musters angezeigt werden.
 
 ## Farben oder Bilder hinterlegen <a href="#bilder-und-farben" id="bilder-und-farben"></a>
 
