@@ -1,6 +1,6 @@
 # Attribute am Produkt einrichten
 
-Hier legen Sie fest, welche Attribute und Werte Kunden an einem Produkt wählen oder selbst eingeben können. Das T-Shirt-Beispiel verwendet Farbe und Größe. Den Zusammenhang erklärt die Einführung [Produktattribute und Varianten](../wie-funktionieren-produktvarianten.md).
+Sie legen fest, welche Attribute und Werte beim jeweiligen Produkt angezeigt und ausgewählt werden können. Den Zusammenhang erklärt die Einführung [Produktattribute und Varianten](../wie-funktionieren-produktvarianten.md).
 
 ## Attribute einem Produkt zuweisen <a href="#attribute" id="attribute"></a>
 
@@ -11,30 +11,13 @@ Legen Sie benötigte Attribute zunächst zentral unter **Katalog > Produkt Attri
 3. Wählen Sie den **Typ**, legen Sie Pflichtauswahl und Reihenfolge fest und speichern Sie die Zuordnung.
 4. Hinterlegen Sie anschließend die Werte des Attributs. Wiederholen Sie die Schritte für weitere Merkmale.
 
-![](<../../../../.gitbook/assets/2022-10-19 10_09_14-Produktdetails _ Smartstore Administration.png>)
+![](<../../../../.gitbook/assets/product-attributes (1).png>)
 
-| **Einstellung**          | **Wirkung**                                                                                                                                     |
-| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| Attribut                 | Wählt das zentral angelegte Produktattribut aus.                                                                                                |
-| Typ                      | Bestimmt, ob Kunden einen Wert auswählen oder selbst etwas eingeben.                                                                            |
-| Anzeigetext              | Abweichende Beschriftung für die Eingabe am Produkt. Ohne eigenen Text wird der Attributname verwendet.                                         |
-| Benutzerdefinierte Daten | Technische Zusatzdaten für individuelle Erweiterungen. Die Verwendung stimmen Sie mit dem zuständigen Entwickler ab.                            |
-| Ist erforderlich         | Verlangt eine Auswahl beziehungsweise Eingabe, bevor das Produkt in den Warenkorb gelegt werden kann.                                           |
-| Reihenfolge              | Bestimmt die Position des Attributs in der Produktansicht.                                                                                      |
-| Werte                    | Öffnet die Werteverwaltung beziehungsweise übernimmt Werte aus einem Options-Set. Bei freien Eingaben werden keine auswählbaren Werte angelegt. |
+<table data-header-hidden data-search="false"><thead><tr><th></th><th></th></tr></thead><tbody><tr><td><strong>Einstellung</strong></td><td><strong>Wirkung</strong></td></tr><tr><td>Attribut</td><td>Wählt das zentral angelegte Produktattribut aus.</td></tr><tr><td>Typ</td><td>Bestimmt, ob Kunden einen Wert auswählen oder selbst etwas eingeben.</td></tr><tr><td>Anzeigetext</td><td>Abweichende Beschriftung für die Eingabe am Produkt. Ohne eigenen Text wird der Attributname verwendet.</td></tr><tr><td>Benutzerdefinierte Daten</td><td>Technische Zusatzdaten für individuelle Erweiterungen. Die Verwendung stimmen Sie mit dem zuständigen Entwickler ab.</td></tr><tr><td>Ist erforderlich</td><td>Verlangt eine Auswahl beziehungsweise Eingabe, bevor das Produkt in den Warenkorb gelegt werden kann.</td></tr><tr><td>Reihenfolge</td><td>Bestimmt die Position des Attributs in der Produktansicht.</td></tr><tr><td>Werte</td><td>Öffnet die Werteverwaltung beziehungsweise übernimmt Werte aus einem Options-Set. Bei freien Eingaben werden keine auswählbaren Werte angelegt.</td></tr></tbody></table>
 
 ### Den passenden Eingabetyp wählen <a href="#verfugbare-typen" id="verfugbare-typen"></a>
 
-| **Typ**              | **Geeignet für**                                                                                  |
-| -------------------- | ------------------------------------------------------------------------------------------------- |
-| Dropdown-Liste       | Eine Auswahl aus vorgegebenen Werten, beispielsweise S, M oder L.                                 |
-| Radiobuttonliste     | Eine Einzelauswahl, deren Optionen unmittelbar sichtbar sein sollen, beispielsweise Ja oder Nein. |
-| Kontrollkästchen     | Mehrere gleichzeitig wählbare Werte, beispielsweise zusätzliche Ausstattungsmerkmale.             |
-| Textbox              | Eine kurze freie Eingabe, beispielsweise einen Gravurtext.                                        |
-| Mehrzeilige Textbox  | Längere Eingaben, beispielsweise Hinweise zur Individualisierung.                                 |
-| Kalender             | Die Eingabe eines Datums.                                                                         |
-| Datei-Upload         | Eine vom Kunden bereitgestellte Datei, beispielsweise ein Druckmotiv.                             |
-| Farb- und Bildmuster | Eine visuelle Einzelauswahl über Farben, Bilder oder größere Auswahlkarten.                       |
+<table data-header-hidden data-search="false"><thead><tr><th></th><th></th></tr></thead><tbody><tr><td><strong>Typ</strong></td><td><strong>Geeignet für</strong></td></tr><tr><td>Dropdown-Liste</td><td>Eine Auswahl aus vorgegebenen Werten, beispielsweise S, M oder L.</td></tr><tr><td>Radiobuttonliste</td><td>Eine Einzelauswahl, deren Optionen unmittelbar sichtbar sein sollen, beispielsweise Ja oder Nein.</td></tr><tr><td>Kontrollkästchen</td><td>Mehrere gleichzeitig wählbare Werte, beispielsweise zusätzliche Ausstattungsmerkmale.</td></tr><tr><td>Textbox</td><td>Eine kurze freie Eingabe, beispielsweise einen Gravurtext.</td></tr><tr><td>Mehrzeilige Textbox</td><td>Längere Eingaben, beispielsweise Hinweise zur Individualisierung.</td></tr><tr><td>Kalender</td><td>Die Eingabe eines Datums.</td></tr><tr><td>Datei-Upload</td><td>Eine vom Kunden bereitgestellte Datei, beispielsweise ein Druckmotiv.</td></tr><tr><td>Farb- und Bildmuster</td><td>Eine visuelle Einzelauswahl über Farben, Bilder oder größere Auswahlkarten.</td></tr></tbody></table>
 
 Für Textfelder, Kalender und Datei-Upload legen Sie keine festen Attributwerte an. Der Kunde gibt die Daten direkt selbst ein.
 
@@ -46,18 +29,7 @@ Verwenden Sie den Typ **Farb- und Bildmuster** (auch als Swatches bezeichnet), w
 
 Öffnen Sie beim zugewiesenen Attribut die Werteverwaltung und legen Sie seine Auswahlmöglichkeiten an. Für Farbe sind das beispielsweise Blau und Weiß, für Größe S, M und L. Alternativ kopieren Sie Werte aus einem zentralen [Options-Set](../../produktattribute-verwalten.md). Die Kopie bleibt anschließend unabhängig von der Vorlage.
 
-| **Feld**                    | **Bedeutung**                                                                                                                                                                        |
-| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Typ                         | Einfach verwendet einen eigenständigen Attributwert. Produkt verknüpft den Wert mit einem vorhandenen Produkt.                                                                       |
-| Verknüpftes Produkt / Menge | Bei Typ Produkt: das verwendete Produkt und dessen Menge je bestelltem Hauptprodukt.                                                                                                 |
-| Attribut-Wert               | Die sichtbare Bezeichnung, beispielsweise Blau. Übersetzungen können je Shopsprache gepflegt werden.                                                                                 |
-| Alias                       | Optionaler SEO-konformer URL-Alias für Suchfilter; ebenfalls übersetzbar.                                                                                                            |
-| Bild / Farben               | Bild beziehungsweise bis zu vier Farben des Werts. Die visuelle Darstellung beschreibt die verlinkte Seite zu Farb- und Bildmustern.                                                 |
-| Mehr-/Minderpreis           | Der Produktpreis wird bei Auswahl um den betreffenden Betrag erhöht oder vermindert.                                                                                                 |
-| Mehr-/Mindergewicht         | Das Produktgewicht wird bei Auswahl um den betreffenden Wert erhöht oder vermindert.                                                                                                 |
-| Versandkostenanpassung      | Die Versandkosten werden bei Auswahl um den betreffenden Betrag erhöht oder vermindert. Die Anpassung wird pro Stück berechnet und mit der vom Kunden gewählten Menge multipliziert. |
-| Vorausgewählt               | Wählt diesen Wert beim Aufruf der Produktseite vor. Bei einer Einzelauswahl sollten Sie nur einen Wert vorauswählen.                                                                 |
-| Reihenfolge                 | Bestimmt die Anzeigereihenfolge der Werte.                                                                                                                                           |
+<table data-header-hidden data-search="false"><thead><tr><th></th><th></th></tr></thead><tbody><tr><td><strong>Feld</strong></td><td><strong>Bedeutung</strong></td></tr><tr><td>Typ</td><td>Einfach verwendet einen eigenständigen Attributwert. Produkt verknüpft den Wert mit einem vorhandenen Produkt.</td></tr><tr><td>Verknüpftes Produkt / Menge</td><td>Bei Typ Produkt: das verwendete Produkt und dessen Menge je bestelltem Hauptprodukt.</td></tr><tr><td>Attribut-Wert</td><td>Die sichtbare Bezeichnung, beispielsweise Blau. Übersetzungen können je Shopsprache gepflegt werden.</td></tr><tr><td>Alias</td><td>Optionaler SEO-konformer URL-Alias für Suchfilter; ebenfalls übersetzbar.</td></tr><tr><td>Bild / Farben</td><td>Bild beziehungsweise bis zu vier Farben des Werts. Die visuelle Darstellung beschreibt die verlinkte Seite zu Farb- und Bildmustern.</td></tr><tr><td>Mehr-/Minderpreis</td><td>Der Produktpreis wird bei Auswahl um den betreffenden Betrag erhöht oder vermindert.</td></tr><tr><td>Mehr-/Mindergewicht</td><td>Das Produktgewicht wird bei Auswahl um den betreffenden Wert erhöht oder vermindert.</td></tr><tr><td>Versandkostenanpassung</td><td>Die Versandkosten werden bei Auswahl um den betreffenden Betrag erhöht oder vermindert. Die Anpassung wird pro Stück berechnet und mit der vom Kunden gewählten Menge multipliziert.</td></tr><tr><td>Vorausgewählt</td><td>Wählt diesen Wert beim Aufruf der Produktseite vor. Bei einer Einzelauswahl sollten Sie nur einen Wert vorauswählen.</td></tr><tr><td>Reihenfolge</td><td>Bestimmt die Anzeigereihenfolge der Werte.</td></tr></tbody></table>
 
 Beispiel: Das T-Shirt kostet regulär 20 €. Hinterlegen Sie für Weiß einen Mehrpreis von 2 €, kostet die Auswahl Weiß ohne weitere Preisänderungen 22 €. Der Aufpreis wird am Wert Weiß erfasst, nicht am Attribut Farbe. Das Zusammenspiel mit Kombinationspreisen und Rabatten erläutert [Preisregeln verstehen](../preisregeln-verstehen.md).
 
