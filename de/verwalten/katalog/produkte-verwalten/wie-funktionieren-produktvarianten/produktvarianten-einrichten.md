@@ -70,9 +70,9 @@ Soll beispielsweise das blaue T-Shirt in Größe M eine eigene SKU, einen abweic
 
 ### Farb- und Bildmuster verwenden <a href="#darstellung-konfigurieren" id="darstellung-konfigurieren"></a>
 
-Verwenden Sie den Typ **Farb- und Bildmuster**, wenn Kunden Werte über Farben, Bilder oder Auswahlkarten wählen sollen. Bilder, mehrfarbige Muster, Preisvorschau und abweichende Darstellung am einzelnen Produkt beschreibt [Farb- und Bildmuster verwenden](farb-und-bildmuster-verwenden.md).
+Verwenden Sie den Typ **Farb- und Bildmuster** (auch als Swatches bezeichnet), wenn Sie Ihren Kunden Farben oder Stoffmuster zur Auswahl anbieten möchten. Weitere Informationen finden Sie unter [Farb- und Bildmuster verwenden](farb-und-bildmuster-verwenden.md).
 
-![](../../../../.gitbook/assets/wie_funktionieren_produktvarianten_2.png)
+<figure><img src="../../../../.gitbook/assets/swatches-product-details.png" alt=""><figcaption></figcaption></figure>
 
 ### Plugin-Funktionen <a href="#plugin-funktionen" id="plugin-funktionen"></a>
 
