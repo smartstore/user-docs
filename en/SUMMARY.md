@@ -173,6 +173,7 @@
     * [Ollama](manage/plugins/ai-provider/ollama.md)
     * [OpenAI ChatGPT](manage/plugins/ai-provider/openai-chatgpt.md)
   * [Attribute Rules](manage/plugins/attribute-rules.md)
+  * [BizUrlMapper](manage/plugins/bizurlmapper.md)
   * [Blog](manage/plugins/blog.md)
   * [Brevo](manage/plugins/brevo.md)
   * [Clickatell SMS Provider](manage/plugins/clickatell.md)

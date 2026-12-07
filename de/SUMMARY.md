@@ -177,6 +177,7 @@
     * [Ollama](benutzer-handbuch/plugins/ai-provider/ollama.md)
     * [OpenAI ChatGPT](benutzer-handbuch/plugins/ai-provider/openai-chatgpt.md)
   * [AttributeRules (Regeln für Produktattribute)](benutzer-handbuch/plugins/attributerules-regeln-fur-produktattribute.md)
+  * [BizUrlMapper](benutzer-handbuch/plugins/bizurlmapper.md)
   * [Blog](benutzer-handbuch/plugins/blog.md)
   * [Brevo](benutzer-handbuch/plugins/brevo.md)
   * [Clickatell SMS-Anbieter](benutzer-handbuch/plugins/clickatell.md)

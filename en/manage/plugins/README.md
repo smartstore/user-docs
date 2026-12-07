@@ -350,15 +350,17 @@ Provides product data to billiger.de and supports conversion tracking for referr
 
 **Paid:** Yes
 
-Redirects legacy static URLs from SmartStore.biz installations to the corresponding Smartstore destinations, helping preserve links and search rankings during migration.
+Redirects old, static URLs from SmartStore.biz installations to corresponding pages in the new Smartstore shop. This can help keep existing links accessible after migration.
 
 {% hint style="info" %}
 **Key Features**
 
-* Legacy URL pattern detection
-* Redirects for products, categories, and content
-* SEO-friendly migration support
+* Permanent redirects for old `.html` and `.htm` URLs
+* Migrated mappings for product, category, and content URLs
+* Built-in redirects for common old page URLs
 {% endhint %}
+
+For setup and usage details, see the [BizUrlMapper](bizurlmapper.md) plugin documentation.
 
 ### Blog
 

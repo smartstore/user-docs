@@ -44,6 +44,12 @@ Stoppen Sie vor dem Dateiaustausch den IIS-AppPool beziehungsweise den Smartstor
 
 Entfernen Sie alte Anwendungsdateien erst nach erfolgreicher Sicherung. Bewahren Sie den gesamten Ordner `App_Data` einschließlich aller Mandanten und Unterverzeichnisse auf. Sichern Sie eigene statische Dateien gesondert; in Smartstore 5 und neuer gehören sie gegebenenfalls nach `wwwroot`.
 
+{% hint style="info" %}
+**Alte SmartStore.biz-Links erhalten:** Wenn Sie SmartStore.biz-Daten bisher mit BizImporter übernommen haben, installieren Sie beim Wechsel auf Smartstore 5 oder neuer das Plugin [BizUrlMapper](../benutzer-handbuch/plugins/bizurlmapper.md). Da BizImporter ab Smartstore 5 nicht mehr enthalten ist, leitet BizUrlMapper alte Links mithilfe der beim Import gespeicherten URL-Zuordnungen dauerhaft auf die neuen Seiten weiter.
+
+Prüfen Sie nach dem Update anhand mehrerer alter `.html`- und `.htm`-Links, ob die 301-Weiterleitungen auf die richtigen Seiten führen. Ohne diese Weiterleitungen laufen bestehende Links Gefahr, ihre Gültigkeit zu verlieren, wodurch auch Suchmaschinenplatzierungen verloren gehen können.
+{% endhint %}
+
 #### Update innerhalb von Smartstore 5 oder neuer
 
 Bewahren Sie auch bei Updates innerhalb von Smartstore 5 oder neuer den gesamten Ordner `App_Data` mit allen Unterverzeichnissen auf.

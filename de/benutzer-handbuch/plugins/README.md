@@ -371,16 +371,17 @@ Stellt Produktdaten für billiger.de bereit und unterstützt die Erfolgsmessung 
 
 **Kostenpflichtig:** Ja
 
-Leitet alte, statische URLs aus SmartStore.biz-Installationen auf die entsprechenden neuen Smartstore-Ziele um. Das erleichtert Migrationen und bewahrt bestehende Links sowie Suchmaschinenrankings.
+Leitet alte, statische URLs aus SmartStore.biz-Installationen auf passende Seiten im neuen Smartstore-Shop um. So können bestehende Links nach der Migration erreichbar bleiben.
 
 {% hint style="info" %}
 **Wichtigste Features**
 
-* Erkennung historischer SmartStore.biz-URL-Muster
-* Weiterleitung auf neue Produkt-, Kategorie- und Inhaltsseiten
-* SEO-freundliche Redirects
-* Migrationsunterstützung ohne manuelle Einzelregeln.
+* Dauerhafte Weiterleitungen für alte `.html`- und `.htm`-Adressen
+* Übernommene Zuordnungen für Produkt-, Warengruppen- und Inhaltsadressen
+* Feste Weiterleitungen für häufige alte Seitenadressen
 {% endhint %}
+
+Weitere Informationen zur Einrichtung und Verwendung finden Sie in der Dokumentation zum Plugin [BizUrlMapper](bizurlmapper.md).
 
 ### Blog
 
