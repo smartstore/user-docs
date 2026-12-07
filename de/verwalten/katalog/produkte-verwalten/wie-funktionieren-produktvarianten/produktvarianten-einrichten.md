@@ -42,19 +42,24 @@ Für das T-Shirt verwenden Sie beispielsweise **Farb- und Bildmuster** für Farb
 
 Öffnen Sie beim zugewiesenen Attribut die Werteverwaltung und legen Sie seine Auswahlmöglichkeiten an. Für Farbe sind das beispielsweise Blau und Weiß, für Größe S, M und L. Alternativ kopieren Sie Werte aus einem zentralen [Options-Set](../../produktattribute-verwalten.md). Die Kopie bleibt anschließend unabhängig von der Vorlage.
 
-| **Feld**                    | **Bedeutung**                                                                                                                        |
-| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Typ                         | Einfach verwendet einen eigenständigen Attributwert. Produkt verknüpft den Wert mit einem vorhandenen Produkt.                       |
-| Verknüpftes Produkt / Menge | Bei Typ Produkt: das verwendete Produkt und dessen Menge je bestelltem Hauptprodukt.                                                 |
-| Attribut-Wert               | Die sichtbare Bezeichnung, beispielsweise Blau. Übersetzungen können je Shopsprache gepflegt werden.                                 |
-| Alias                       | Optionaler SEO-konformer URL-Alias für Suchfilter; ebenfalls übersetzbar.                                                            |
-| Bild / Farben               | Bild beziehungsweise bis zu vier Farben des Werts. Die visuelle Darstellung beschreibt die verlinkte Seite zu Farb- und Bildmustern. |
-| Mehr-/Minderpreis           | Bei Typ Einfach: positiver Betrag für einen Aufpreis, negativer Betrag für einen Abschlag.                                           |
-| Mehr-/Mindergewicht         | Bei Typ Einfach: erhöht oder vermindert das Gewicht bei Auswahl dieses Werts.                                                        |
-| Vorausgewählt               | Wählt diesen Wert beim Aufruf der Produktseite vor. Bei einer Einzelauswahl sollten Sie nur einen Wert vorauswählen.                 |
-| Reihenfolge                 | Bestimmt die Anzeigereihenfolge der Werte.                                                                                           |
+| **Feld**                    | **Bedeutung**                                                                                                                                                                        |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Typ                         | Einfach verwendet einen eigenständigen Attributwert. Produkt verknüpft den Wert mit einem vorhandenen Produkt.                                                                       |
+| Verknüpftes Produkt / Menge | Bei Typ Produkt: das verwendete Produkt und dessen Menge je bestelltem Hauptprodukt.                                                                                                 |
+| Attribut-Wert               | Die sichtbare Bezeichnung, beispielsweise Blau. Übersetzungen können je Shopsprache gepflegt werden.                                                                                 |
+| Alias                       | Optionaler SEO-konformer URL-Alias für Suchfilter; ebenfalls übersetzbar.                                                                                                            |
+| Bild / Farben               | Bild beziehungsweise bis zu vier Farben des Werts. Die visuelle Darstellung beschreibt die verlinkte Seite zu Farb- und Bildmustern.                                                 |
+| Mehr-/Minderpreis           | Der Produktpreis wird bei Auswahl um den betreffenden Betrag erhöht oder vermindert.                                                                                                 |
+| Mehr-/Mindergewicht         | Das Produktgewicht wird bei Auswahl um den betreffenden Wert erhöht oder vermindert.                                                                                                 |
+| Versandkostenanpassung      | Die Versandkosten werden bei Auswahl um den betreffenden Betrag erhöht oder vermindert. Die Anpassung wird pro Stück berechnet und mit der vom Kunden gewählten Menge multipliziert. |
+| Vorausgewählt               | Wählt diesen Wert beim Aufruf der Produktseite vor. Bei einer Einzelauswahl sollten Sie nur einen Wert vorauswählen.                                                                 |
+| Reihenfolge                 | Bestimmt die Anzeigereihenfolge der Werte.                                                                                                                                           |
 
 Beispiel: Das T-Shirt kostet regulär 20 €. Hinterlegen Sie für Weiß einen Mehrpreis von 2 €, kostet die Auswahl Weiß ohne weitere Preisänderungen 22 €. Der Aufpreis wird am Wert Weiß erfasst, nicht am Attribut Farbe. Das Zusammenspiel mit Kombinationspreisen und Rabatten erläutert [Preisregeln verstehen](../preisregeln-verstehen.md).
+
+Verwenden Sie den Typ **Farb- und Bildmuster** (auch als Swatches bezeichnet), wenn Sie Ihren Kunden Farben oder Stoffmuster zur Auswahl anbieten möchten. Weitere Informationen finden Sie unter [Farb- und Bildmuster verwenden](farb-und-bildmuster-verwenden.md).
+
+<figure><img src="../../../../.gitbook/assets/swatches-product-details.png" alt=""><figcaption><p>Farb- und Bildmuster mit Namen und Preisen auf einer Produktseite.</p></figcaption></figure>
 
 ### Ein vorhandenes Produkt als Attributwert verwenden <a href="#produkt-als-attributwert" id="produkt-als-attributwert"></a>
 
@@ -66,14 +71,6 @@ Bei dieser Variante stammen Preis- und Gewichtsanpassung aus dem verknüpften Pr
 
 Soll beispielsweise das blaue T-Shirt in Größe M eine eigene SKU, einen abweichenden Preis oder einen getrennten Lagerbestand erhalten, legen Sie dafür eine Attributkombination an. Das Anlegen und die Bestellbarkeit beschreibt [Attributkombinationen verwalten](attributkombinationen-verwalten.md).
 
-## Darstellung und Erweiterungen <a href="#farb-und-bildmuster" id="farb-und-bildmuster"></a>
-
-### Farb- und Bildmuster verwenden <a href="#darstellung-konfigurieren" id="darstellung-konfigurieren"></a>
-
-Verwenden Sie den Typ **Farb- und Bildmuster** (auch als Swatches bezeichnet), wenn Sie Ihren Kunden Farben oder Stoffmuster zur Auswahl anbieten möchten. Weitere Informationen finden Sie unter [Farb- und Bildmuster verwenden](farb-und-bildmuster-verwenden.md).
-
-<figure><img src="../../../../.gitbook/assets/swatches-product-details.png" alt=""><figcaption><p>Farb- und Bildmuster mit Namen und Preisen auf einer Produktseite.</p></figcaption></figure>
-
-### Plugin-Funktionen <a href="#plugin-funktionen" id="plugin-funktionen"></a>
+## Plugin-Funktionen <a href="#farb-und-bildmuster" id="farb-und-bildmuster"></a>
 
 Mit dem kostenpflichtigen Enterprise-Plugin [AttributeRules](../../../../benutzer-handbuch/plugins/attributerules-regeln-fur-produktattribute.md) können Sie Attribute abhängig von anderen Auswahlen einblenden, beispielsweise ein Gravurfeld nur bei gewählter Gravur. Das Plugin kann außerdem Attribute einschließlich ihrer Werte und Regeln von einem anderen Produkt übernehmen. Das Kopieren von Werten aus zentralen Options-Sets gehört dagegen zur regulären Attributverwaltung.
