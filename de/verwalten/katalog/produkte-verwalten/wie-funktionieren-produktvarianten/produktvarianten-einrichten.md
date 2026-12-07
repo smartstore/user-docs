@@ -36,7 +36,11 @@ Legen Sie benötigte Attribute zunächst zentral unter **Katalog > Produkt Attri
 | Datei-Upload         | Eine vom Kunden bereitgestellte Datei, beispielsweise ein Druckmotiv.                             |
 | Farb- und Bildmuster | Eine visuelle Einzelauswahl über Farben, Bilder oder größere Auswahlkarten.                       |
 
-Für das T-Shirt verwenden Sie beispielsweise **Farb- und Bildmuster** für Farbe und eine **Dropdown-Liste** für Größe. Für Textfelder, Kalender und Datei-Upload legen Sie keine festen Attributwerte an; die Eingabe stammt vom Kunden.
+Für Textfelder, Kalender und Datei-Upload legen Sie keine festen Attributwerte an. Der Kunde gibt die Daten direkt selbst ein.
+
+Verwenden Sie den Typ **Farb- und Bildmuster** (auch als Swatches bezeichnet), wenn Sie Ihren Kunden Farben oder Stoffmuster zur Auswahl anbieten möchten. Weitere Informationen finden Sie unter [Farb- und Bildmuster verwenden](farb-und-bildmuster-verwenden.md).
+
+<figure><img src="../../../../.gitbook/assets/swatches-product-details.png" alt=""><figcaption><p>Farb- und Bildmuster mit Namen und Preisen auf einer Produktseite.</p></figcaption></figure>
 
 ## Attributwerte festlegen <a href="#attributwerte" id="attributwerte"></a>
 
@@ -56,10 +60,6 @@ Für das T-Shirt verwenden Sie beispielsweise **Farb- und Bildmuster** für Farb
 | Reihenfolge                 | Bestimmt die Anzeigereihenfolge der Werte.                                                                                                                                           |
 
 Beispiel: Das T-Shirt kostet regulär 20 €. Hinterlegen Sie für Weiß einen Mehrpreis von 2 €, kostet die Auswahl Weiß ohne weitere Preisänderungen 22 €. Der Aufpreis wird am Wert Weiß erfasst, nicht am Attribut Farbe. Das Zusammenspiel mit Kombinationspreisen und Rabatten erläutert [Preisregeln verstehen](../preisregeln-verstehen.md).
-
-Verwenden Sie den Typ **Farb- und Bildmuster** (auch als Swatches bezeichnet), wenn Sie Ihren Kunden Farben oder Stoffmuster zur Auswahl anbieten möchten. Weitere Informationen finden Sie unter [Farb- und Bildmuster verwenden](farb-und-bildmuster-verwenden.md).
-
-<figure><img src="../../../../.gitbook/assets/swatches-product-details.png" alt=""><figcaption><p>Farb- und Bildmuster mit Namen und Preisen auf einer Produktseite.</p></figcaption></figure>
 
 ### Ein vorhandenes Produkt als Attributwert verwenden <a href="#produkt-als-attributwert" id="produkt-als-attributwert"></a>
 
