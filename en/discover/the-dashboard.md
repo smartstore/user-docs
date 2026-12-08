@@ -1,6 +1,10 @@
+---
+icon: house
+---
+
 # The Dashboard
 
-The dashboard is the home page of the Smartstore administration area. It gives you an at-a-glance view of what matters in your store: new orders, outstanding work, sales trends, and customer activity. This helps you see where action may be needed and explore developments in more detail. The information shown depends on your permissions and how your dashboard is arranged. Figure 1 shows an example.
+The dashboard is the home page of the Smartstore administration area. It gives you an at-a-glance view of what matters in your store: new orders, outstanding work, sales trends, and customer activity. This helps you see where action may be needed and explore developments in more detail. The information shown depends on your permissions and how your dashboard is arranged.
 
 ![The home page of the administration area](../.gitbook/assets/backend_dashboard_overview.png)
 
@@ -14,7 +18,7 @@ The default layout contains the following widgets. You can add other available w
 
 ### Incomplete orders
 
-See how many orders are still incomplete and their total value. The periods **Today**, **Last 7 days**, **Last 28 days**, and **This year** help you see whether outstanding orders are increasing. Figure 2 shows the widget.
+See how many orders are still incomplete and their total value. The periods **Today**, **Last 7 days**, **Last 28 days**, and **This year** help you see whether outstanding orders are increasing.
 
 ![Incomplete orders shown as pie charts](../.gitbook/assets/backend_dashboard_widget_incomplete-orders.png)
 
@@ -22,17 +26,17 @@ Incomplete orders are shown as pie charts. The colors indicate their status: red
 
 ### Orders
 
-The chart shows how your orders change over time. Switch between **Today**, **Yesterday**, **Last 7 days**, **Last 28 days**, and **This year** to put recent results in context. Figure 3 shows the line chart.
+The chart shows how your orders change over time. Switch between **Today**, **Yesterday**, **Last 7 days**, **Last 28 days**, and **This year** to put recent results in context.
 
 ![Orders shown as colored lines](../.gitbook/assets/backend_dashboard_widget_orders.png)
 
 Colored lines distinguish the order statuses: blue represents completed orders, green represents orders being processed, sunflower yellow represents pending orders, and gray represents canceled orders.
 
-{% columns %}
-{% column width="50%" %}
 ### Bestsellers
 
-Which products sell most often, and which generate the highest sales amount? Switch between **By quantity** and **By amount** to see both views. This can help you plan your product range and promotions. Under **Configure widget**, choose how many products to display, from 1 to 50. Figure 4 shows the bestseller list.
+{% columns %}
+{% column width="50%" %}
+Which products sell most often, and which generate the highest sales amount? Switch between **By quantity** and **By amount** to see both views. This can help you plan your product range and promotions. Under **Configure widget**, choose how many products to display, from 1 to 50.
 
 {% hint style="info" %}
 Click a product name to open its product details page.
@@ -46,7 +50,7 @@ Click a product name to open its product details page.
 
 ### Top customers
 
-This widget shows customers with the most orders or the highest order totals, helping you keep important customer relationships in view. Switch between **By quantity** and **By amount**. Under **Configure widget**, choose how many customers to display, from 1 to 50. Figure 5 shows the customer list.
+This widget shows customers with the most orders or the highest order totals, helping you keep important customer relationships in view. Switch between **By quantity** and **By amount**. Under **Configure widget**, choose how many customers to display, from 1 to 50.
 
 ![Top customers with order counts and order totals](../.gitbook/assets/backend_dashboard_widget_top-customers.png)
 
@@ -56,13 +60,13 @@ Click a customer name to open the customer page.
 
 ### Customer registrations
 
-The chart shows how the number of new customer accounts changes over time. For example, you can check whether registrations increased after a promotion. Switch between **Today**, **Yesterday**, **Last 7 days**, **Last 28 days**, and **This year**. This widget has no settings of its own. Figure 6 shows the registration chart.
+The chart shows how the number of new customer accounts changes over time. For example, you can check whether registrations increased after a promotion. Switch between **Today**, **Yesterday**, **Last 7 days**, **Last 28 days**, and **This year**. This widget has no settings of its own.
 
 ![Chart of customer registrations](../.gitbook/assets/backend_dashboard_widget_customer-registrations.png)
 
 ### Latest orders
 
-This table is a quick way to review recently placed orders. It shows details such as status, amount, and customer. Click an order number to open the order. Under **Configure widget**, choose how many orders to display, from 1 to 50. Figure 7 shows the order list.
+This table is a quick way to review recently placed orders. It shows details such as status, amount, and customer. Click an order number to open the order. Under **Configure widget**, choose how many orders to display, from 1 to 50.
 
 ![List of the latest orders](../.gitbook/assets/backend_dashboard_widget_latest-orders.png)
 
@@ -72,21 +76,21 @@ Click the order number or status to open the order page. The customer name links
 
 ### Statistics
 
-Store statistics bring together figures for products, customers, orders, media, shopping carts, and wish lists. They provide a quick view of your store's size and activity. Figure 8 shows the figures in the widget.
+Store statistics bring together figures for products, customers, orders, media, shopping carts, and wish lists. They provide a quick view of your store's size and activity.
 
 ![Key figures for the catalog, customers, and orders](../.gitbook/assets/backend_dashboard_widget_statistics.png)
 
 ### Contact inquiries
 
-Keep track of new contact inquiries and open the corresponding message directly. The widget shows newly recorded inquiries whose email is still available. Under **Configure widget**, choose how many inquiries to display, from 1 to 50. Figure 9 shows the inquiry list.
+Keep track of new contact inquiries and open the corresponding message directly. The widget shows newly recorded inquiries whose email is still available. Under **Configure widget**, choose how many inquiries to display, from 1 to 50.
 
 ![Contact inquiries with links to their messages](../.gitbook/assets/backend_dashboard_widget_contact-inquiries.png)
 
-{% columns %}
-{% column width="50%" %}
 ### Payment methods
 
-See which active payment methods your customers use and the order amounts associated with them. Switch between **By quantity** and **By amount** to compare usage. Under **Configure widget**, choose how many payment methods to display, from 1 to 50. You can also enter payment fee rates there. Figure 10 shows the report.
+{% columns %}
+{% column width="50%" %}
+See which active payment methods your customers use and the order amounts associated with them. Switch between **By quantity** and **By amount** to compare usage. Under **Configure widget**, choose how many payment methods to display, from 1 to 50. You can also enter payment fee rates there.
 
 {% hint style="info" %}
 The displayed fees are estimates for paid orders.
@@ -111,7 +115,7 @@ If you have the required permission, open the dashboard and click **Customize da
 3. Use **Configure widget** to change the settings of a configurable widget.
 4. Undo or redo a change.
 
-Use the **Layout width** buttons to check the arrangement at different screen sizes. **Hide in this view** hides a widget only at the selected layout width. **Remove from all views** removes it from every layout width. Figure 11 shows the controls in edit mode.
+Use the **Layout width** buttons to check the arrangement at different screen sizes. **Hide in this view** hides a widget only at the selected layout width. **Remove from all views** removes it from every layout width.
 
 ![Dashboard editing toolbar](../.gitbook/assets/backend_dashboard_toolbar.png)
 
