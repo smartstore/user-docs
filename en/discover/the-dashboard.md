@@ -36,7 +36,9 @@ Colored lines distinguish the order statuses: blue represents completed orders, 
 
 {% columns %}
 {% column width="50%" %}
-Which products sell most often, and which generate the highest sales amount? Switch between **By quantity** and **By amount** to see both views. This can help you plan your product range and promotions. Under **Configure widget**, choose how many products to display, from 1 to 50.
+Which products sell most often, and which generate the highest sales amount? Switch between **By quantity** and **By amount** to see both views. This can help you plan your product range and promotions.
+
+Under **Configure widget**, choose how many products to display, from 1 to 50.
 
 {% hint style="info" %}
 Click a product name to open its product details page.
@@ -60,7 +62,7 @@ Click a customer name to open the customer page.
 
 ### Customer registrations
 
-The chart shows how the number of new customer accounts changes over time. For example, you can check whether registrations increased after a promotion. Switch between **Today**, **Yesterday**, **Last 7 days**, **Last 28 days**, and **This year**. This widget has no settings of its own.
+The chart shows how the number of new customer accounts changes over time. For example, you can check whether registrations increased after a promotion. Switch between **Today**, **Yesterday**, **Last 7 days**, **Last 28 days**, and **This year**.
 
 ![Chart of customer registrations](../.gitbook/assets/backend_dashboard_widget_customer-registrations.png)
 
@@ -90,7 +92,9 @@ Keep track of new contact inquiries and open the corresponding message directly.
 
 {% columns %}
 {% column width="50%" %}
-See which active payment methods your customers use and the order amounts associated with them. Switch between **By quantity** and **By amount** to compare usage. Under **Configure widget**, choose how many payment methods to display, from 1 to 50. You can also enter payment fee rates there.
+See which active payment methods your customers use and the order amounts associated with them. Switch between **By quantity** and **By amount** to compare usage.
+
+Under **Configure widget**, choose how many payment methods to display, from 1 to 50. You can also enter payment fee rates there.
 
 {% hint style="info" %}
 The displayed fees are estimates for paid orders.

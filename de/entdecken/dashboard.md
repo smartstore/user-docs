@@ -37,7 +37,9 @@ Die Aufträge werden in einem Verlaufsdiagramm dargestellt. Farbige Kurven unter
 
 {% columns %}
 {% column width="50%" %}
-Welche Produkte verkaufen sich besonders häufig, und welche erzielen den höchsten Betrag? Mit **Nach Anzahl** und **Nach Betrag** betrachten Sie beide Seiten Ihrer Verkäufe. Das kann Ihnen helfen, Sortiment und Aktionen zu planen. Über **Widget konfigurieren** legen Sie fest, wie viele Produkte angezeigt werden, von 1 bis 50.
+Welche Produkte verkaufen sich besonders häufig, und welche erzielen den höchsten Betrag? Mit **Nach Anzahl** und **Nach Betrag** betrachten Sie beide Seiten Ihrer Verkäufe. Das kann Ihnen helfen, Sortiment und Aktionen zu planen.
+
+Über **Widget konfigurieren** legen Sie fest, wie viele Produkte angezeigt werden, von 1 bis 50.
 
 {% hint style="info" %}
 Ein Klick auf den Link des Produktnamens, führt zur **Produktdetailseite**.
@@ -61,7 +63,7 @@ Ein Klick auf den Link des Kundennamens, führt zur **Kundenseite**.
 
 ### Kundenregistrierungen
 
-Das Diagramm zeigt, wie sich die Zahl neuer Kundenkonten entwickelt. Damit können Sie beispielsweise nach einer Werbeaktion prüfen, ob sich mehr Menschen registriert haben. Sie können zwischen **Heute**, **Gestern**, **Letzte Woche**, **Letzte 28 Tage** und **Dieses Jahr** wechseln. Für dieses Widget gibt es keine eigenen Einstellungen.
+Das Diagramm zeigt, wie sich die Zahl neuer Kundenkonten entwickelt. Damit können Sie beispielsweise nach einer Werbeaktion prüfen, ob sich mehr Menschen registriert haben. Sie können zwischen **Heute**, **Gestern**, **Letzte Woche**, **Letzte 28 Tage** und **Dieses Jahr** wechseln.
 
 ![Diagramm der Kundenregistrierungen](../.gitbook/assets/backend_dashboard_widget_customer-registrations.png)
 
@@ -91,7 +93,9 @@ Behalten Sie neue Kontaktanfragen im Blick und gelangen Sie direkt zur jeweilige
 
 {% columns %}
 {% column width="50%" %}
-welche aktiven Zahlungsarten Ihre Kunden nutzen und welche Bestellbeträge darüber zusammenkommen. Wechseln Sie zwischen **Nach Anzahl** und **Nach Betrag**, um die Nutzung zu vergleichen. Über **Widget konfigurieren** bestimmen Sie die Zahl der angezeigten Zahlungsarten, von 1 bis 50. Dort können Sie auch Gebührensätze hinterlegen.
+welche aktiven Zahlungsarten Ihre Kunden nutzen und welche Bestellbeträge darüber zusammenkommen. Wechseln Sie zwischen **Nach Anzahl** und **Nach Betrag**, um die Nutzung zu vergleichen.
+
+Über **Widget konfigurieren** bestimmen Sie die Zahl der angezeigten Zahlungsarten, von 1 bis 50. Dort können Sie auch Gebührensätze hinterlegen.
 
 {% hint style="info" %}
 Die angezeigten Gebühren sind Schätzwerte für bezahlte Bestellungen.
