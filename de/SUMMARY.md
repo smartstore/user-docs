@@ -24,7 +24,7 @@
 
 * [Erste Schritte mit Smartstore](benutzer-handbuch/erste-schritte-mit-smartstore.md)
 * [Das Backend entdecken](benutzer-handbuch/das-backend-entdecken.md)
-* [Die Übersicht](benutzer-handbuch/die-ubersicht.md)
+* [Das Dashboard](entdecken/dashboard.md)
 * [Allgemeine Konzepte](benutzer-handbuch/allgemeine-konzepte.md)
   * [Mit mehreren Shops arbeiten](benutzer-handbuch/allgemeine-konzepte/mit-mehreren-shops-arbeiten.md)
   * [Mit mehreren Sprachen arbeiten](benutzer-handbuch/allgemeine-konzepte/mit-mehreren-sprachen-arbeiten.md)

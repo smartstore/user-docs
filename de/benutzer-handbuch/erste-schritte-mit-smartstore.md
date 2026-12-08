@@ -67,7 +67,7 @@ Die Anleitung [Aufträge verwalten](../verwalten/verkauf/auftrage-verwalten.md) 
 
 ## Bereit für den Start?
 
-Ihr Shop ist für die ersten echten Bestellungen vorbereitet, wenn die Produkte sichtbar sind, der Checkout für Ihre Zielkunden funktioniert, Shopnachrichten ankommen und Sie eine Testbestellung im Backend vollständig nachvollziehen können. Prüfen Sie nach dem Start regelmäßig die [Übersicht](die-ubersicht.md) und neue Aufträge. Wie Sie das Verhalten Ihrer Kunden auswerten, beschreibt [Kundenverhalten analysieren](kunden/kundenverhalten-analysieren.md).
+Ihr Shop ist für die ersten echten Bestellungen vorbereitet, wenn die Produkte sichtbar sind, der Checkout für Ihre Zielkunden funktioniert, Shopnachrichten ankommen und Sie eine Testbestellung im Backend vollständig nachvollziehen können. Prüfen Sie nach dem Start regelmäßig das [Dashboard](../entdecken/dashboard.md) und neue Aufträge. Wie Sie das Verhalten Ihrer Kunden auswerten, beschreibt [Kundenverhalten analysieren](kunden/kundenverhalten-analysieren.md).
 
 {% hint style="info" %}
 **Sie benötigen Unterstützung?** Auf der Seite [Support erhalten](../loslegen/support-erhalten.md) finden Sie die verfügbaren Services und Supportmöglichkeiten.

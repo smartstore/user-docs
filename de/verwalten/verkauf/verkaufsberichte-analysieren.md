@@ -30,4 +30,4 @@ Auch nicht veröffentlichte Produkte können in der Liste erscheinen. Gruppierte
 
 ## Weitere Auswertungen
 
-Weitere Kennzahlen zu Aufträgen und Umsätzen finden Sie auf dem Dashboard. Diese sind unter [Die Übersicht](../../benutzer-handbuch/die-ubersicht.md) beschrieben. Die Kundenauswertungen zu Bestellwerten, Bestellanzahl und Registrierungen erläutert die Seite [Kundenverhalten analysieren](../../benutzer-handbuch/kunden/kundenverhalten-analysieren.md).
+Weitere Kennzahlen zu Aufträgen und Umsätzen finden Sie auf dem Dashboard. Diese sind unter [Das Dashboard](../../entdecken/dashboard.md) beschrieben. Die Kundenauswertungen zu Bestellwerten, Bestellanzahl und Registrierungen erläutert die Seite [Kundenverhalten analysieren](../../benutzer-handbuch/kunden/kundenverhalten-analysieren.md).

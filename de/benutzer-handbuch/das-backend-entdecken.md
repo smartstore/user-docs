@@ -32,7 +32,7 @@ Die Benutzeroberfläche besteht aus den folgenden Bereichen:
 
 Die folgenden Kurzbeschreibungen geben einen Überblick. Über die Links gelangen Sie zu den jeweiligen Anleitungen.
 
-* [**Übersicht**](die-ubersicht.md) - Hier finden Sie die Statistiken für Ihren Shop, dazu gehören Auftragssummen, Bestseller nach Menge, Bestseller nach Betrag, registrierte Kunden und unvollständige Aufträge.
+* [**Dashboard**](../entdecken/dashboard.md) - Hier finden Sie die Statistiken für Ihren Shop, dazu gehören Auftragssummen, Bestseller nach Menge, Bestseller nach Betrag, registrierte Kunden und unvollständige Aufträge.
 * [**Katalog**](../verwalten/katalog/) - Erlaubt die Erstellung und Verwaltung von Warengruppen und Produkten. Sie können hier auch Hersteller, Produktrezensionen, Tags und Attribute bearbeiten.
 * [**Verkauf**](../verwalten/verkauf/) - Erlaubt die Verwaltung von Aufträgen, Sendungen, wiederkehrenden Zahlungen, Retourenwünschen, Geschenkgutscheinen, Warenkörben, Wunschzetteln, Bestsellern und unverkäuflichen Produkten.
 * [**Kunden**](kunden/) - Erlaubt das Hinzufügen, Bearbeiten, Entfernen und die Verwaltung aller Kunden. Sie können auch Kundengruppen, Bestellungen, Bonuspunkte, Warenkörbe und Wunschlisten verwalten.
