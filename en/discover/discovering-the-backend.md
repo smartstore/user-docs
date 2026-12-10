@@ -4,56 +4,62 @@ icon: gear
 
 # Discovering the Backend
 
-The **Smartstore** backend provides an interface that helps you to easily administer your store and manage your product catalog. To access the backend interface, log into the application. If you are logged in as shop administrator, there will be a link in the main navigation menu of the shop as well as in the account management menu.
+In the backend, you manage products and orders, look after customers, and configure your store. The main navigation takes you to the right area for each task. The Actions menu gives you access to your account, help, and maintenance tools.
 
-![header with marks.png](<../.gitbook/assets/header with marks.png>)
+![The Smartstore backend](../.gitbook/assets/backend_dashboard.png)
 
-1. Account Management Menu
-2. Administration Link
+Sign in to your store with an account that has backend access and choose **Admin** from the storefront navigation or account menu. You can also open `<store-address>/admin` directly in your browser.
 
-The **Smartstore** backend interface will be displayed.
+![Link to the backend in the storefront navigation](../.gitbook/assets/frontend_menu_navigation_admin.png)
 
-![Smartstore-administration.png](../.gitbook/assets/Smartstore-administration-03-26-2025_03_44_PM.png)
+## Main navigation
 
-The interface consists of the following components:
+The main navigation groups your daily tasks. Use **Catalog** to update products or **Sales** to process orders. These areas open submenus, while **Dashboard** takes you straight to the overview.
 
-* Main Navigation Menu
-* Top Right Links
-* Workspace
+{% hint style="info" %}
+Use the button at the bottom of the main navigation to expand or collapse it. On narrow screens, use the menu button to open and close the navigation.
+{% endhint %}
 
-## Main Navigation Menu
+{% columns %}
+{% column width="75%" %}
+* **[Dashboard](the-dashboard.md):** Check new and incomplete orders, sales trends, and bestsellers at a glance. You can choose which cards appear when you [customize the dashboard](the-dashboard.md#customize-the-dashboard).
+* **[Catalog](../manage/catalog/README.md):** Add [products](../manage/catalog/managing-products/creating-and-editing-products.md), change prices and images, or check inventory. You can also manage [categories](../manage/catalog/organizing-product-categories.md), variants, and reviews.
+* **[Sales](../manage/sales/README.md):** Work through [orders](../manage/sales/managing-orders.md) from payment to shipment and handle returns. [Current carts, wishlists, and sales reports](../manage/sales/analyzing-sales-reports.md) show what customers are interested in and what sells.
+* **[Customers](../manage/customers/README.md):** Update [customer accounts](../manage/customers/managing-customers.md), assign roles, and see who was recently active in your store. [Customer reports](../manage/customers/analyzing-customer-activity.md) include order values and registrations.
+* **[Promotions](../manage/marketing-promotions/README.md):** Plan [discounts](../manage/marketing-promotions/managing-discounts.md) and [newsletter campaigns](../manage/marketing-promotions/managing-newsletter-campaigns.md). Manage subscribers and affiliates here too.
+* **[CMS](../manage/content-management/README.md):** Edit [store pages](../manage/content-management/managing-pages-topics.md), [menus](../manage/content-management/edit-menu-items.md), and message templates. Widgets add content to designated places in the store.
+* **[Configuration](../manage/configuration/README.md):** Set up [stores](../manage/configuration/managing-stores.md), languages, currencies, payment, shipping, and taxes. Create [import profiles](../manage/data-exchange/managing-import-profiles.md) and [export profiles](../manage/data-exchange/managing-export-profiles.md) for data exchange.
+* **[System](../manage/system-maintenance/README.md):** Check logs, queued emails, and scheduled tasks. [Maintenance](../manage/system-maintenance/performing-common-maintenance-tasks.md) provides tools for day-to-day operations.
+* **[Plugins](../manage/plugins/README.md):** See which extensions are installed and [manage or configure plugins](../manage/plugins/managing-plugins.md). You can also [install new ones](../manage/plugins/installing-plugins.md).
+{% endcolumn %}
 
-The **Main Navigation Menu** provides access to the core modules of the **Smartstore** application, such as **Dashboard, Catalog, Sales, Customers, Promotions, CMS, Configuration, System** and **Plugins.**
+{% column width="25%" %}
+![The main navigation](../.gitbook/assets/backend_menu_main.png)
+{% endcolumn %}
+{% endcolumns %}
 
-![Smartstore-backend-navigation-menu.png](../.gitbook/assets/Smartstore-administration-03-26-2025_03_57_PM.png)
+{% hint style="info" %}
+The menu items and functions you see depend on your permissions, store configuration, and installed plugins. Plugins can add further entries to the navigation.
+{% endhint %}
 
-The **Main Navigation Menu** provides access to the following important modules. For more information, click the respective links.
+## Actions menu
 
-* [**Dashboard**](the-dashboard.md) - Allows you to view your store statistics related to order totals, bestsellers by quantity, bestsellers by amount, registered customers and incomplete orders.
-* [**Catalog**](../manage/catalog/) - Allows you to define and manage categories and products. You can also manage manufacturers as well as product reviews, tags and attributes.
-* [**Sales**](../manage/sales/) - Allows you to manage all orders, shipments, recurring payments, return requests, gift cards, the shopping cart, wish lists, bestsellers and products not purchased.
-* [**Customers**](../manage/customers/) - Allows you to add, edit, remove and manage all customers. You can also manage their roles, orders, reward points, shopping carts and wish lists.
-* [**Promotions**](../manage/marketing-promotions/) - Allows you to add, edit and manage discounts, affiliates, newsletter subscribers and campaigns.
-* [**CMS**](../manage/content-management/) - Allows you to manage content related to your store such as topics, news, blogs, forums, polls and widgets. You can also customize message templates.
-* [**Configuration**](../manage/configuration.md) - Allows you to configure the core system and regional settings. You can also configure stores, payment methods, lists, e-mail accounts, access types, ACL and themes.
-* [**System**](../manage/system-maintenance/) - Allows you to view and manage system logs, message queues, SEO and warnings and to schedule tasks.
-* [**Plugins**](../manage/plugins/) - Allows you to install and update plugins. You can also manage various SMS providers and developer tools.
+Click **Actions** (the gear icon) at the bottom of the navigation to access these options:
 
-## Top Right Links
+![The Actions menu](../.gitbook/assets/backend_menu_action.png)
 
-The **Top Right Links** allows you to configure account settings, view store, change language, access help and log out of the **Smartstore** application.
+| Button | What it does |
+| --- | --- |
+| **Stores** | Lists your stores. Select a store name to open its public storefront. **Preview mode** lets you check a theme or store in the [preview](common-concepts/previewing-themes-stores.md) without changing the live appearance. |
+| **Languages** | Select another language for the backend interface. The page reloads after you make a selection. **Manage languages** takes you to the [language settings](../manage/configuration/managing-languages.md). This button appears only when more than one language is available. |
+| **Help** | Contains **Documentation** for Smartstore guides, **Community** for the community, and **About Smartstore** for application information. |
+| **Account** | Shows your own account in customer management, where you can edit the details available to you. |
+| **Clear cache** | Clears cached application data, which can help when a change is not yet visible in the store. |
+| **Clear database cache** | Clears the separate database cache if one is configured. |
+| **Restart application** | Shows a confirmation page first. After you confirm, the application restarts and the store is briefly unavailable. |
+| **Update available** | Appears when Smartstore detects a newer version and opens information about the update. |
+| **Logout?** | Ends your backend session. |
 
-![Smartstore-backend-top-right-links.png](../.gitbook/assets/Smartstore-administration-03-26-2025_03_59_PM.png)
+For more on maintenance, see [Performing Common Maintenance Tasks](../manage/system-maintenance/performing-common-maintenance-tasks.md) and [Clearing the Cache](../manage/system-maintenance/clearing-cache.md).
 
-| **Option**                                                                                                                              | **Description**                                                                                                                                                                                  |
-| --------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| ![Smartstore-backend-settings-icon.png](../.gitbook/assets/Smartstore-administration-03-26-2025_04_02_PM.png)                           | Opens the actions menu, where you can view your store and clear the cache. Select **Restart application** to restart the store application. The store is briefly unavailable during the restart. |
-| ![Smartstore-backend-language-icon.png](<../.gitbook/assets/Smartstore-administration-03-26-2025_04_02_PM (1).png>)                     | Allows you to change the language of the application.                                                                                                                                            |
-| ![Smartstore-backend-help-icon.png](<../.gitbook/assets/Smartstore-administration-03-26-2025_04_02_PM (2).png>)                         | Allows you to access online help.                                                                                                                                                                |
-| ![Smartstore-administration-03-26-2025\_04\_02\_PM (3).png](<../.gitbook/assets/Smartstore-administration-03-26-2025_04_02_PM (3).png>) | Allows you to configure account settings and log out of the application.                                                                                                                         |
-
-## Workspace
-
-The **Workspace** is the area in which you can explore and work with all the modules within the **Smartstore** application.
-
-![Smartstore-administration-03-26-2025\_04\_40\_PM.png](../.gitbook/assets/Smartstore-administration-03-26-2025_04_40_PM.png)
+If you are setting up a new store, [First Steps with Smartstore](first-steps-with-smartstore.md) takes you through the main tasks up to your first test order.

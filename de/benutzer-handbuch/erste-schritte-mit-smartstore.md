@@ -10,7 +10,7 @@ Ihr Shop ist installiert und Sie möchten ihn für die ersten Bestellungen vorbe
 {% step %}
 ### Im Administrationsbereich orientieren
 
-Melden Sie sich mit Ihrem Administratorkonto an und öffnen Sie das Backend. Auf der **Übersicht** sehen Sie später unter anderem neue Bestellungen und wichtige Shop-Kennzahlen. Die Hauptnavigation führt zu **Katalog**, **Verkauf**, **CMS** und **Konfiguration**. Eine Einführung in die Oberfläche finden Sie unter [Das Backend entdecken](das-backend-entdecken.md).
+Melden Sie sich mit Ihrem Administratorkonto an und öffnen Sie das Backend. Auf der **Übersicht** sehen Sie später unter anderem neue Bestellungen und wichtige Shop-Kennzahlen. Die Hauptnavigation führt zu **Katalog**, **Verkauf**, **CMS** und **Konfiguration**. Eine Einführung in die Oberfläche finden Sie unter [Das Backend entdecken](../entdecken/das-backend-entdecken.md).
 {% endstep %}
 
 {% step %}

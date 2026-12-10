@@ -23,7 +23,7 @@
 ## Entdecken
 
 * [Erste Schritte mit Smartstore](benutzer-handbuch/erste-schritte-mit-smartstore.md)
-* [Das Backend entdecken](benutzer-handbuch/das-backend-entdecken.md)
+* [Das Backend entdecken](entdecken/das-backend-entdecken.md)
 * [Das Dashboard](entdecken/dashboard.md)
 * [Allgemeine Konzepte](benutzer-handbuch/allgemeine-konzepte.md)
   * [Mit mehreren Shops arbeiten](benutzer-handbuch/allgemeine-konzepte/mit-mehreren-shops-arbeiten.md)
