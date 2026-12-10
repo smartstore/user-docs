@@ -16,10 +16,6 @@ Sign in to your store with an account that has backend access and choose **Admin
 
 The main navigation groups your daily tasks. Use **Catalog** to update products or **Sales** to process orders. These areas open submenus, while **Dashboard** takes you straight to the overview.
 
-{% hint style="info" %}
-Use the button at the bottom of the main navigation to expand or collapse it. On narrow screens, use the menu button to open and close the navigation.
-{% endhint %}
-
 {% columns %}
 {% column width="75%" %}
 * **[Dashboard](the-dashboard.md):** Check new and incomplete orders, sales trends, and bestsellers at a glance. You can choose which cards appear when you [customize the dashboard](the-dashboard.md#customize-the-dashboard).

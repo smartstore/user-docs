@@ -16,10 +16,6 @@ Melden Sie sich mit einem berechtigten Konto im Shop an und wählen Sie **Admin*
 
 Über die Hauptnavigation erreichen Sie die Aufgaben Ihres Shopalltags, etwa die Produktpflege unter **Katalog** oder die Bearbeitung von Bestellungen unter **Verkauf**. Die Bereiche öffnen ihre jeweiligen Untermenüs, während **Dashboard** Sie direkt zur Übersicht bringt.
 
-{% hint style="info" %}
-Mit der Schaltfläche am unteren Rand der Hauptnavigation klappen Sie diese ein oder aus. Auf schmalen Bildschirmen öffnen und schließen Sie die Navigation über die Menüschaltfläche.
-{% endhint %}
-
 {% columns %}
 {% column width="75%" %}
 * **[Dashboard](dashboard.md):** Sehen Sie auf einen Blick neue und unvollständige Aufträge, Umsatzentwicklung und Bestseller. Welche Karten erscheinen, bestimmen Sie beim [Anpassen des Dashboards](dashboard.md#dashboard-anpassen).
