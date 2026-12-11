@@ -34,7 +34,7 @@ Wenn Sie bereits einen Produktkatalog haben, können Sie die Daten importieren, 
 {% step %}
 ### Kaufabwicklung einrichten
 
-Prüfen Sie die [Steuerberechnung](konfiguration/steuerberechnung-einrichten.md) und die Zuordnung der Steuerklassen zu Ihren Produkten. Richten Sie die [Versandarten und Versandkosten](konfiguration/versandarten-einrichten.md) für die Länder ein, in die Sie liefern. Aktivieren und konfigurieren Sie die [Zahlungsarten](konfiguration/zahlungsarten-einrichten.md), die Sie anbieten möchten. Welche Optionen im Checkout erscheinen, hängt von Ihrer Konfiguration und den verwendeten Plugins ab.
+Richten Sie die [Steuerberechnung](konfiguration/steuerberechnung-einrichten.md) ein und weisen Sie Ihren Produkten die passenden Steuerklassen zu. Richten Sie die [Versandarten und Versandkosten](konfiguration/versandarten-einrichten.md) für die Länder ein, in die Sie liefern. Aktivieren und konfigurieren Sie die [Zahlungsarten](konfiguration/zahlungsarten-einrichten.md), die Sie anbieten möchten. Welche Optionen im Checkout erscheinen, hängt von Ihrer Konfiguration und den verwendeten Plugins ab.
 
 Prüfen Sie die Kombinationen aus Lieferland, Versandart und Zahlungsart aus Kundensicht, auch ohne Anmeldung als Gast. So erkennen Sie früh, wenn eine gewünschte Kaufoption fehlt oder unerwartete Kosten angezeigt werden.
 {% endstep %}

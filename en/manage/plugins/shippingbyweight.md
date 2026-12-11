@@ -9,7 +9,7 @@ Shipping methods are configured separately from their rates. [Setting up Shippin
 1. Create the required shipping methods under **Configuration > Regional Settings > Shipping Methods**.
 2. Open **Configuration > Regional Settings > Shipping Rate Computation Methods** and activate **Shipping by weight**.
 3. Open the computation method's configuration. On the **Shipping records** tab, create at least one condition for each shipping method you want to offer through the plugin.
-4. On the **Options** tab, review the calculation per unit of weight, the treatment of free-shipping products, and what happens when no condition matches.
+4. On the **Options** tab, decide whether to calculate the charge per unit of weight, include the weight of free-shipping products, and offer shipping methods when no condition matches.
 
 ## Adding a shipping condition
 

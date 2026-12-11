@@ -51,7 +51,7 @@ You can also set a **small quantity surcharge** and the order value up to which 
 ![Shipping by Total options](../../.gitbook/assets/module_shipping_by-total_options.png)
 
 {% hint style="info" %}
-**Check the “Limit shipping methods to configured ones” setting:** By default, a shipping method without a matching condition may be offered as a fallback with a charge of `0`. Activate this setting if shipping methods without a matching condition should not appear.
+**Decide whether to activate “Limit shipping methods to configured ones”:** By default, a shipping method without a matching condition may be offered as a fallback with a charge of `0`. Activate this setting if shipping methods without a matching condition should not appear.
 {% endhint %}
 
 ## Interaction with Other Shipping Settings

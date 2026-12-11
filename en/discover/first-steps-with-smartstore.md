@@ -34,7 +34,7 @@ Open the product page in your storefront. Are the text, image, and price display
 {% step %}
 ### Set up checkout
 
-Check the [tax calculation](../manage/configuration/setting-up-tax-calculation.md) and the tax classes assigned to your products. Set up [shipping methods and costs](../manage/configuration/setting-up-shipping-methods.md) for the countries you ship to. Enable and configure the [payment methods](../manage/configuration/setting-up-payment-methods.md) you want to offer. The options shown at checkout depend on your settings and the plugins you use.
+Set up the [tax calculation](../manage/configuration/setting-up-tax-calculation.md) and assign the appropriate tax classes to your products. Set up [shipping methods and costs](../manage/configuration/setting-up-shipping-methods.md) for the countries you ship to. Enable and configure the [payment methods](../manage/configuration/setting-up-payment-methods.md) you want to offer. The options shown at checkout depend on your settings and the plugins you use.
 
 Check combinations of destination country, shipping method, and payment method from a customer's perspective, including checkout as a guest without signing in. This helps you spot missing options or unexpected charges early.
 {% endstep %}

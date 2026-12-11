@@ -9,7 +9,7 @@ Die Versandarten selbst legen Sie getrennt von ihren Preisen an. Wie das geht un
 1. Legen Sie unter **Konfiguration > Regionale Einstellungen > Versandarten** die benötigten Versandarten an.
 2. Öffnen Sie **Konfiguration > Regionale Einstellungen > Berechnungsmethoden für Versandkosten** und aktivieren Sie **Versand nach Gewicht**.
 3. Öffnen Sie die Konfiguration der Berechnungsmethode. Erfassen Sie im Reiter **Versandbedingungen** mindestens eine Bedingung für jede Versandart, die Sie mit dem Plugin anbieten möchten.
-4. Prüfen Sie im Reiter **Optionen** die Berechnung pro Gewichtseinheit, die Behandlung versandkostenbefreiter Produkte und das Verhalten bei fehlenden Bedingungen.
+4. Legen Sie im Reiter **Optionen** fest, ob die Gebühr pro Gewichtseinheit berechnet wird, ob das Gewicht versandkostenbefreiter Produkte berücksichtigt wird und ob Versandarten ohne passende Bedingung angeboten werden.
 
 ## Versandbedingung anlegen
 

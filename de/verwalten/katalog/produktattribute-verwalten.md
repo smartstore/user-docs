@@ -10,7 +10,7 @@ In der Übersicht können Sie die vorhandenen Produktattribute anhand von **Name
 
 1. Öffnen Sie **Katalog > Produkt Attribute** und klicken Sie auf **Neu**.
 2. Geben Sie unter **Allgemein** einen **Namen** ein und ergänzen Sie bei Bedarf **Alias** und **Beschreibung**. Bei mehreren Shopsprachen können Sie für diese Felder Übersetzungen hinterlegen.
-3. Prüfen Sie **Reihenfolge** und die gewünschten Anzeigeeinstellungen. Klicken Sie auf **Speichern und fortsetzen**, wenn Sie anschließend Options-Sets anlegen möchten.
+3. Legen Sie die **Reihenfolge** und die gewünschten Anzeigeeinstellungen fest. Klicken Sie auf **Speichern und fortsetzen**, wenn Sie anschließend Options-Sets anlegen möchten.
 
 <figure><img src="../../.gitbook/assets/produkt_attribute_general.png" alt="Einstellungen für Farb- und Bildmuster auf der Registerkarte Allgemein."><figcaption><p>Einstellungen für Farb- und Bildmuster unter Allgemein</p></figcaption></figure>
 

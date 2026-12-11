@@ -51,7 +51,7 @@ Sie können außerdem einen **Mindermengenzuschlag** und den Bestellwert festleg
 ![Optionen für Versand nach Gesamtsumme](../../.gitbook/assets/module_shipping_by-total_options.png)
 
 {% hint style="info" %}
-**Prüfen Sie die Einstellung „Kein ‚Fallback‘ anbieten“:** Standardmäßig kann eine Versandart ohne passende Bedingung mit einer Gebühr von `0` als Fallback angeboten werden. Aktivieren Sie die Einstellung, wenn Versandarten ohne passende Bedingung nicht erscheinen sollen.
+**Legen Sie fest, ob Sie „Kein ‚Fallback‘ anbieten“ aktivieren:** Standardmäßig kann eine Versandart ohne passende Bedingung mit einer Gebühr von `0` als Fallback angeboten werden. Aktivieren Sie die Einstellung, wenn Versandarten ohne passende Bedingung nicht erscheinen sollen.
 {% endhint %}
 
 ## Zusammenspiel mit weiteren Versandeinstellungen
