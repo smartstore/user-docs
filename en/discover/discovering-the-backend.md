@@ -4,17 +4,17 @@ icon: gear
 
 # Discovering the Backend
 
-In the backend, you manage products and orders, look after customers, and configure your store. The main navigation takes you to the right area for each task. The Actions menu gives you access to your account, help, and maintenance tools.
+In the backend, you handle all the administrative tasks involved in running your store, such as maintaining the catalog, processing orders, and setting up payment and shipping methods. The main navigation takes you to the right area for each task. The [Actions menu](#actions-menu) gives you access to your account, help, and maintenance tools.
 
 ![The Smartstore backend](../.gitbook/assets/backend_dashboard.png)
 
-Sign in to your store with an account that has backend access and choose **Admin** from the storefront navigation or account menu. You can also open `<store-address>/admin` directly in your browser.
+Sign in to your store and choose **Admin** from the storefront navigation or **my account**. You can also open `<store-address>/admin` directly in your browser.
 
 ![Link to the backend in the storefront navigation](../.gitbook/assets/frontend_menu_navigation_admin.png)
 
 ## Main navigation
 
-The main navigation groups your daily tasks. Use **Catalog** to update products or **Sales** to process orders. These areas open submenus, while **Dashboard** takes you straight to the overview.
+The main navigation menu consolidates all your daily shop tasks. Use **Catalog** to update products or **Sales** to process orders.
 
 {% columns %}
 {% column width="75%" %}
@@ -38,7 +38,7 @@ The main navigation groups your daily tasks. Use **Catalog** to update products 
 The menu items and functions you see depend on your permissions, store configuration, and installed plugins. Plugins can add further entries to the navigation.
 {% endhint %}
 
-## Actions menu
+## Actions menu <a href="#actions-menu" id="actions-menu"></a>
 
 Click **Actions** (the gear icon) at the bottom of the navigation to access these options:
 
@@ -50,12 +50,8 @@ Click **Actions** (the gear icon) at the bottom of the navigation to access thes
 | **Languages** | Select another language for the backend interface. The page reloads after you make a selection. **Manage languages** takes you to the [language settings](../manage/configuration/managing-languages.md). This button appears only when more than one language is available. |
 | **Help** | Contains **Documentation** for Smartstore guides, **Community** for the community, and **About Smartstore** for application information. |
 | **Account** | Shows your own account in customer management, where you can edit the details available to you. |
-| **Clear cache** | Clears cached application data, which can help when a change is not yet visible in the store. |
-| **Clear database cache** | Clears the separate database cache if one is configured. |
-| **Restart application** | Shows a confirmation page first. After you confirm, the application restarts and the store is briefly unavailable. |
+| **Clear cache** | Clears cached application data. |
+| **Clear database cache** | Clears the separate database cache if one is configured. Use only if you have the necessary expertise. |
+| **Restart application** | Restarts the IIS-application. The store is briefly unavailable. |
 | **Update available** | Appears when Smartstore detects a newer version and opens information about the update. |
-| **Logout?** | Ends your backend session. |
-
-For more on maintenance, see [Performing Common Maintenance Tasks](../manage/system-maintenance/performing-common-maintenance-tasks.md) and [Clearing the Cache](../manage/system-maintenance/clearing-cache.md).
-
-If you are setting up a new store, [First Steps with Smartstore](first-steps-with-smartstore.md) takes you through the main tasks up to your first test order.
+| **Logout?** | The active user in the shop is logged out. |
