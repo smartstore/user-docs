@@ -9,7 +9,7 @@ Das Dashboard ist die Startseite der Smartstore-Administration. Hier sehen Sie a
 ![Die Startseite im Backend](../.gitbook/assets/backend_dashboard_overview.png)
 
 {% hint style="info" %}
-**Farben der Diagramme:** Alle Farben, die in den Verlaufs- und Tortendiagrammen der Dashboard-Karten verwendet werden, werden über die **Theme-Konfiguration** gesteuert. Standardmäßig handelt es sich um die folgenden Farben: **Rot**, **Sonnengelb**, **Blau**, **Grün** und **Grau**.
+**Farben der Diagramme:** Alle Farben, die in den Verlaufs- und Tortendiagrammen der Dashboard-Karten verwendet werden, werden über die **Theme-Konfiguration** gesteuert. Standardmäßig handelt es sich um die folgenden Farben: **Rot**, **Gelb**, **Blau**, **Grün** und **Grau**.
 Sollten Änderungen in der Theme-Konfiguration vorgenommen worden sein, können die Farben entsprechend abweichen.
 {% endhint %}
 
@@ -93,13 +93,9 @@ Behalten Sie neue Kontaktanfragen im Blick und gelangen Sie direkt zur jeweilige
 
 {% columns %}
 {% column width="50%" %}
-welche aktiven Zahlungsarten Ihre Kunden nutzen und welche Bestellbeträge darüber zusammenkommen. Wechseln Sie zwischen **Nach Anzahl** und **Nach Betrag**, um die Nutzung zu vergleichen.
+Welche aktiven Zahlungsarten Ihre Kunden nutzen und welche Bestellbeträge darüber zusammenkommen. Wechseln Sie zwischen **Nach Anzahl** und **Nach Betrag**, um die Nutzung zu vergleichen. Über **Widget konfigurieren** bestimmen Sie die Zahl der angezeigten Zahlungsarten, von 1 bis 50.
 
-Über **Widget konfigurieren** bestimmen Sie die Zahl der angezeigten Zahlungsarten, von 1 bis 50. Dort können Sie auch Gebührensätze hinterlegen.
-
-{% hint style="info" %}
-Die angezeigten Gebühren sind Schätzwerte für bezahlte Bestellungen.
-{% endhint %}
+Im Reiter **Zahlungsgebühren** können Sie für jede aktive Zahlungsart einen festen Betrag oder einen Prozentsatz hinterlegen. Das Widget schätzt damit die Gebühren für bezahlte Bestellungen: Bei einem Prozentsatz dient der Bestellgesamtbetrag einschließlich Steuern und Versand als Grundlage, ein fester Betrag wird je bezahlter Bestellung berechnet. Die Werte sind Schätzungen, da Erstattungen nicht berücksichtigt werden. Wenn Sie einen Gebührensatz ändern, ändert sich auch die Schätzung für frühere Bestellungen.
 {% endcolumn %}
 
 {% column %}
@@ -113,18 +109,18 @@ Das Widget zeigt aktuelle Meldungen von Smartstore. So bleiben Sie über Neuigke
 
 ## Dashboard anpassen
 
-Wenn Sie die entsprechende Berechtigung haben, öffnen Sie das Dashboard und klicken Sie auf **Dashboard anpassen**. Im Bearbeitungsmodus können Sie:
+Wenn Sie die [entsprechende Berechtigung](#mein-dashboard-und-gemeinsames-dashboard) haben, öffnen Sie das Dashboard und klicken Sie auf **Dashboard anpassen**. Im Bearbeitungsmodus können Sie:
 
-1. Über **Widgets** ein Widget hinzufügen oder ein ausgeblendetes Widget wieder einblenden.
-2. Widgets verschieben und ihre Breite oder Höhe ändern, sofern das jeweilige Widget dies erlaubt.
+1. Über **Widgets** ein Widget hinzufügen, ein ausgeblendetes Widget wieder einblenden und Widgets im Raster per Drag-and-drop frei anordnen.
+2. Die Breite oder Höhe eines Widgets ändern, sofern das jeweilige Widget dies erlaubt.
 3. Über **Widget konfigurieren** die Einstellungen eines konfigurierbaren Widgets bearbeiten.
 4. Eine Änderung rückgängig machen oder wiederholen.
 
-Mit den Schaltflächen für die **Layoutbreite** prüfen Sie die Anordnung für verschiedene Bildschirmgrößen. **In dieser Ansicht ausblenden** blendet ein Widget nur für die gewählte Layoutbreite aus. **Aus allen Ansichten entfernen** entfernt es aus sämtlichen Layoutbreiten.
+Das Dashboard ist responsiv: Widgets können auf schmalen und breiten Bildschirmen unterschiedlich angeordnet sein. Mit den Schaltflächen für die **Layoutbreite** wechseln Sie zwischen den Bildschirmgrößen und legen die Anordnung für jede Ansicht fest.
 
 ![Dashboard-Bearbeitungsleiste](../.gitbook/assets/backend_dashboard_toolbar.png)
 
-Klicken Sie auf **Speichern**, um Ihre Änderungen zu übernehmen. Mit **Abbrechen** beenden Sie die Bearbeitung ohne Speichern.
+**In dieser Ansicht ausblenden** blendet ein Widget nur für die gewählte Layoutbreite aus. **Aus allen Ansichten entfernen** entfernt es aus sämtlichen Layoutbreiten. Klicken Sie auf **Speichern**, um Ihre Änderungen zu übernehmen. Mit **Abbrechen** beenden Sie die Bearbeitung ohne Speichern.
 
 ## Mein Dashboard und gemeinsames Dashboard
 

@@ -9,7 +9,7 @@ The dashboard is the home page of the Smartstore administration area. It gives y
 ![The home page of the administration area](../.gitbook/assets/backend_dashboard_overview.png)
 
 {% hint style="info" %}
-**Chart colors:** The colors used in dashboard line and pie charts are controlled by the **theme configuration**. The default colors are **red**, **sunflower yellow**, **blue**, **green**, and **gray**. If the theme configuration has been changed, the colors may differ.
+**Chart colors:** The colors used in dashboard line and pie charts are controlled by the **theme configuration**. The default colors are **red**, **yellow**, **blue**, **green**, and **gray**. If the theme configuration has been changed, the colors may differ.
 {% endhint %}
 
 ## Dashboard widgets
@@ -38,7 +38,7 @@ Colored lines distinguish the order statuses: blue represents completed orders, 
 {% column width="50%" %}
 Which products sell most often, and which generate the highest sales amount? Switch between **By quantity** and **By amount** to see both views. This can help you plan your product range and promotions.
 
-Under **Configure widget**, choose how many products to display, from 1 to 50.
+In **Configure widget**, choose how many products to display, from 1 to 50.
 
 {% hint style="info" %}
 Click a product name to open its product details page.
@@ -52,7 +52,7 @@ Click a product name to open its product details page.
 
 ### Top customers
 
-This widget shows customers with the most orders or the highest order totals, helping you keep important customer relationships in view. Switch between **By quantity** and **By amount**. Under **Configure widget**, choose how many customers to display, from 1 to 50.
+This widget shows customers with the most orders or the highest order totals, helping you keep important customer relationships in view. Switch between **By quantity** and **By amount**. In **Configure widget**, choose how many customers to display, from 1 to 50.
 
 ![Top customers with order counts and order totals](../.gitbook/assets/backend_dashboard_widget_top-customers.png)
 
@@ -68,7 +68,7 @@ The chart shows how the number of new customer accounts changes over time. For e
 
 ### Latest orders
 
-This table is a quick way to review recently placed orders. It shows details such as status, amount, and customer. Click an order number to open the order. Under **Configure widget**, choose how many orders to display, from 1 to 50.
+This table is a quick way to review recently placed orders. It shows details such as status, amount, and customer. Click an order number to open the order. In **Configure widget**, choose how many orders to display, from 1 to 50.
 
 ![List of the latest orders](../.gitbook/assets/backend_dashboard_widget_latest-orders.png)
 
@@ -84,7 +84,7 @@ Store statistics bring together figures for products, customers, orders, media, 
 
 ### Contact inquiries
 
-Keep track of new contact inquiries and open the corresponding message directly. The widget shows newly recorded inquiries whose email is still available. Under **Configure widget**, choose how many inquiries to display, from 1 to 50.
+Keep track of new contact inquiries and open the corresponding message directly. The widget shows newly recorded inquiries whose email is still available. In **Configure widget**, choose how many inquiries to display, from 1 to 50.
 
 ![Contact inquiries with links to their messages](../.gitbook/assets/backend_dashboard_widget_contact-inquiries.png)
 
@@ -92,13 +92,9 @@ Keep track of new contact inquiries and open the corresponding message directly.
 
 {% columns %}
 {% column width="50%" %}
-See which active payment methods your customers use and the order amounts associated with them. Switch between **By quantity** and **By amount** to compare usage.
+See which active payment methods your customers use and the order amounts associated with them. Switch between **By quantity** and **By amount** to compare usage. In **Configure widget**, choose how many payment methods to display, from 1 to 50. You can also enter payment fee rates there.
 
-Under **Configure widget**, choose how many payment methods to display, from 1 to 50. You can also enter payment fee rates there.
-
-{% hint style="info" %}
-The displayed fees are estimates for paid orders.
-{% endhint %}
+In the **Payment Fees** tab, you can set a fixed amount or percentage for each active payment method. The widget will then estimate the fees for paid orders. If you select a percentage, the total order amount including taxes and shipping serves as the basis; a fixed amount is charged per paid order. These values are estimates, as refunds are not considered. If you change a fee rate, the estimate for previous orders will also change.
 {% endcolumn %}
 
 {% column %}
@@ -112,18 +108,18 @@ This widget shows current news from Smartstore so you can stay informed about th
 
 ## Customize the dashboard
 
-If you have the required permission, open the dashboard and click **Customize dashboard**. In edit mode, you can:
+If you have the [required permission](#my-dashboard-and-the-shared-dashboard), open the dashboard and click **Customize dashboard**. In edit mode, you can:
 
-1. Use **Widgets** to add a widget or show a hidden widget again.
-2. Move widgets and change their width or height, where the widget allows it.
+1. Use **Widgets** to add a widget, show a hidden widget again and freely arrange widgets within the grid by dragging and dropping them.
+2. Change a widget's width or height, where the widget allows it.
 3. Use **Configure widget** to change the settings of a configurable widget.
 4. Undo or redo a change.
 
-Use the **Layout width** buttons to check the arrangement at different screen sizes. **Hide in this view** hides a widget only at the selected layout width. **Remove from all views** removes it from every layout width.
+The dashboard is responsive: widgets can have different arrangements on narrow and wide screens. Use the **Layout width** buttons to switch between screen sizes and set the arrangement for each view.
 
 ![Dashboard editing toolbar](../.gitbook/assets/backend_dashboard_toolbar.png)
 
-Click **Save** to apply your changes. Click **Cancel** to leave edit mode without saving.
+**Hide in this view** hides a widget only at the selected layout width. **Remove from all views** removes it from every layout width. Click **Save** to apply your changes. Click **Cancel** to leave edit mode without saving.
 
 ## My dashboard and the shared dashboard
 
