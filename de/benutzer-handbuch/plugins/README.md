@@ -489,10 +489,12 @@ Exportiert Produktdaten für kanalübergreifende Listings mit Channable. Der Kat
 **Wichtigste Features**
 
 * CSV-, XML- und JSON-Produktfeeds
-* Channable-spezifische Feldaufbereitung
-* konfigurierbarer Export
-* wiederholbare Feed-Erzeugung.
+* konfigurierbare Produktauswahl und Feed-Inhalte
+* Zuordnung von Variantenattributen zu Feed-Feldern
+* geplanter Export mit öffentlicher Feed-URL.
 {% endhint %}
+
+Weitere Informationen zur Einrichtung und Verwendung finden Sie unter [Channable](channable.md).
 
 ### ChatGPT (OpenAI ChatGPT)
 

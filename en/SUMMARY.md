@@ -176,6 +176,7 @@
   * [BizUrlMapper](manage/plugins/bizurlmapper.md)
   * [Blog](manage/plugins/blog.md)
   * [Brevo](manage/plugins/brevo.md)
+  * [Channable](manage/plugins/channable.md)
   * [Clickatell SMS Provider](manage/plugins/clickatell.md)
   * [Common Export Providers](manage/plugins/commonexportproviders.md)
   * [Content Slider](manage/plugins/content-slider.md)

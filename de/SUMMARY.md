@@ -180,6 +180,7 @@
   * [BizUrlMapper](benutzer-handbuch/plugins/bizurlmapper.md)
   * [Blog](benutzer-handbuch/plugins/blog.md)
   * [Brevo](benutzer-handbuch/plugins/brevo.md)
+  * [Channable](benutzer-handbuch/plugins/channable.md)
   * [Clickatell SMS-Anbieter](benutzer-handbuch/plugins/clickatell.md)
   * [Content Slider](benutzer-handbuch/plugins/content-slider.md)
   * [Datenexporte](benutzer-handbuch/plugins/commonexportproviders.md)

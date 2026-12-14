@@ -59,6 +59,7 @@ Plugins for creating, managing, and presenting content and media.
 Interfaces and exports for structured product, order, and catalog data.
 
 * [BMEcat (BMEcat.de data exchange)](#bmecat-bmecatde-data-exchange)
+* [Channable](#channable)
 * [CommonExportProviders (Data Exports)](#commonexportproviders-data-exports)
 * [PdfExport](#pdfexport)
 
@@ -450,6 +451,23 @@ Adds purchaser and approver roles to B2B procurement workflows so carts can be r
 * Approval and rejection workflow
 * Notifications and relationship management
 {% endhint %}
+
+### Channable
+
+**Paid:** Yes
+
+Exports Smartstore product data as CSV, XML, or JSON feeds for import into Channable.
+
+{% hint style="info" %}
+**Key Features**
+
+* CSV, XML, and JSON product feeds
+* Configurable product selection and feed data
+* Variant attribute mappings to feed fields
+* Scheduled exports with a public feed URL
+{% endhint %}
+
+For setup and usage details, see [Channable](channable.md).
 
 ### ChatGPT (OpenAI ChatGPT)
 
