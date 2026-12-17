@@ -28,6 +28,12 @@ Therefore, create a cache rule that prevents the caching of the corresponding co
 
 This ensures that the latest files are always loaded from the web server, while the other Cloudflare functions remain available.
 
+### Issues after upgrading to version 7
+
+After upgrading to Smartstore 7, parts of the backend may not work properly if Cloudflare still serves JavaScript files from the previous version.
+
+Check that the cache rule described above also applies to your shop's JavaScript files. Then purge the existing Cloudflare cache and reload the backend.
+
 ## Allow Task Scheduler
 
 Cloudflare must not block Smartstore's automated tasks.

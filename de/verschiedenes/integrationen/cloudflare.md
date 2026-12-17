@@ -28,6 +28,12 @@ Erstellen Sie deshalb eine Cache-Regel, welche das Zwischenspeichern der entspre
 
 Dadurch werden stets die aktuellen Dateien vom Webserver geladen, während die übrigen Cloudflare-Funktionen weiterhin zur Verfügung stehen.
 
+### Unregelmäßigkeiten nach dem Update auf Version 7
+
+Nach einem Update auf Smartstore 7 kann es im Backend zu Unregelmäßigkeiten kommen, wenn Cloudflare noch JavaScript-Dateien der vorherigen Version ausliefert.
+
+Prüfen Sie, ob die oben beschriebene Cache-Regel auch für JavaScript-Dateien Ihres Shops gilt. Leeren Sie anschließend den bestehenden Cloudflare-Cache und laden Sie das Backend erneut.
+
 ## Task Scheduler zulassen
 
 Cloudflare darf die automatisierten Aufgaben von Smartstore nicht blockieren.
